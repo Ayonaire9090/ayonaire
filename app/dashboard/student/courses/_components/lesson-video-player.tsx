@@ -113,6 +113,12 @@ export const LessonVideoPlayer = ({
           const url = new URL(embedUrl);
           return url.protocol === "https:" && url.hostname === "player.mediadelivery.net" && url.pathname.startsWith("/embed/");
         } catch { return false; }
+      })()) ||
+      (videoProvider === "cloudflare" && (() => {
+        try {
+          const url = new URL(embedUrl);
+          return url.protocol === "https:" && /^customer-[a-z0-9-]+\.cloudflarestream\.com$/i.test(url.hostname) && /^\/[^/]+\/iframe\/?$/.test(url.pathname);
+        } catch { return false; }
       })()));
 
   // Reset per-lesson state when the lesson (and therefore the video) changes.

@@ -28,8 +28,7 @@ import {
   useGetEnrolledCourses,
 } from "@/hooks/api/use-enrollment";
 import { Enrollment } from "@/lib/api/endpoints/enrollment";
-import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { useReducedMotion } from "framer-motion";
+import { rope } from "@/app/fonts";
 
 function deriveStatus(completed: boolean, progress: number): CourseStatus {
   if (completed) return "Completed";
@@ -51,7 +50,6 @@ function StudentCoursesContent() {
   const [selectedCourseIds, setSelectedCourseIds] = useState<string[]>([]);
   const [draftSelectedCourseIds, setDraftSelectedCourseIds] = useState<string[]>([]);
   const { state } = useSidebar();
-  const reducedMotion = useReducedMotion();
 
   // "Expired"/"Paid" have no backend equivalent (enrollments don't carry a
   // payment or expiry status), so those tabs are left non-functional rather
@@ -88,14 +86,6 @@ function StudentCoursesContent() {
       chaptersCompleted: enrollment.comletedLessons?.length ?? 0,
     };
   });
-  const progressBuckets = [
-    { label: "0%", count: allCourses.filter((course) => course.progress <= 0 && course.status !== "Completed").length },
-    { label: "1–24%", count: allCourses.filter((course) => course.progress > 0 && course.progress < 25 && course.status !== "Completed").length },
-    { label: "25–49%", count: allCourses.filter((course) => course.progress >= 25 && course.progress < 50 && course.status !== "Completed").length },
-    { label: "50–74%", count: allCourses.filter((course) => course.progress >= 50 && course.progress < 75 && course.status !== "Completed").length },
-    { label: "75–99%", count: allCourses.filter((course) => course.progress >= 75 && course.progress < 100 && course.status !== "Completed").length },
-    { label: "100%", count: allCourses.filter((course) => course.progress >= 100 || course.status === "Completed").length },
-  ];
 
   const filteredServiceOptions = useMemo(() => {
     const query = serviceSearchQuery.trim().toLowerCase();
@@ -142,7 +132,7 @@ function StudentCoursesContent() {
   return (
     <>
       <StudentHomeSidebarContent variant="sidebar" collapsible="offcanvas" />
-      <SidebarInset className="bg-[#f7f6f3] min-h-screen pb-24">
+      <SidebarInset className={`${rope.className} bg-[#f7f6f3] min-h-screen pb-24`}>
         <StudentDashboardHeader showLogo={state === "collapsed"} />
         <div className="flex items-center justify-between border-b border-[#eeeae4] bg-white px-4 py-3 md:hidden"><span className="text-sm font-bold text-[#29231f]">Ayonaire <span className="text-[#e46d42]">/</span> Learning</span><SidebarTrigger aria-label="Open student navigation" /></div>
 
@@ -152,7 +142,7 @@ function StudentCoursesContent() {
           className="pt-8 pb-5 lg:pt-10 lg:pb-6 bg-transparent! px-4! lg:px-8!"
         >
           <div className="flex flex-col gap-6 max-w-7xl mx-auto">
-            <div><p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#df6842]">Your learning space</p><h1 className="mt-2 text-3xl sm:text-4xl font-bold tracking-[-0.04em] text-[#24201d]">My courses<span className="text-[#ed7045]">.</span></h1><p className="mt-2 text-sm text-[#90877e]">Pick up where you left off and explore your learning.</p></div>
+            <h1 className="sr-only">My courses</h1>
 
             {/* Search and Filter Row */}
             <div className="flex items-center gap-2 lg:gap-4 justify-center lg:justify-start">
@@ -207,11 +197,6 @@ function StudentCoursesContent() {
           </div>
         </AppSection>
 
-        {!isLoading && !isCompletedLoading && !isError && !isCompletedError && allCourses.length > 0 && <section className="mx-4 mb-2 grid max-w-7xl gap-4 lg:mx-8 xl:grid-cols-[1fr_1.25fr] 2xl:mx-auto" aria-label="Course progress overview">
-          <div className="rounded-2xl border border-[#ebe6df] bg-white p-5 sm:p-6"><p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#df6842]">Your learning at a glance</p><h2 className="mt-2 text-lg font-bold text-[#2a2420]">Keep your momentum</h2><div className="mt-5 grid grid-cols-3 gap-3"><div><p className="text-2xl font-bold text-[#2a2420]">{allCourses.length}</p><p className="mt-1 text-xs text-[#9a9087]">Enrolled</p></div><div><p className="text-2xl font-bold text-[#df6842]">{allCourses.filter((course) => course.status === "In Progress").length}</p><p className="mt-1 text-xs text-[#9a9087]">In progress</p></div><div><p className="text-2xl font-bold text-[#2a2420]">{allCourses.filter((course) => course.status === "Completed").length}</p><p className="mt-1 text-xs text-[#9a9087]">Completed</p></div></div></div>
-          <div className="min-w-0 rounded-2xl border border-[#ebe6df] bg-white p-5 sm:p-6"><div className="flex flex-wrap items-baseline justify-between gap-2"><div><h2 className="text-sm font-bold text-[#2a2420]">Course progress</h2><p className="mt-1 text-xs text-[#9a9087]">Number of your courses in each completion range</p></div><span className="text-xs text-[#a59a91]">All enrolled courses</span></div><div className="mt-3 h-[170px] w-full" role="img" aria-label={`Course progress distribution: ${progressBuckets.map((bucket) => `${bucket.label}: ${bucket.count}`).join(", ")}`}><ResponsiveContainer width="100%" height="100%"><BarChart data={progressBuckets} margin={{ top: 10, right: 4, left: -25, bottom: 0 }}><CartesianGrid vertical={false} stroke="#f3eee9" /><XAxis dataKey="label" tickLine={false} axisLine={false} interval={0} tick={{ fontSize: 10, fill: "#9b8f85" }} /><YAxis allowDecimals={false} tickLine={false} axisLine={false} tick={{ fontSize: 10, fill: "#aaa096" }} /><Tooltip cursor={{ fill: "#faf6f2" }} contentStyle={{ borderRadius: 12, border: "1px solid #eee7df", fontSize: 12 }} /><Bar dataKey="count" name="Courses" fill="#ec7045" radius={[6, 6, 0, 0]} maxBarSize={38} isAnimationActive={!reducedMotion} /></BarChart></ResponsiveContainer></div></div>
-        </section>}
-
         {/* Courses Grid */}
         <div className="w-full max-w-7xl px-4 lg:px-8 mx-auto py-6 lg:py-8">
           {isLoading || isCompletedLoading ? (
@@ -246,7 +231,7 @@ function StudentCoursesContent() {
         </div>
 
         <Dialog open={isServiceModalOpen} onOpenChange={setIsServiceModalOpen}>
-          <DialogContent className="max-w-[560px] rounded-2xl border-0 p-0 gap-0 overflow-hidden">
+          <DialogContent className={`${rope.className} max-w-[560px] rounded-2xl border-0 p-0 gap-0 overflow-hidden`}>
             <DialogHeader className="relative flex-row items-center justify-center border-b border-gray-100 px-6 py-4">
               <DialogTitle className="text-center text-[15px] font-bold text-gray-900">
                 Select courses
