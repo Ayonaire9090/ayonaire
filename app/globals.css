@@ -421,7 +421,12 @@ html {
   [data-sonner-toaster].ayonaire-toaster [data-sonner-toast] * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
 
-/* Student dashboard navigation: a translucent surface over the existing layout. */
+/* Student dashboard navigation. */
+[data-slot="sidebar"]:has(.dashboard-glass-sidebar) { --sidebar-width: 16rem; --sidebar-width-icon: 3.5rem; }
+.dashboard-glass-sidebar [data-slot="sidebar-content"] { gap: 0.5rem; padding-bottom: 1rem; }
+.dashboard-glass-sidebar [data-slot="sidebar-group"] { padding-inline: 0.75rem; }
+.dashboard-glass-sidebar [data-slot="sidebar-menu"] { gap: 0.25rem; }
+
 .dashboard-glass-sidebar [data-slot="sidebar-inner"],
 .dashboard-glass-sidebar[data-mobile="true"] {
   background: color-mix(in srgb, var(--background) 88%, transparent);
@@ -440,19 +445,21 @@ html {
 }
 .dashboard-glass-sidebar .dashboard-glass-nav-item {
   position: relative;
-  min-height: 2.5rem;
+  min-height: 2.75rem;
   border-radius: 0.75rem;
   padding: 0.625rem 0.75rem;
   color: color-mix(in srgb, var(--foreground) 72%, var(--background));
   transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
 }
+[data-collapsible="icon"] .dashboard-glass-sidebar [data-slot="sidebar-group"] { padding-inline: 0.5rem; }
+[data-collapsible="icon"] .dashboard-glass-sidebar .dashboard-glass-nav-item { min-height: 2rem; }
 .dashboard-glass-sidebar .dashboard-glass-nav-item:hover {
   background: color-mix(in srgb, var(--foreground) 5%, transparent);
   color: var(--foreground);
 }
 .dashboard-glass-sidebar .dashboard-glass-nav-active,
 .dashboard-glass-sidebar .dashboard-glass-nav-active:hover {
-  background: color-mix(in srgb, var(--primary) 11%, transparent);
+  background: color-mix(in srgb, var(--foreground) 9%, var(--background));
   color: var(--foreground);
   font-weight: 600;
 }
@@ -464,11 +471,12 @@ html {
   height: 50%;
   width: 3px;
   border-radius: 999px;
-  background: var(--primary);
+  background: color-mix(in srgb, var(--foreground) 65%, transparent);
 }
 .dashboard-glass-sidebar .dashboard-glass-nav-active svg {
-  color: var(--primary);
+  color: inherit;
 }
 @media (prefers-reduced-motion: reduce) {
   .dashboard-glass-sidebar .dashboard-glass-nav-item { transition: none; }
+  [data-slot="sidebar-gap"], [data-slot="sidebar-container"] { transition: none; }
 }

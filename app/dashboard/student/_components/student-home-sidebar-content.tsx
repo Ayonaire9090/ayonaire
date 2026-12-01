@@ -67,7 +67,7 @@ export function StudentHomeSidebarContent({
   const pathname = usePathname();
 
   return (
-    <Sidebar {...props} variant="floating" className="dashboard-glass-sidebar">
+    <Sidebar {...props} expandOnHover={false} variant="floating" className="dashboard-glass-sidebar">
       <SidebarHeader className="bg-transparent">
         <SidebarMenu>
           <SidebarMenuItem>
@@ -106,18 +106,18 @@ export function StudentHomeSidebarContent({
                 aria-label="Toggle Sidebar"
               >
                 {isMobile ? (
-                  <X className="w-5 h-5 text-primary! [&>svg]:stroke-primary! [&>svg]:text-primary!" />
+                  <X className="w-5 h-5 text-gray-500" />
                 ) : !isPinned && !isCollapsed ? (
-                  <X className="w-5 h-5 text-primary! [&>svg]:stroke-primary! [&>svg]:text-primary!" />
+                  <X className="w-5 h-5 text-gray-500" />
                 ) : (
-                  <Menu className="w-5 h-5 text-primary! [&>svg]:stroke-primary! [&>svg]:text-primary!" />
+                  <Menu className="w-5 h-5 text-gray-500" />
                 )}
               </button>
             </div>
           </SidebarMenuItem>
         </SidebarMenu>
         {!isCollapsed && (
-          <div className="px-3 pt-3 pb-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#aaa29a]">
+          <div className="px-3 pt-3 pb-2 text-[10px] font-bold uppercase tracking-[0.16em] text-gray-500">
             Student dashboard
           </div>
         )}

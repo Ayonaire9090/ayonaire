@@ -3,7 +3,6 @@ import {
   Briefcase,
   LayoutTemplate,
   MessageSquare,
-  Presentation,
   Video,
 } from "lucide-react";
 
@@ -20,10 +19,5 @@ export const studentFooterNav = [
     title: "Messages",
     url: "/dashboard/student/messages",
     icon: MessageSquare,
-  },
-  {
-    title: "Career",
-    url: "/dashboard/student/career-accelarator",
-    icon: Presentation,
   },
 ];

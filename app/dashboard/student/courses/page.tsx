@@ -9,11 +9,7 @@ import {
   CourseStatus,
 } from "./_components/student-course-card";
 import { useMemo, useState } from "react";
-import {
-  SidebarInset,
-  SidebarTrigger,
-  useSidebar,
-} from "@/components/ui/sidebar";
+import { SidebarInset } from "@/components/ui/sidebar";
 import {
   Dialog,
   DialogClose,
@@ -22,7 +18,6 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Checkbox } from "@/components/ui/checkbox";
-import { StudentHomeSidebarContent } from "../_components/student-home-sidebar-content";
 import {
   useGetCompletedCourses,
   useGetEnrolledCourses,
@@ -49,7 +44,6 @@ function StudentCoursesContent() {
   const [serviceSearchQuery, setServiceSearchQuery] = useState("");
   const [selectedCourseIds, setSelectedCourseIds] = useState<string[]>([]);
   const [draftSelectedCourseIds, setDraftSelectedCourseIds] = useState<string[]>([]);
-  const { state } = useSidebar();
 
   // "Expired"/"Paid" have no backend equivalent (enrollments don't carry a
   // payment or expiry status), so those tabs are left non-functional rather
@@ -131,10 +125,9 @@ function StudentCoursesContent() {
 
   return (
     <>
-      <StudentHomeSidebarContent variant="sidebar" collapsible="offcanvas" />
       <SidebarInset className={`${rope.className} bg-[#f7f6f3] min-h-screen pb-24`}>
-        <StudentDashboardHeader showLogo={state === "collapsed"} />
-        <div className="flex items-center justify-between border-b border-[#eeeae4] bg-white px-4 py-3 md:hidden"><span className="text-sm font-bold text-[#29231f]">Ayonaire <span className="text-[#e46d42]">/</span> Learning</span><SidebarTrigger aria-label="Open student navigation" /></div>
+        <StudentDashboardHeader showLogo />
+        <div className="flex items-center justify-between border-b border-[#eeeae4] bg-white px-4 py-3 md:hidden"><span className="text-sm font-bold text-[#29231f]">Ayonaire <span className="text-[#e46d42]">/</span> Learning</span></div>
 
         {/* Header App Section */}
         <AppSection

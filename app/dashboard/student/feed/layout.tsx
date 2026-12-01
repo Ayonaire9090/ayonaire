@@ -1,6 +1,5 @@
 "use client";
-import { SidebarInset, SidebarTrigger, useSidebar } from "@/components/ui/sidebar";
-import { useEffect, useRef } from "react";
+import { SidebarInset, SidebarTrigger } from "@/components/ui/sidebar";
 import localFont from "next/font/local";
 import Image from "next/image";
 import Link from "next/link";
@@ -14,13 +13,6 @@ export default function StudentFeedLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const { open, setOpen } = useSidebar();
-  const sidebar = useRef({ open, setOpen });
-  useEffect(() => {
-    const previous = sidebar.current.open;
-    sidebar.current.setOpen(false);
-    return () => sidebar.current.setOpen(previous);
-  }, []);
   return (
     <>
       <StudentFeedSidebarContent variant="sidebar" collapsible="icon" />
@@ -33,3 +25,4 @@ export default function StudentFeedLayout({
     </>
   );
 }
+

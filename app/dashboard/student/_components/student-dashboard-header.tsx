@@ -1,13 +1,6 @@
 "use client";
 import { dashboardData } from "@/constants";
-import { IconChevronDown } from "@tabler/icons-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
 import { useRouter, usePathname } from "next/navigation";
 import {
   Bell,
@@ -15,7 +8,6 @@ import {
   BookOpen,
   Video,
   Briefcase,
-  Presentation,
   LayoutTemplate,
 } from "lucide-react";
 import Link from "next/link";
@@ -39,29 +31,6 @@ const headerNav = [
     title: "Messages",
     url: "/dashboard/student/messages",
     icon: MessageSquare,
-  },
-];
-
-const careerAcceleratorSubNav = [
-  {
-    title: "AI Career Agent",
-    url: "/dashboard/student/career-accelarator",
-  },
-  {
-    title: "Career Support Tools",
-    url: "/dashboard/student/career-accelarator/career-support-tools",
-  },
-  {
-    title: "Job Assistance System",
-    url: "/dashboard/student/career-accelarator/job-assistance-system",
-  },
-  {
-    title: "Freelancing Assistance",
-    url: "/dashboard/student/career-accelarator/freelance-assistance-system",
-  },
-  {
-    title: "Talent Marketplace",
-    url: "/dashboard/student/career-accelarator/talent-marketplace",
   },
 ];
 
@@ -118,47 +87,7 @@ export const StudentDashboardHeader = ({
           );
         })}
 
-        <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <div
-              className={cn(
-                "flex min-w-[50px] shrink-0 cursor-pointer flex-col items-center justify-center gap-1.5 transition-colors -mt-1",
-                pathname.includes("career-accelarator")
-                  ? "text-primary border-b-2 border-b-primary"
-                  : "text-gray-500 hover:text-gray-900",
-              )}
-            >
-              <Presentation
-                className="h-6 w-6"
-                strokeWidth={pathname.includes("career-accelarator") ? 2 : 1.5}
-              />
-              <span
-                className={cn(
-                  "text-xs -mt-1 leading-tight whitespace-nowrap flex items-center gap-1",
-                  pathname.includes("career-accelarator") && "font-medium",
-                )}
-              >
-                Career Accelerator <IconChevronDown className="h-3 w-3" />
-              </span>
-            </div>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent
-            align="center"
-            sideOffset={8}
-            className="w-56 rounded-xl border border-gray-200 bg-[#F2F2F2] p-2 space-y-1"
-          >
-            {careerAcceleratorSubNav.map((subItem) => (
-              <DropdownMenuItem
-                key={subItem.title}
-                className="flex items-center gap-3 px-3 py-2 rounded-lg cursor-pointer text-sm font-medium text-gray-800 hover:bg-white focus:bg-white"
-              >
-                <Link href={subItem.url} className="flex w-full h-full">
-                  {subItem.title}
-                </Link>
-              </DropdownMenuItem>
-            ))}
-          </DropdownMenuContent>
-        </DropdownMenu>
+
       </div>
 
       <div className="flex shrink-0 items-center gap-3 lg:gap-4">

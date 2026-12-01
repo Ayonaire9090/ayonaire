@@ -162,8 +162,10 @@ function Sidebar({
   collapsible = "offcanvas",
   className,
   children,
+  expandOnHover = true,
   ...props
 }: React.ComponentProps<"div"> & {
+  expandOnHover?: boolean;
   side?: "left" | "right";
   variant?: "sidebar" | "floating" | "inset";
   collapsible?: "offcanvas" | "icon" | "none";
@@ -218,8 +220,8 @@ function Sidebar({
       data-variant={variant}
       data-side={side}
       data-slot="sidebar"
-      onMouseEnter={() => !isMobile && setIsHovered(true)}
-      onMouseLeave={() => !isMobile && setIsHovered(false)}
+      onMouseEnter={() => expandOnHover && !isMobile && !open && setIsHovered(true)}
+      onMouseLeave={() => expandOnHover && !isMobile && setIsHovered(false)}
     >
       {/* This is what handles the sidebar gap on desktop */}
       <div

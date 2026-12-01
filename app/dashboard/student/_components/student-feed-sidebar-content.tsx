@@ -75,7 +75,7 @@ export function StudentFeedSidebarContent({
   const isPinned = open;
 
   return (
-    <Sidebar {...props} variant="floating" className="dashboard-glass-sidebar">
+    <Sidebar {...props} expandOnHover={false} variant="floating" className="dashboard-glass-sidebar">
       <SidebarHeader className="bg-transparent">
         <SidebarMenu>
           <SidebarMenuItem>
@@ -114,11 +114,11 @@ export function StudentFeedSidebarContent({
                 aria-label="Toggle Sidebar"
               >
                 {isMobile ? (
-                  <X className="w-5 h-5 text-primary! [&>svg]:stroke-primary! [&>svg]:text-primary!" />
+                  <X className="w-5 h-5 text-gray-500" />
                 ) : !isPinned && !isCollapsed ? (
-                  <X className="w-5 h-5 text-primary! [&>svg]:stroke-primary! [&>svg]:text-primary!" />
+                  <X className="w-5 h-5 text-gray-500" />
                 ) : (
-                  <Menu className="w-5 h-5 text-primary! [&>svg]:stroke-primary! [&>svg]:text-primary!" />
+                  <Menu className="w-5 h-5 text-gray-500" />
                 )}
               </button>
             </div>
@@ -130,19 +130,19 @@ export function StudentFeedSidebarContent({
 
       <SidebarContent className="bg-transparent">
         <SidebarGroup>
-          {!isCollapsed && <p className="px-3 pb-2 text-[10px] font-bold tracking-[0.16em] text-[#aaa29a]">YOUR LEARNING</p>}
+          {!isCollapsed && <p className="px-3 pb-2 text-[10px] font-bold tracking-[0.16em] text-gray-500">YOUR LEARNING</p>}
           <SidebarMenu className="gap-1">
-            {[{ title: "My courses", url: "/dashboard/student/courses", icon: LearningIcon }, { title: "Messages", url: "/dashboard/student/messages", icon: MessagesSquare }].map((item) => <SidebarMenuItem key={item.title}><SidebarMenuButton asChild tooltip={item.title} className="dashboard-glass-nav-item"><Link href={item.url}><item.icon className="size-5" />{!isCollapsed && <span className="text-sm">{item.title}</span>}</Link></SidebarMenuButton></SidebarMenuItem>)}
+            {[{ title: "My courses", url: "/dashboard/student/courses", icon: LearningIcon }, { title: "Messages", url: "/dashboard/student/messages", icon: MessagesSquare }].map((item) => <SidebarMenuItem key={item.title}><SidebarMenuButton asChild tooltip={item.title} className="dashboard-glass-nav-item"><Link href={item.url} onClick={() => { if (isMobile) toggleSidebar(); }}><item.icon className="size-5" />{!isCollapsed && <span className="text-sm">{item.title}</span>}</Link></SidebarMenuButton></SidebarMenuItem>)}
           </SidebarMenu>
         </SidebarGroup>
         {/* SPACES */}
         <SidebarGroup
           className={cn(
-            "flex justify-start items-start",
+            "flex w-full justify-start items-start",
             isCollapsed && "items-center",
           )}
         >
-          <Collapsible defaultOpen className="group/collapsible">
+          <Collapsible defaultOpen className="group/collapsible w-full">
             {!isCollapsed && (
               <CollapsibleTrigger className="flex w-full items-center gap-0 px-2  py-0 data-[state=open]:mb-1 mb-0  mt-0 cursor-pointer outline-none">
                 <ChevronDown
@@ -192,7 +192,7 @@ export function StudentFeedSidebarContent({
 
         {/* TAGS */}
         <SidebarGroup>
-          <Collapsible defaultOpen className="group/collapsible">
+          <Collapsible defaultOpen className="group/collapsible w-full">
             {!isCollapsed && (
               <CollapsibleTrigger className="flex w-full items-center gap-0 px-2  py-0 data-[state=open]:mb-1 mb-0  mt-0 cursor-pointer outline-none">
                 <ChevronDown
