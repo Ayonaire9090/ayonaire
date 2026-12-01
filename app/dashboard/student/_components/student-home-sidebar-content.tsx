@@ -33,21 +33,6 @@ import {
 
 const studentHomeSidebarNav = [
   { title: "Feed", url: "/dashboard/student/feed", icon: LayoutGrid },
-  {
-    title: "Announcements",
-    url: "/dashboard/student/feed/announcements",
-    icon: Megaphone,
-  },
-  {
-    title: "Introductions",
-    url: "/dashboard/student/feed/introductions",
-    icon: Users2,
-  },
-  {
-    title: "Ask For Help",
-    url: "/dashboard/student/feed/ask-for-help",
-    icon: HelpCircle,
-  },
   { title: "Workshop", url: "/dashboard/student/workshop", icon: Video },
   { title: "Courses", url: "/dashboard/student/courses", icon: BookOpen },
   {
@@ -62,7 +47,7 @@ const studentHomeSidebarNav = [
   },
   { title: "Resources", url: "/dashboard/student/courses", icon: Folder },
   {
-    title: "Leader board",
+    title: "Leaderboard",
     url: "/dashboard/student/feed/leaderboard",
     icon: Trophy,
   },

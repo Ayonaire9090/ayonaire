@@ -307,7 +307,7 @@ const LearningRemindersModal = ({
             disabled={!time || createReminder.isPending}
           >
             {createReminder.isPending && (
-              <span role="status" aria-label="Loading" className="inline-block h-2 w-8 animate-pulse rounded-full bg-[#f0d2c4] motion-reduce:animate-none" />
+              <span role="status" aria-label="Loading" className="inline-block h-2 w-8 animate-pulse rounded-full bg-gray-200 motion-reduce:animate-none" />
             )}
             Save Reminder
           </Button>

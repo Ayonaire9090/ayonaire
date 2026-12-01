@@ -132,6 +132,7 @@ export const FeedNewPost = ({ channel }: FeedNewPostProps = {}) => {
                     className="flex items-center gap-1 text-gray-500 hover:text-gray-800 transition-colors"
                   >
                     <Tag className="w-4 h-4" />
+                    {!selectedTag && <span className="text-xs font-medium">Add tag</span>}
                     {selectedTag && (
                       <span className="bg-gray-100 text-gray-700 text-xs font-medium px-2 py-0.5 rounded-full">
                         #{selectedTag}

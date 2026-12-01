@@ -1,7 +1,7 @@
 ﻿"use client";
 import { StudentLoadingSkeleton } from "@/components/dashboard/student-loading-skeleton";
 import { useEffect, useState } from "react";
-import { Eye, Copy, Pencil, Trash2, Search, MessageCircle, Users2, Megaphone } from "lucide-react";
+import { Eye, Copy, Pencil, Trash2, Search } from "lucide-react";
 import { toast } from "sonner";
 import { FeedNewPost } from "./_components/feed-new-post";
 import { FeedPost } from "./_components/feed-post";
@@ -15,7 +15,7 @@ import { useFeedRealtimeSync } from "@/hooks/socket/use-feed-realtime-sync";
 import { useAuthStore } from "@/store/auth.store";
 import { FeedPostData, mapFeedRecordToFeedPost } from "./_components/feed-data";
 import { motion, useReducedMotion } from "framer-motion";
-import Link from "next/link";
+import { FeedLeaderBoard } from "./_components/feed-leaderboard";
 import { useQuery } from "@tanstack/react-query";
 import { feedsApi } from "@/lib/api/endpoints/feeds";
 
@@ -112,8 +112,9 @@ export default function StudentFeedPage() {
   };
 
   return (
-    <div className="mx-auto w-full max-w-[1050px] px-4 pb-28 pt-5 sm:px-6 lg:pt-7">
-      <header className="mb-4 rounded-2xl border border-border bg-card px-5 pt-5 sm:px-7 sm:pt-6"><div className="flex flex-wrap items-end justify-between gap-3"><div><p className="text-xs font-medium text-muted-foreground">Ayonaire / Community</p><h1 className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">Community feed</h1></div></div><nav aria-label="Community spaces" className="mt-5 flex gap-1 overflow-x-auto border-t border-border pt-1 text-sm"><Link href="/dashboard/student/feed" aria-current="page" className="flex shrink-0 items-center gap-2 border-b-2 border-foreground px-3 py-3 font-semibold text-foreground"><MessageCircle className="size-4" />Feed</Link><Link href="/dashboard/student/feed/general-discussion" className="flex shrink-0 items-center gap-2 border-b-2 border-transparent px-3 py-3 text-muted-foreground transition hover:text-foreground"><Users2 className="size-4" />Discussions</Link><Link href="/dashboard/student/feed/ask-for-help" className="shrink-0 border-b-2 border-transparent px-3 py-3 text-muted-foreground transition hover:text-foreground">Ask for help</Link><Link href="/dashboard/student/feed/announcements" className="flex shrink-0 items-center gap-2 border-b-2 border-transparent px-3 py-3 text-muted-foreground transition hover:text-foreground"><Megaphone className="size-4" />Announcements</Link></nav></header>
+    <div className="mx-auto w-full max-w-[1400px] px-4 pb-28 pt-5 sm:px-6 lg:pt-7">
+      <header className="mb-4"><h1 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">Feed</h1></header>
+      <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_320px] xl:items-start">
       <div className="flex min-w-0 flex-col gap-4">
         <FeedNewPost />
         {linkedPostId && linkedPost.isError && <div role="alert" className="rounded-xl border border-border bg-card p-4 text-sm text-muted-foreground">Could not open the linked post. It may have been removed.</div>}
@@ -160,6 +161,8 @@ export default function StudentFeedPage() {
           )}
           {!isLoading && !isError && (data?.data?.length ?? 0) >= limit && <button type="button" disabled={isFetching} onClick={() => setLimit((current) => current + 20)} className="mx-auto my-3 rounded-full border border-border bg-card px-5 py-2 text-sm font-medium text-foreground transition hover:bg-muted disabled:opacity-50">{isFetching ? "Loading…" : "Load more posts"}</button>}
         </div>
+      </div>
+      <aside className="xl:sticky xl:top-4"><FeedLeaderBoard /></aside>
       </div>
       <FeedReportModal
         feedId={reportingFeedId}

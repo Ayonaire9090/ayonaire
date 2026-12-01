@@ -136,7 +136,7 @@ export const FeedCreatePostModal = ({
               #{selectedTag}
             </span>
           ) : (
-            <span className="text-gray-400">Add a topic (optional)</span>
+            <span className="text-gray-400">Add a tag (optional)</span>
           )}
           <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
         </button>

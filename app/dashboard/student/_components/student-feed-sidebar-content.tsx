@@ -43,37 +43,8 @@ const LearningIcon = ({ className }: { className?: string }) => <HugeiconsIcon i
 const DiscussionIcon = ({ className }: { className?: string }) => <HugeiconsIcon icon={BubbleChatIcon} className={className} size={20} />;
 
 const spacesNav = [
-  { title: "Home feed", url: "/dashboard/student/feed", icon: HomeFeedIcon },
-  {
-    title: "Community",
-    url: "/dashboard/student/community",
-    icon: LayoutGrid,
-  },
-  {
-    title: "Announcements",
-    url: "/dashboard/student/feed/announcements",
-    icon: Megaphone,
-  },
-  {
-    title: "Introductions",
-    url: "/dashboard/student/feed/introductions",
-    icon: Users2,
-  },
-  {
-    title: "General Discussion",
-    url: "/dashboard/student/feed/general-discussion",
-    icon: DiscussionIcon,
-  },
-  {
-    title: "Leaderboard",
-    url: "/dashboard/student/feed/leaderboard",
-    icon: Trophy,
-  },
-  {
-    title: "Ask for Help",
-    url: "/dashboard/student/feed/ask-for-help",
-    icon: HelpCircle,
-  },
+  { title: "Feed", url: "/dashboard/student/feed", icon: HomeFeedIcon },
+  { title: "Leaderboard", url: "/dashboard/student/feed/leaderboard", icon: Trophy },
 ];
 
 const tagsNav = [
@@ -179,7 +150,7 @@ export function StudentFeedSidebarContent({
                   strokeWidth={3}
                 />
                 <span className="text-[10px] font-bold tracking-[0.14em] text-muted-foreground">
-                  COMMUNITY
+                  FEED
                 </span>
               </CollapsibleTrigger>
             )}
@@ -229,7 +200,7 @@ export function StudentFeedSidebarContent({
                   strokeWidth={3}
                 />
                 <span className="text-[10px] font-bold tracking-[0.14em] text-muted-foreground">
-                  EXPLORE TOPICS
+                  TAGS
                 </span>
               </CollapsibleTrigger>
             )}
