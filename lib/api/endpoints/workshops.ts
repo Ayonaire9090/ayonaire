@@ -2,6 +2,7 @@ import { apiClient } from "../client";
 import { ApiResponse } from "../types";
 
 export interface CreateWorkshopPayload {
+  recordingOrganizer?: string;
   courseId: string;
   lessonId: string;
   title: string;
@@ -20,6 +21,7 @@ export interface EditWorkshopPayload extends Partial<CreateWorkshopPayload> {
 }
 
 export interface WorkshopRecord {
+  recordingOrganizer?: string;
   id: string;
   course: { id: string; title: string };
   lesson: { id: string; title: string };
@@ -52,6 +54,7 @@ export interface WorkshopListData {
 }
 
 export const workshopsApi = {
+  recordingOrganizers: () => apiClient<ApiResponse<string[]>>("/api/v1/workshop/recording-organizers", { requireAuth: true }),
   courses: () => apiClient<ApiResponse<{ _id: string; title: string }[]>>("/api/v1/workshop/courses", { requireAuth: true }),
   lessons: (courseId: string) => apiClient<ApiResponse<{ _id: string; title: string; module?: { title: string } }[]>>(`/api/v1/workshop/courses/${courseId}/lessons`, { requireAuth: true }),
   uploadRecording: (id: string, file: File) => {

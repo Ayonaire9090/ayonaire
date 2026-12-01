@@ -1,5 +1,7 @@
 "use client";
 
+import { useQuery } from "@tanstack/react-query";
+import { workshopsApi } from "@/lib/api/endpoints/workshops";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import {
@@ -27,9 +29,12 @@ const toDatetimeLocal = (iso: string) => {
 
 export function WorkshopEditModal({ workshopId, onClose }: WorkshopEditModalProps) {
   const { data, isLoading } = useGetWorkshopById(workshopId ?? "");
+  const { data: organizers } = useQuery({ queryKey: ["workshop-recording-organizers"], queryFn: workshopsApi.recordingOrganizers, enabled: !!workshopId });
   const editWorkshop = useEditWorkshopMutation();
 
   const [form, setForm] = useState({
+    recordingOrganizer: "",
+    platformType: "other",
     title: "",
     description: "",
     platformName: "",
@@ -42,6 +47,8 @@ export function WorkshopEditModal({ workshopId, onClose }: WorkshopEditModalProp
     if (data?.data) {
       const w = data.data;
       setForm({
+        recordingOrganizer: w.recordingOrganizer ?? "",
+        platformType: w.platform?.type ?? "other",
         title: w.title,
         description: w.description,
         platformName: w.platform?.name ?? "",
@@ -57,12 +64,13 @@ export function WorkshopEditModal({ workshopId, onClose }: WorkshopEditModalProp
     editWorkshop.mutate(
       {
         workShopId: workshopId,
+        recordingOrganizer: form.recordingOrganizer,
         title: form.title,
         description: form.description,
         platform: {
           name: form.platformName || "Custom",
           link: form.platformLink,
-          type: "other",
+          type: form.platformType,
         },
         startDate: new Date(form.startDate).toISOString(),
         endDate: new Date(form.endDate).toISOString(),
@@ -129,6 +137,7 @@ export function WorkshopEditModal({ workshopId, onClose }: WorkshopEditModalProp
               </div>
             </div>
 
+            <label className="flex flex-col gap-1.5 text-sm">Recording organizer<select className="rounded-md border p-2" value={form.recordingOrganizer} onChange={e => setForm(f => ({ ...f, recordingOrganizer: e.target.value }))}><option value="">No automatic recording</option>{organizers?.data?.map(email => <option key={email} value={email}>{email}</option>)}</select></label>
             <div className="grid grid-cols-2 gap-3">
               <div className="flex flex-col gap-1.5">
                 <Label htmlFor="edit-workshop-start">Start</Label>
