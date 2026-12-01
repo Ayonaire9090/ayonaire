@@ -14,9 +14,13 @@ import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { AdminDashboardButton } from "./admin-dashboard-button";
+import { useQuery } from "@tanstack/react-query";
+import { workshopsApi } from "@/lib/api/endpoints/workshops";
 import { useCreateWorkshopMutation } from "@/hooks/api/use-workshops";
 
 const emptyForm = {
+  courseId: "",
+  lessonId: "",
   title: "",
   description: "",
   platformName: "",
@@ -29,9 +33,12 @@ export const AdminDashboardUploadLiveClassButton = () => {
   const [open, setOpen] = useState(false);
   const [form, setForm] = useState(emptyForm);
   const { mutate, isPending } = useCreateWorkshopMutation();
+  const { data: courses } = useQuery({ queryKey: ["workshop-courses"], queryFn: workshopsApi.courses, enabled: open });
+  const { data: lessons } = useQuery({ queryKey: ["workshop-lessons", form.courseId], queryFn: () => workshopsApi.lessons(form.courseId), enabled: open && !!form.courseId });
 
   const handleSubmit = () => {
     if (
+      !form.courseId || !form.lessonId ||
       !form.title.trim() ||
       !form.description.trim() ||
       !form.platformLink.trim() ||
@@ -49,6 +56,8 @@ export const AdminDashboardUploadLiveClassButton = () => {
 
     mutate(
       {
+        courseId: form.courseId,
+        lessonId: form.lessonId,
         title: form.title.trim(),
         description: form.description.trim(),
         platform: {
@@ -65,8 +74,8 @@ export const AdminDashboardUploadLiveClassButton = () => {
           setForm(emptyForm);
           setOpen(false);
         },
-        onError: () => {
-          toast.error("Couldn't create the workshop. Please try again.");
+        onError: (error) => {
+          toast.error(error instanceof Error ? error.message : "Could not create the workshop.");
         },
       },
     );
@@ -87,6 +96,17 @@ export const AdminDashboardUploadLiveClassButton = () => {
           </DialogHeader>
 
           <div className="flex flex-col gap-4 py-2">
+            <label className="flex flex-col gap-1.5 text-sm">Course
+              <select className="rounded-md border p-2" value={form.courseId} onChange={e => setForm(f => ({ ...f, courseId: e.target.value, lessonId: "" }))}>
+                <option value="">Select a course</option>{courses?.data?.map(c => <option key={c._id} value={c._id}>{c.title}</option>)}
+              </select>
+            </label>
+            <label className="flex flex-col gap-1.5 text-sm">Lesson for the recording
+              <select className="rounded-md border p-2" value={form.lessonId} onChange={e => setForm(f => ({ ...f, lessonId: e.target.value }))} disabled={!form.courseId}>
+                <option value="">Select a lesson</option>{lessons?.data?.map(l => <option key={l._id} value={l._id}>{l.module?.title ? `${l.module.title} ? ` : ""}{l.title}</option>)}
+              </select>
+              {form.courseId && lessons?.data?.length === 0 && <span>Create a published, unlocked lesson in this course first.</span>}
+            </label>
             <div className="flex flex-col gap-1.5">
               <Label htmlFor="workshop-title">Title</Label>
               <Input

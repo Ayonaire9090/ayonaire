@@ -10,6 +10,7 @@ export interface WorkshopCalendarCardProps {
   time: string;
   title: string;
   author: string;
+  courseTitle: string;
   link?: string;
   className?: string;
 }
@@ -22,6 +23,7 @@ export const WorkshopCalendarCard = ({
   time,
   title,
   author,
+  courseTitle,
   link,
   className = "",
 }: WorkshopCalendarCardProps) => {
@@ -70,7 +72,7 @@ export const WorkshopCalendarCard = ({
           </h3>
           <div className="mt-2 flex items-center justify-between gap-3">
             <p className="min-w-0 truncate text-gray-500 text-xs sm:text-sm">
-              By {author}
+              {courseTitle} ? By {author}
             </p>
             <a
               href={link || undefined}

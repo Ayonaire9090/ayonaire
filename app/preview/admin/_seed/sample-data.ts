@@ -920,6 +920,8 @@ export const SAMPLE_TEAM_MEMBERS: UserProfile[] = [
 export const SAMPLE_WORKSHOPS: WorkshopRecord[] = [
   {
     id: "workshop-1",
+    course: { id: "course-1", title: "Sample course" },
+    lesson: { id: "lesson-1", title: "Sample lesson" },
     title: "Live Q&A: Data Pipelines",
     description: "Open Q&A session on the Module 4 data pipeline assignment.",
     platform: { name: "Zoom", link: "https://zoom.us/j/sample1", type: "video-call" },
@@ -932,6 +934,8 @@ export const SAMPLE_WORKSHOPS: WorkshopRecord[] = [
   },
   {
     id: "workshop-2",
+    course: { id: "course-2", title: "Sample course" },
+    lesson: { id: "lesson-2", title: "Sample lesson" },
     title: "Intro to Data Analytics",
     description: "Kickoff session for the new Data Analytics Fundamentals cohort.",
     platform: { name: "Google Meet", link: "https://meet.google.com/sample2", type: "video-call" },
@@ -944,6 +948,8 @@ export const SAMPLE_WORKSHOPS: WorkshopRecord[] = [
   },
   {
     id: "workshop-3",
+    course: { id: "course-3", title: "Sample course" },
+    lesson: { id: "lesson-3", title: "Sample lesson" },
     title: "Career Coaching Office Hours",
     description: "Drop-in resume and interview prep session.",
     platform: { name: "Zoom", link: "https://zoom.us/j/sample3", type: "video-call" },
@@ -956,6 +962,8 @@ export const SAMPLE_WORKSHOPS: WorkshopRecord[] = [
   },
   {
     id: "workshop-4",
+    course: { id: "course-4", title: "Sample course" },
+    lesson: { id: "lesson-4", title: "Sample lesson" },
     title: "Python DSA Recap",
     description: "Review session covering trees and graphs.",
     platform: { name: "Zoom", link: "https://zoom.us/j/sample4", type: "video-call" },

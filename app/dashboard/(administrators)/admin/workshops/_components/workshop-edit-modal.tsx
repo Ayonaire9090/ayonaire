@@ -62,7 +62,7 @@ export function WorkshopEditModal({ workshopId, onClose }: WorkshopEditModalProp
         platform: {
           name: form.platformName || "Custom",
           link: form.platformLink,
-          type: "video-call",
+          type: "other",
         },
         startDate: new Date(form.startDate).toISOString(),
         endDate: new Date(form.endDate).toISOString(),

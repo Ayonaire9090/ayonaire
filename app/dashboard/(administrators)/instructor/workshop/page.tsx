@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { WorkshopRecordings } from "@/components/dashboard/workshop-recordings";
 import { DateRange } from "react-day-picker";
 import { DashboardHeader } from "@/components/dashboard/dashboard-header";
 import { useGetWorkshops } from "@/hooks/api/use-workshops";
@@ -115,6 +116,7 @@ export default function InstructorWorkshopPage() {
           </div>
         )}
       </div>
+      <WorkshopRecordings workshops={data?.data?.workshops ?? []} />
     </>
   );
 }

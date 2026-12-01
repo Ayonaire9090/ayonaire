@@ -16,6 +16,7 @@ import { useGetWorkshops, useDeleteWorkshopMutation } from "@/hooks/api/use-work
 import { mapWorkshopRecordToRow, workshopStatusStyles, WorkshopRow } from "./_components/workshops-data";
 import { WorkshopEditModal } from "./_components/workshop-edit-modal";
 import Link from "next/link";
+import { WorkshopRecordings } from "@/components/dashboard/workshop-recordings";
 
 function WorkshopActions({
   workshop,
@@ -140,6 +141,7 @@ export default function AdminWorkshopsPage() {
         )}
       </div>
 
+      <WorkshopRecordings workshops={data?.data?.workshops ?? []} />
       <WorkshopEditModal workshopId={editingId} onClose={() => setEditingId(null)} />
     </div>
   );

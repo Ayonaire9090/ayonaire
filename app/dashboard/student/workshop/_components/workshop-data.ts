@@ -12,6 +12,7 @@ export interface StudentWorkshop {
   id: string;
   title: string;
   author: string;
+  courseTitle: string;
   platform: string;
   link: string;
   month: string;
@@ -52,6 +53,7 @@ export function mapWorkshopRecordToStudentWorkshop(
     id: workshop.id,
     title: workshop.title,
     author,
+    courseTitle: workshop.course.title,
     platform: workshop.platform?.name || "-",
     link: workshop.platform?.link || "",
     month: format(startDate, "MMM"),

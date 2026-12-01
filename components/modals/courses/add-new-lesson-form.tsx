@@ -72,6 +72,7 @@ export function AddNewLessonForm({
         order,
         duration: 0,
         isFreePreview: freePreview,
+        isLocked: false,
       });
 
       const lessonId = (res.data as any)?._id;

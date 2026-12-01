@@ -2,6 +2,8 @@ import { apiClient } from "../client";
 import { ApiResponse } from "../types";
 
 export interface CreateWorkshopPayload {
+  courseId: string;
+  lessonId: string;
   title: string;
   description: string;
   platform: {
@@ -19,6 +21,8 @@ export interface EditWorkshopPayload extends Partial<CreateWorkshopPayload> {
 
 export interface WorkshopRecord {
   id: string;
+  course: { id: string; title: string };
+  lesson: { id: string; title: string };
   title: string;
   description: string;
   platform: {
@@ -48,6 +52,12 @@ export interface WorkshopListData {
 }
 
 export const workshopsApi = {
+  courses: () => apiClient<ApiResponse<{ _id: string; title: string }[]>>("/api/v1/workshop/courses", { requireAuth: true }),
+  lessons: (courseId: string) => apiClient<ApiResponse<{ _id: string; title: string; module?: { title: string } }[]>>(`/api/v1/workshop/courses/${courseId}/lessons`, { requireAuth: true }),
+  uploadRecording: (id: string, file: File) => {
+    const body = new FormData(); body.append("video", file);
+    return apiClient<ApiResponse>(`/api/v1/workshop/${id}/recording`, { method: "POST", body, requireAuth: true });
+  },
   create: (payload: CreateWorkshopPayload) =>
     apiClient<ApiResponse<WorkshopRecord>>("/api/v1/workshop", {
       method: "POST",

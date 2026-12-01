@@ -10,6 +10,7 @@ export interface WorkshopScheduleCardProps {
   day: string;
   title: string;
   author: string;
+  courseTitle: string;
   link?: string;
   endTime?: string;
   className?: string;
@@ -23,6 +24,7 @@ export const WorkshopScheduleCard = ({
   day,
   title,
   author,
+  courseTitle,
   link,
   endTime,
   className = "",
@@ -76,7 +78,7 @@ export const WorkshopScheduleCard = ({
               {title}
             </h3>
             <p className="text-gray-500 text-xs sm:text-sm mt-0.5">
-              By {author}
+              {courseTitle} ? By {author}
             </p>
           </div>
         </div>

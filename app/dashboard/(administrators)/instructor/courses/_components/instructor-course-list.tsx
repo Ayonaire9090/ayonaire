@@ -2,7 +2,6 @@
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { ProfileCourseCard } from "@/components/dashboard/profile/profile-course-card";
-import { InstructorCreateNewCourseCard } from "./instructor-create-new-course-card";
 import { Course } from "@/lib/api/endpoints/courses";
 import { useTogglePublishMutation } from "@/hooks/api/use-courses";
 
@@ -76,12 +75,10 @@ export function InstructorCourseList({ courses }: InstructorCourseListProps) {
               ]}
             />
           ))}
-          {/* Create New Course Card */}
-          <InstructorCreateNewCourseCard />
         </div>
       ) : (
         <div className="py-16 text-center flex justify-center w-full max-w-[420px] mx-auto">
-          <InstructorCreateNewCourseCard />
+          <p className="text-gray-500">No courses have been assigned to you yet.</p>
         </div>
       )}
     </div>
