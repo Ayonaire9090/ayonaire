@@ -1,5 +1,6 @@
 ﻿"use client";
 
+import { useState } from "react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { useChatFeatures } from "@/hooks/api/use-chat-features";
@@ -11,8 +12,9 @@ export function StudentGroupMessagesHeader({ messageImage, messageHeadingTitle =
   messageImage?: string; messageHeadingTitle?: string; messageHeadingDescription?: string; type?: "group" | "individual"; online?: boolean; lastSeen?: string; room?: RoomRecord; onToggleDetails?: () => void; detailsOpen?: boolean; search?: string; onSearchChange?: (value: string) => void; onOpenFiles?: () => void; onOpenPins?: () => void; onOpenEvents?: () => void;
 }) {
   const { preference } = useChatFeatures(room?.id ?? "");
+  const [searchOpen, setSearchOpen] = useState(false);
   return (
-    <header className="flex min-h-16 shrink-0 items-center justify-between gap-2 border-b border-border/70 bg-card px-4 sm:px-5">
+    <header className="flex min-h-16 shrink-0 flex-wrap items-center justify-between gap-2 border-b border-border/70 bg-card px-3 py-2 sm:flex-nowrap sm:px-5">
       <div className="flex min-w-0 items-center gap-2.5">
         {type === "group" ? (
           <Hash className="size-4 shrink-0 text-muted-foreground" />
@@ -37,14 +39,14 @@ export function StudentGroupMessagesHeader({ messageImage, messageHeadingTitle =
       </div>
       <div className="flex shrink-0 items-center gap-1">
         {onSearchChange && (
-          <label className="flex items-center gap-1.5 rounded-lg border border-border/70 bg-muted/30 px-2.5">
+          <label className="hidden items-center gap-1.5 rounded-lg border border-border/70 bg-muted/30 px-2.5 sm:flex">
             <Search className="size-3.5 text-muted-foreground" />
             <input
               value={search}
               onChange={(event) => onSearchChange(event.target.value)}
               aria-label="Search messages"
               placeholder="Search messages"
-              className="w-16 bg-transparent py-1.5 text-xs outline-none placeholder:text-muted-foreground sm:w-32 lg:w-44"
+              className="min-w-0 flex-1 bg-transparent py-2 text-xs outline-none placeholder:text-muted-foreground sm:w-32 sm:flex-none lg:w-44"
             />
             {search && (
               <button
@@ -57,6 +59,7 @@ export function StudentGroupMessagesHeader({ messageImage, messageHeadingTitle =
             )}
           </label>
         )}
+        {onSearchChange && <button type="button" aria-label={searchOpen ? "Close search" : "Search messages"} aria-expanded={searchOpen} onClick={() => { setSearchOpen(!searchOpen); if (searchOpen) onSearchChange(""); }} className="grid size-8 place-items-center rounded-lg border border-border/70 text-muted-foreground hover:bg-muted sm:hidden"><Search className="size-4" /></button>}
         {room && (
           <button
             type="button"
@@ -133,6 +136,7 @@ export function StudentGroupMessagesHeader({ messageImage, messageHeadingTitle =
           </DropdownMenuContent>
         </DropdownMenu>
       </div>
+      {searchOpen && onSearchChange && <label className="flex w-full items-center gap-2 rounded-lg border border-border bg-muted/30 px-3 sm:hidden"><Search className="size-4 shrink-0 text-muted-foreground" /><input value={search} onChange={event => onSearchChange(event.target.value)} aria-label="Search messages" placeholder="Search messages" className="min-w-0 flex-1 bg-transparent py-2 text-sm outline-none" /><button type="button" aria-label="Close search" onClick={() => { onSearchChange(""); setSearchOpen(false); }}><X className="size-4 text-muted-foreground" /></button></label>}
     </header>
   );
 }

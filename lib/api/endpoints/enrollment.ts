@@ -72,6 +72,10 @@ export const enrollmentApi = {
     apiClient<ApiResponse<Enrollment[]>>("/api/v1/enrollment/enrolled-courses", {
       method: "GET",
       requireAuth: true,
+    }).catch((error) => {
+      // Older backend deployments use this original spelling.
+      if (error?.status !== 404) throw error;
+      return apiClient<ApiResponse<Enrollment[]>>("/api/v1/enrollment/enrolled-coures", { method: "GET", requireAuth: true });
     }),
 
   getCompletedCourses: () =>

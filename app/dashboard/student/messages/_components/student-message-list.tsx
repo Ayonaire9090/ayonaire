@@ -72,10 +72,10 @@ export const StudentMessageList = ({
   };
 
   return (
-    <div className="flex-1 min-h-0 relative flex flex-col">
+    <div className="flex-1 min-h-0 min-w-0 relative flex flex-col">
       <div
         ref={containerRef}
-        className="flex-1 overflow-y-auto bg-background px-3 py-5 md:px-5"
+        className="min-w-0 flex-1 overflow-x-hidden overflow-y-auto bg-background px-2 py-3 sm:px-3 md:px-5 md:py-5"
       >
         <div className="mx-auto flex w-full max-w-[920px] flex-col gap-0.5">
           {onLoadOlder && <button type="button" disabled={loadingOlder} onClick={onLoadOlder} className="mx-auto my-2 rounded-full border border-border px-4 py-1.5 text-xs font-medium text-muted-foreground hover:bg-accent disabled:opacity-50">{loadingOlder ? "Loading earlier messages…" : "Load earlier messages"}</button>}
@@ -121,7 +121,7 @@ export const StudentMessageList = ({
       {showScrollBtn && (
         <button
           onClick={scrollToBottom}
-          className="absolute bottom-6 right-6 z-10 flex size-10 items-center justify-center rounded-full border border-border bg-card text-muted-foreground shadow-md transition-all hover:text-foreground hover:shadow-lg"
+          className="absolute bottom-3 right-3 z-10 flex size-10 items-center justify-center rounded-full border border-border bg-card text-muted-foreground shadow-md transition-all hover:text-foreground hover:shadow-lg"
           aria-label="Scroll to bottom"
         >
           <ChevronDown className="w-5 h-5" />

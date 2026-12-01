@@ -7,7 +7,6 @@ import {
   MessageSquare,
   BookOpen,
   Video,
-  Briefcase,
   LayoutTemplate,
 } from "lucide-react";
 import Link from "next/link";
@@ -21,11 +20,6 @@ import { useNotificationInbox } from "@/components/dashboard/notification-inbox"
 const headerNav = [
   { title: "Feed", url: "/dashboard/student/feed", icon: LayoutTemplate },
   { title: "Workshop", url: "/dashboard/student/workshop", icon: Video },
-  {
-    title: "Job Fair Sessions",
-    url: "/dashboard/student/job-sessions",
-    icon: Briefcase,
-  },
   { title: "Courses", url: "/dashboard/student/courses", icon: BookOpen },
   {
     title: "Messages",

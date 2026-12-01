@@ -19,7 +19,6 @@ import {
 } from "@/components/ui/dialog";
 import { Checkbox } from "@/components/ui/checkbox";
 import {
-  useGetCompletedCourses,
   useGetEnrolledCourses,
 } from "@/hooks/api/use-enrollment";
 import { Enrollment } from "@/lib/api/endpoints/enrollment";
@@ -50,22 +49,14 @@ function StudentCoursesContent() {
   // than filtering against a guessed field.
   const tabs = ["All", "In Progress", "Completed"];
 
-  const { data, isLoading, isError } = useGetEnrolledCourses();
-  const {
-    data: completedData,
-    isLoading: isCompletedLoading,
-    isError: isCompletedError,
-  } = useGetCompletedCourses();
-  const completedCourseIds = new Set(
-    (completedData?.data ?? []).map((enrollment) => getCourseId(enrollment)),
-  );
+  const { data, isLoading, isError, error, refetch } = useGetEnrolledCourses();
 
   const allCourses = (data?.data ?? []).map((enrollment) => {
     const course =
       typeof enrollment.course === "string" ? null : enrollment.course;
     const courseId = getCourseId(enrollment);
     const status = deriveStatus(
-      enrollment.completed || completedCourseIds.has(courseId),
+      enrollment.completed,
       enrollment.progress,
     );
 
@@ -192,13 +183,14 @@ function StudentCoursesContent() {
 
         {/* Courses Grid */}
         <div className="w-full max-w-7xl px-4 lg:px-8 mx-auto py-6 lg:py-8">
-          {isLoading || isCompletedLoading ? (
+          {isLoading ? (
             <div className="flex items-center justify-center py-20">
               <StudentLoadingSkeleton variant="cards" />
             </div>
-          ) : isError || isCompletedError ? (
-            <div className="flex items-center justify-center py-20 text-[15px] text-red-500">
-              Failed to load courses. Please try again.
+          ) : isError ? (
+            <div role="alert" className="flex flex-col items-center justify-center gap-3 py-20 text-center text-sm text-gray-600">
+              <p>Could not load your courses. {error instanceof Error && error.message === "Unauthorized: No token available" ? "Please sign in again." : "Check your connection and try again."}</p>
+              <button type="button" onClick={() => refetch()} className="font-semibold text-gray-900 underline underline-offset-4">Try again</button>
             </div>
           ) : filteredCourses.length > 0 ? (
             <div className="grid w-full auto-rows-fr grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
