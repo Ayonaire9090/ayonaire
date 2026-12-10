@@ -34,7 +34,7 @@ export default function SignInPage() {
 
     try {
       const res = await login({
-        email: formData.email,
+        email: formData.email.trim(),
         password: formData.password,
       });
       if (res.success) {
@@ -43,7 +43,8 @@ export default function SignInPage() {
           throw new Error("User data not found in response");
         }
         toast.success("Signed in successfully!");
-        router.push(`/dashboard/${normalizeDashboardRole(user.role)}`);
+        const apply = new URLSearchParams(window.location.search).get("apply") === "1";
+        router.push(apply && normalizeDashboardRole(user.role) === "student" ? "/auth/instructor/complete-profile" : `/dashboard/${normalizeDashboardRole(user.role)}`);
       }
     } catch (error: any) {
       console.error("Sign in failed:", error);
@@ -65,7 +66,7 @@ export default function SignInPage() {
     <>
       {/* Header */}
       <AuthHeader
-        title="Welcome back, Ayo"
+        title="Welcome back"
         description="Sign in to continue to your account"
         className="mb-7"
       />

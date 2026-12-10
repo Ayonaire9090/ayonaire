@@ -24,7 +24,7 @@ export function AuthFooter({
   promptText,
   actionText,
   actionHref,
-  showSocialLogin = true,
+  showSocialLogin = false,
   onGoogleClick,
   onFacebookClick,
   className,

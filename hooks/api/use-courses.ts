@@ -24,10 +24,11 @@ export const useGetCourseById = (courseId: string) => {
   });
 };
 
-export const useGetCourseCategories = () => {
+export const useGetCourseCategories = (enabled = true) => {
   return useQuery({
     queryKey: [...queryKeys.courses.all, "categories"] as const,
     queryFn: () => coursesApi.getCategories(),
+    enabled,
   });
 };
 

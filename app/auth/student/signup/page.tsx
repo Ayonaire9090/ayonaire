@@ -32,15 +32,15 @@ export default function SignUpPage() {
 
     try {
       await register({
-        name: formData.name,
-        email: formData.email,
+        name: formData.name.trim(),
+        email: formData.email.trim(),
         password: formData.password,
       });
 
       toast.success("Account created! Please verify your email.");
       // Redirect to verify email page
       router.push(
-        `/auth/verify-email?email=${encodeURIComponent(formData.email)}&type=student`,
+        `/auth/verify-email?email=${encodeURIComponent(formData.email.trim())}&type=student`,
       );
     } catch (error: any) {
       console.error("Sign up failed:", error);

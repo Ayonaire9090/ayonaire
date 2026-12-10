@@ -17,7 +17,7 @@ const emptyForm = { recordingOrganizer: "", courseId: "", lessonId: "", title: "
 const steps = ["Workshop details", "Schedule & meeting", "Recording & review"];
 const selectClass = "h-11 w-full rounded-xl border border-input bg-background px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50";
 
-export const AdminDashboardUploadLiveClassButton = () => {
+export const AdminDashboardUploadLiveClassButton = ({ inline = false }: { inline?: boolean }) => {
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
   const [form, setForm] = useState(emptyForm);
@@ -55,7 +55,7 @@ export const AdminDashboardUploadLiveClassButton = () => {
   const lessonName = lessons.data?.data?.find((item) => item._id === form.lessonId)?.title;
 
   return <>
-    <AdminDashboardButton title="Create Workshop" icon={Plus} onClick={() => setOpen(true)} />
+    {inline ? <Button type="button" onClick={() => setOpen(true)}><Plus className="size-4" /> Create workshop</Button> : <AdminDashboardButton title="Create Workshop" icon={Plus} onClick={() => setOpen(true)} />}
     <Dialog open={open} onOpenChange={close}>
       <DialogContent className="max-h-[90dvh] gap-0 overflow-y-auto rounded-2xl p-0 sm:max-w-2xl">
         <DialogHeader className="border-b px-6 pb-5 pt-6 sm:px-8">

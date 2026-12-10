@@ -32,9 +32,7 @@ function VerifyEmailContent() {
 
   const type = searchParams.get("type") || "student";
 
-  // Get email from query params or use fallback
-  const fallbackEmail = type === "admin" ? "admin@example.com" : type === "instructor" ? "instructor@example.com" : "student@example.com";
-  const email = searchParams.get("email") || fallbackEmail;
+  const email = searchParams.get("email") || "";
 
   // Countdown timer for resend
   useEffect(() => {
@@ -47,7 +45,7 @@ function VerifyEmailContent() {
   }, [countdown]);
 
   const handleResendCode = async () => {
-    if (!canResend) return;
+    if (!canResend || !email) return;
 
     try {
       await resendEmail({ email });
@@ -66,15 +64,13 @@ function VerifyEmailContent() {
     if (otp.length !== 6) return;
 
     try {
-      await verifyEmail({ token: otp });
+      await verifyEmail({ token: otp, ...(email ? { email } : {}) });
       toast.success("Email verified successfully!");
       
-      if (type === "admin") {
-        router.push("/auth/admin/complete-profile");
-      } else if (type === "instructor") {
-        router.push("/auth/instructor/complete-profile");
+      if (type === "instructor") {
+        router.push("/auth/instructor/signin?apply=1");
       } else {
-        router.push("/auth/student/signin");
+        router.push(type === "admin" ? "/auth/admin/signin" : "/auth/student/signin");
       }
     } catch (error: any) {
       console.error("Verification failed:", error);
@@ -89,7 +85,7 @@ function VerifyEmailContent() {
         title="Verify your email"
         description={
           <>
-            We&apos;ve sent a 6-digit code to
+            {email ? "We've sent a 6-digit code to" : "Enter the 6-digit code sent to your email."}
             <br />
             <span className="text-foreground font-medium">{email}</span>
           </>
@@ -122,7 +118,7 @@ function VerifyEmailContent() {
 
         {/* Resend Timer */}
         <p className="text-center text-sm text-muted-foreground">
-          {canResend ? (
+          {!email ? <span>Return to sign-up to request another code.</span> : canResend ? (
             <button
               type="button"
               onClick={handleResendCode}

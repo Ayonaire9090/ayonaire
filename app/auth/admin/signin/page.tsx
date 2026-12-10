@@ -34,7 +34,7 @@ export default function SignInPage() {
 
     try {
       const res = await login({
-        email: formData.email,
+        email: formData.email.trim(),
         password: formData.password,
       });
       if (res.success) {
@@ -65,7 +65,7 @@ export default function SignInPage() {
     <>
       {/* Header */}
       <AuthHeader
-        title="Welcome back, Ayo"
+        title="Welcome back"
         description="Sign in to continue to your account"
         className="mb-7"
       />
@@ -160,8 +160,8 @@ export default function SignInPage() {
 
       {/* Footer with social login and navigation */}
       <AuthFooter
-        promptText="Don't have an account?"
-        actionText="Sign up for free"
+        promptText="Need admin access?"
+        actionText="About invitations"
         actionHref="/auth/admin/signup"
         onGoogleClick={handleGoogleSignIn}
         onFacebookClick={handleFacebookSignIn}

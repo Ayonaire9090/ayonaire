@@ -11,7 +11,6 @@ import {
 } from "@/components/ui/app-dropdown";
 import { Button } from "@/components/ui/button";
 import { MoreVertical } from "lucide-react";
-import { AdminDashboardUploadLiveClassButton } from "@/components/dashboard/admin-dashboard-upload-live-class-button";
 import { useGetWorkshops, useDeleteWorkshopMutation } from "@/hooks/api/use-workshops";
 import { mapWorkshopRecordToRow, workshopStatusStyles, WorkshopRow } from "./_components/workshops-data";
 import { WorkshopEditModal } from "./_components/workshop-edit-modal";
@@ -115,15 +114,17 @@ export default function AdminWorkshopsPage() {
 
   return (
     <div className="flex flex-col gap-0 pb-4">
-      <div className="flex items-center justify-between px-4 lg:px-0">
+      <div className="px-4 lg:px-0">
         <DashboardHeader
           title="Workshops"
           subTitle="Manage all scheduled live classes and workshops."
         />
-        <div className="flex flex-wrap gap-2"><CourseWorkshopSchedule /><AdminDashboardUploadLiveClassButton /></div>
       </div>
 
-      <Link href="/dashboard/admin/workshops/recordings" className="mt-4 self-start text-sm font-medium text-primary underline">Publish class recordings</Link>
+      <div className="mt-4 flex flex-wrap items-center gap-3 px-4 lg:px-0">
+        <CourseWorkshopSchedule />
+        <Link href="/dashboard/admin/workshops/recordings" className="text-sm font-medium text-primary underline">Publish class recordings</Link>
+      </div>
       <div className="mt-4 bg-white p-4 md:p-6 rounded-2xl">
         {isLoading ? (
           <div className="flex items-center justify-center py-16">

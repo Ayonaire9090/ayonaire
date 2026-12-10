@@ -78,12 +78,17 @@ function AuthPageContent() {
         className="mb-8"
       />
 
+      <div className="mb-6 flex rounded-xl bg-gray-100 p-1" aria-label="Account action">
+        <button type="button" onClick={() => router.replace("/auth?mode=signup")} aria-pressed={mode === "signup"} className={cn("flex-1 rounded-lg px-4 py-2 text-sm font-semibold", mode === "signup" ? "bg-white text-gray-900 shadow-sm" : "text-gray-500")}>Sign up</button>
+        <button type="button" onClick={() => router.replace("/auth?mode=signin")} aria-pressed={mode === "signin"} className={cn("flex-1 rounded-lg px-4 py-2 text-sm font-semibold", mode === "signin" ? "bg-white text-gray-900 shadow-sm" : "text-gray-500")}>Sign in</button>
+      </div>
       {/* Role Selection Cards */}
       <div className="space-y-4 mb-8">
         {roleOptions.map((option) => (
           <button
             key={option.id}
             type="button"
+            aria-pressed={selectedRole === option.id}
             onClick={() => setSelectedRole(option.id)}
             className={cn(
               "w-full flex items-center gap-4 p-4 rounded-xl border-2 transition-all duration-200 cursor-pointer text-left",

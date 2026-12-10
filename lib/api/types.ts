@@ -86,6 +86,7 @@ export interface AuthRegisterResponse {
 
 export interface VerifyEmailPayload {
   token: string;
+  email?: string;
 }
 
 export interface ResendVerificationEmailPayload {

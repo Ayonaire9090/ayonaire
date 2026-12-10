@@ -65,10 +65,10 @@ export function CourseWorkshopSchedule() {
     create.mutate({ ...payload, requestId: request.current.id });
   };
   return <>
-    <Button variant="outline" onClick={() => setOpen(true)}>Create recurring schedule</Button>
+    <Button onClick={() => setOpen(true)}>Create workshop</Button>
     <Dialog open={open} onOpenChange={value => { if (!create.isPending) setOpen(value); }}>
       <DialogContent className="max-h-[90dvh] overflow-y-auto sm:max-w-2xl">
-        <DialogHeader><DialogTitle>Create a recurring class schedule</DialogTitle><DialogDescription>Set the meeting details once, then choose a different lesson for each class. Times use your device time zone ({Intl.DateTimeFormat().resolvedOptions().timeZone}).</DialogDescription></DialogHeader>
+        <DialogHeader><DialogTitle>Create workshop</DialogTitle><DialogDescription>Set the meeting details once, then choose a different lesson for each class. Times use your device time zone ({Intl.DateTimeFormat().resolvedOptions().timeZone}).</DialogDescription></DialogHeader>
         <div className="space-y-4">
           <label className="block text-sm font-medium">Course<select className={field} value={course} onChange={e => { setCourse(e.target.value); setMapping({}); }}><option value="">Select a course</option>{courses.data?.data?.map(c => <option key={c._id} value={c._id}>{c.title}</option>)}</select></label>
           <label className="block text-sm font-medium">Class description<textarea className={field} value={description} onChange={e => setDescription(e.target.value)} /></label>
@@ -94,7 +94,7 @@ export function CourseWorkshopSchedule() {
           {dates.length > 0 && <section><h3 className="font-semibold">Choose one lesson for each class ({dates.length})</h3><p className="text-xs text-muted-foreground">Create published, unlocked lessons in the course first. Each recording will be attached to its selected lesson.</p><div className="mt-3 max-h-64 space-y-2 overflow-y-auto">{dates.slice(0, 100).map(date => <label key={date} className="grid items-center gap-2 text-sm sm:grid-cols-[150px_1fr]"><span>{new Date(`${date}T12:00:00`).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short", year: "numeric" })}</span><select className={field} value={mapping[date] ?? ""} onChange={e => setMapping(m => ({ ...m, [date]: e.target.value }))}><option value="">Select a lesson</option>{lessons.data?.data?.map(l => <option key={l._id} value={l._id}>{l.module?.title ? `${l.module.title} / ` : ""}{l.title}</option>)}</select></label>)}</div></section>}
           {error && <p role="alert" className="text-sm text-red-600">{error}</p>}
           <p className="text-xs text-muted-foreground">The meeting must still be recorded in Google Meet. Review the dates and lesson mapping before creating the schedule.</p>
-          <div className="flex justify-end gap-2"><Button variant="outline" disabled={create.isPending} onClick={() => setOpen(false)}>Cancel</Button><Button disabled={create.isPending} onClick={submit}>{create.isPending ? "Creating…" : "Create schedule"}</Button></div>
+          <div className="flex justify-end gap-2"><Button variant="outline" disabled={create.isPending} onClick={() => setOpen(false)}>Cancel</Button><Button disabled={create.isPending} onClick={submit}>{create.isPending ? "Creating…" : "Create workshop"}</Button></div>
         </div>
       </DialogContent>
     </Dialog>

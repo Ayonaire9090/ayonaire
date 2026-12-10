@@ -2,7 +2,7 @@ import { AdminDashboardAnalyticsCards } from "@/components/dashboard/admin-dashb
 import { DashboardSearch } from "@/components/dashboard/dashboard-search";
 import { AdminDashbordEnrolmentAnalytics } from "@/components/dashboard/admin-dashboard-enrolment-analytics";
 import { AdminDashboardRevenueAnalytics } from "@/components/dashboard/admin-dashboard-revenue-analytics";
-import { AdminDashboardUploadLiveClassButton } from "@/components/dashboard/admin-dashboard-upload-live-class-button";
+import { CourseWorkshopSchedule } from "@/components/dashboard/course-workshop-schedule";
 import { AdminDashboardPendingActionCard } from "@/components/dashboard/admin-dashboard-pending-action-card";
 import { AdminDashboardSystemHealthCard } from "@/components/dashboard/admin-dashboard-system-health-card";
 import { AdminDashboardOrderInfoCard } from "@/components/dashboard/admin-dashboard-order-info-card";
@@ -25,7 +25,7 @@ export default function AdminDashboardPage() {
       <div className="py-3 md:py-6">
         <div className="flex justify-between items-center gap-4 flex-wrap pb-6">
           <DashboardSearch />
-          <AdminDashboardUploadLiveClassButton />
+          <CourseWorkshopSchedule />
         </div>
         <AdminDashboardAnalyticsCards />
 

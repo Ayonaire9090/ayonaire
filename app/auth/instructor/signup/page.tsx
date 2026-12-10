@@ -32,8 +32,8 @@ export default function SignUpPage() {
 
     try {
       await register({
-        name: formData.name,
-        email: formData.email,
+        name: formData.name.trim(),
+        email: formData.email.trim(),
         password: formData.password,
       });
 
@@ -41,7 +41,7 @@ export default function SignUpPage() {
       // Redirect to verify email page
       // TODO: Update this routing logic when auto-login endpoint or token on register is available
       router.push(
-        `/auth/verify-email?email=${encodeURIComponent(formData.email)}&type=instructor`,
+        `/auth/verify-email?email=${encodeURIComponent(formData.email.trim())}&type=instructor`,
       );
     } catch (error: any) {
       console.error("Sign up failed:", error);
@@ -64,7 +64,7 @@ export default function SignUpPage() {
       {/* Header */}
       <AuthHeader
         title="Create new account"
-        description="Welcome, please enter your details to get started."
+        description="Create your account, then submit an instructor application for review."
         className="mb-7"
       />
 
@@ -179,9 +179,9 @@ export default function SignUpPage() {
 
       {/* Footer with social login and navigation */}
       <AuthFooter
-        promptText="Don't have an account?"
+        promptText="Already have an account?"
         actionText="Sign in"
-        actionHref="/auth/instructor/signin"
+        actionHref="/auth/instructor/signin?apply=1"
         onGoogleClick={handleGoogleSignUp}
         onFacebookClick={handleFacebookSignUp}
         className="mt-6"

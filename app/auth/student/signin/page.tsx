@@ -34,7 +34,7 @@ export default function SignInPage() {
 
     try {
       const res = await login({
-        email: formData.email,
+        email: formData.email.trim(),
         password: formData.password,
       });
       if (res.success) {
@@ -65,7 +65,7 @@ export default function SignInPage() {
     <>
       {/* Header */}
       <AuthHeader
-        title="Welcome back, Ayo"
+        title="Welcome back"
         description="Sign in to continue to your account"
         className="mb-7"
       />
