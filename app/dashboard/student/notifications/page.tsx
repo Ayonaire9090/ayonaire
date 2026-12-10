@@ -1,6 +1,5 @@
-import { DashboardHeader } from "@/components/dashboard/dashboard-header";
-import { NotificationInbox } from "@/components/dashboard/notification-inbox";
+import { redirect } from "next/navigation";
 
 export default function StudentNotificationsPage() {
-  return <><DashboardHeader title="Notifications" subTitle="Stay up to date" /><NotificationInbox /></>;
+  redirect("/dashboard/student");
 }

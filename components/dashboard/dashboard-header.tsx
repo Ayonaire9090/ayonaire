@@ -30,7 +30,8 @@ export function DashboardHeader({
   const router = useRouter();
   const pathname = usePathname();
   const { user } = useAuthStore();
-  const unreadCount = useNotificationInbox().data?.data?.unreadCount ?? 0;
+  const isStudent = pathname.startsWith("/dashboard/student");
+  const unreadCount = useNotificationInbox(!isStudent).data?.data?.unreadCount ?? 0;
 
   // Get the profile path based on route (update this later to be session based):
   const profilePath = pathname.includes("/admin")
@@ -47,7 +48,7 @@ export function DashboardHeader({
       : "/dashboard/admin/notifications/inbox"
     : pathname.includes("/instructor")
       ? "/dashboard/instructor/notifications"
-      : pathname.includes("/student") ? "/dashboard/student/notifications" : null;
+      : null;
   const settingsPath = pathname.includes("/admin")
     ? pathname.includes("/preview/admin")
       ? "/preview/admin/system-settings"
@@ -83,7 +84,7 @@ export function DashboardHeader({
             priority
           />
           <div className="flex items-center gap-2">
-            <button
+            {!isStudent && <button
               onClick={handleNotificationsClick}
               aria-label={`Notifications${unreadCount ? `, ${unreadCount} unread` : ""}`}
               className="relative flex h-10 w-10 items-center justify-center rounded-full hover:bg-black/5 transition-colors"
@@ -93,7 +94,7 @@ export function DashboardHeader({
                 stroke={1.8}
               />
               {unreadCount > 0 && <span className="absolute right-1 top-1 h-2.5 w-2.5 rounded-full bg-red-500" />}
-            </button>
+            </button>}
             <button
               onClick={handleSettingsClick}
               className="flex h-10 w-10 items-center justify-center rounded-full hover:bg-black/5 transition-colors"
@@ -158,14 +159,14 @@ export function DashboardHeader({
             >
               <IconSparkles className="h-5 w-5" />
             </button>
-            <button
+            {!isStudent && <button
               onClick={handleNotificationsClick}
               aria-label={`Notifications${unreadCount ? `, ${unreadCount} unread` : ""}`}
               className="relative flex h-12 w-12 items-center justify-center rounded-full bg-white hover:bg-white/80 transition-colors"
             >
               <IconBell className="h-5 w-5" />
               {unreadCount > 0 && <span className="absolute right-1 top-1 h-2.5 w-2.5 rounded-full bg-red-500" />}
-            </button>
+            </button>}
             <button
               onClick={handleSettingsClick}
               className="flex h-12 w-12 items-center justify-center rounded-full bg-white hover:bg-white/80 transition-colors"

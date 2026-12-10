@@ -11,23 +11,23 @@ interface InboxItem { _id: string; name: string; message: string; createdAt: str
 interface Inbox { items: InboxItem[]; unreadCount: number }
 const inboxKey = ["notification-inbox"] as const;
 
-export function useNotificationInbox() {
+export function useNotificationInbox(enabled = true) {
   const client = useQueryClient();
   const token = useAuthStore((state) => state.token);
   const userId = useAuthStore((state) => state.user?._id);
   const query = useQuery({
     queryKey: [...inboxKey, userId],
     queryFn: () => apiClient<ApiResponse<Inbox>>("/api/v1/notification/inbox/me"),
-    enabled: Boolean(token && userId),
+    enabled: Boolean(enabled && token && userId),
   });
   useEffect(() => {
-    if (!token) return;
+    if (!enabled || !token) return;
     const socket = getMessagingSocket();
     const refresh = () => { void client.invalidateQueries({ queryKey: inboxKey }); };
     socket.on("notification:new", refresh);
     socket.on("connect", refresh);
     return () => { socket.off("notification:new", refresh); socket.off("connect", refresh); };
-  }, [client, token]);
+  }, [client, enabled, token]);
   return query;
 }
 

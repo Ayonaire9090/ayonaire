@@ -17,6 +17,7 @@ import { mapWorkshopRecordToRow, workshopStatusStyles, WorkshopRow } from "./_co
 import { WorkshopEditModal } from "./_components/workshop-edit-modal";
 import Link from "next/link";
 import { WorkshopRecordings } from "@/components/dashboard/workshop-recordings";
+import { CourseWorkshopSchedule } from "@/components/dashboard/course-workshop-schedule";
 
 function WorkshopActions({
   workshop,
@@ -119,7 +120,7 @@ export default function AdminWorkshopsPage() {
           title="Workshops"
           subTitle="Manage all scheduled live classes and workshops."
         />
-        <AdminDashboardUploadLiveClassButton />
+        <div className="flex flex-wrap gap-2"><CourseWorkshopSchedule /><AdminDashboardUploadLiveClassButton /></div>
       </div>
 
       <Link href="/dashboard/admin/workshops/recordings" className="mt-4 self-start text-sm font-medium text-primary underline">Publish class recordings</Link>

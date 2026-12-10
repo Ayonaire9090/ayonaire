@@ -54,6 +54,8 @@ export interface WorkshopListData {
 }
 
 export const workshopsApi = {
+  createSchedule: (payload: { requestId: string; courseId: string; description: string; platformLink: string; recordingOrganizer: string; meetings: { lessonId: string; startDate: string; endDate: string }[] }) =>
+    apiClient<ApiResponse<{ created: number }>>("/api/v1/workshop/schedule", { method: "POST", body: JSON.stringify(payload), requireAuth: true }),
   recordingOrganizers: () => apiClient<ApiResponse<string[]>>("/api/v1/workshop/recording-organizers", { requireAuth: true }),
   courses: () => apiClient<ApiResponse<{ _id: string; title: string }[]>>("/api/v1/workshop/courses", { requireAuth: true }),
   lessons: (courseId: string) => apiClient<ApiResponse<{ _id: string; title: string; module?: { title: string } }[]>>(`/api/v1/workshop/courses/${courseId}/lessons`, { requireAuth: true }),

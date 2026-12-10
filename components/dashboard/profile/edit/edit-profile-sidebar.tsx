@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import { usePathname } from "next/navigation";
 import {
   SquarePen,
   User,
@@ -33,10 +34,11 @@ export function EditProfileSidebar({
   activeSection,
   onSectionChange,
 }: EditProfileSidebarProps) {
+  const isStudent = usePathname().startsWith("/dashboard/student");
   return (
     <aside className="hidden lg:block w-[200px] shrink-0">
       <nav className="flex flex-col gap-1" aria-label="Edit profile sections">
-        {editSidebarItems.map(({ key, label, icon: Icon }) => (
+        {editSidebarItems.filter(({ key }) => !isStudent || key !== "notifications").map(({ key, label, icon: Icon }) => (
           <button
             key={key}
             onClick={() => onSectionChange(key)}
@@ -61,6 +63,7 @@ export function EditProfileMobileTabs({
   activeSection,
   onSectionChange,
 }: EditProfileSidebarProps) {
+  const isStudent = usePathname().startsWith("/dashboard/student");
   return (
     <div
       className="lg:hidden border-b border-gray-200 overflow-x-auto bg-white pt-4"
@@ -70,7 +73,7 @@ export function EditProfileMobileTabs({
         className="flex gap-0 min-w-max px-1"
         aria-label="Edit profile sections"
       >
-        {editSidebarItems.map(({ key, label, icon: Icon }) => (
+        {editSidebarItems.filter(({ key }) => !isStudent || key !== "notifications").map(({ key, label, icon: Icon }) => (
           <button
             key={key}
             onClick={() => onSectionChange(key)}
