@@ -34,6 +34,20 @@ This implementation provides complete SEO optimization and analytics foundation 
 
 ## Getting Started
 
+The frontend uses `http://localhost:5000` for the backend in development and
+`https://ayonaire.onrender.com` in production by default. To override the API
+URL, create `frontend/.env.local` with:
+
+```env
+NEXT_PUBLIC_API_BASE_URL=http://localhost:5000
+```
+
+This also points a locally built production app (`npm run build` followed by
+`npm run start`) at the local backend. Next.js embeds this public value during
+the build, so rebuild after changing it. Set the variable in the deployment
+environment if the deployed frontend needs a different API URL. Restart the
+development server after changing the file.
+
 First, run the development server:
 
 ```bash

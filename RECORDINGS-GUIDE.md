@@ -1,10 +1,10 @@
 # Publishing class recordings
 
-An administrator can select a Google Drive MP4 and a lesson. The LMS uploads it to a private Cloudflare R2 bucket and attaches it when the upload finishes. Automatic meeting detection and lesson matching are not yet available, so verify the recording and destination carefully.
+An administrator can select a Google Drive MP4 and a lesson. The LMS uploads it to Bunny Stream and attaches it after processing. Configured workshops can also discover and publish their recordings automatically. Verify the recording and destination carefully.
 
 ## Setup
 
-A technical administrator must configure Google Workspace, Google Drive, Cloudflare R2 and the backend using the [integration guide](../backend/RECORDING_INTEGRATION.md). Keep the backend running so jobs can progress. Test with a sample recording before use.
+A technical administrator must configure Google Workspace, Google Drive, Bunny Stream and the backend using the [integration guide](../backend/RECORDING_INTEGRATION.md). Keep the backend running so jobs can progress. Test with a sample recording before use.
 
 ## Publish a recording
 
@@ -14,4 +14,4 @@ A technical administrator must configure Google Workspace, Google Drive, Cloudfl
 4. Select **Publish recording**, then check **Publishing activity**. The worker uploads and attaches the file.
 5. Open the unlocked lesson as a student and verify playback.
 
-If a job fails, check the integration settings and select **Retry**; the upload starts again. For playback errors, check the bucket's CORS policy and the MP4's browser compatibility. R2 playback links allow downloads while valid. Existing Bunny or Stream recordings still need their original configuration until migrated.
+If a job fails, check the integration settings and select **Retry**; the upload starts again. For playback errors, check the Bunny library's embed token settings. Signed playback links expire after six hours; refresh the course to obtain a new link. Removing a recording from a lesson does not delete it from Bunny.
