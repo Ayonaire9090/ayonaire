@@ -2,7 +2,7 @@
 
 import type { CSSProperties, ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import { useRegistration } from "./registration-context";
+import { useRegistration } from "../shared/registration-context";
 import { reveal } from "./styles";
 
 type CtaButtonProps = {
@@ -14,7 +14,7 @@ type CtaButtonProps = {
   className?: string;
 };
 
-/** Orange call-to-action with a folded corner. Every CTA on the page opens the registration form. */
+/** Orange call-to-action with a folded corner. Every CTA opens the registration pop-up. */
 export function CtaButton({ children, source, foldColor = "var(--mc-cream)", className }: CtaButtonProps) {
   const { open } = useRegistration();
 
@@ -24,7 +24,7 @@ export function CtaButton({ children, source, foldColor = "var(--mc-cream)", cla
       onClick={() => open(source)}
       style={{ "--fold": foldColor } as CSSProperties}
       className={cn(
-        "group relative inline-flex min-h-[66px] max-w-full cursor-pointer items-center justify-center rounded-[18px] border-0 bg-[var(--mc-orange)] px-[42px] py-[18px] text-center font-[family-name:var(--font-rope)] text-[clamp(17px,1.5vw,20px)] font-extrabold leading-[1.25] text-white shadow-[0_18px_28px_-12px_rgba(40,20,10,.45)] transition-[background,translate] duration-200",
+        "group relative inline-flex min-h-[66px] max-w-full cursor-pointer items-center justify-center rounded-[18px] border-0 bg-[var(--mc-orange)] px-[42px] py-[18px] text-center text-[clamp(17px,1.5vw,20px)] font-extrabold leading-[1.25] text-white shadow-[0_18px_28px_-12px_rgba(40,20,10,.45)] transition-[background,translate] duration-200",
         "hover:-translate-y-0.5 hover:bg-[var(--mc-ink)] active:translate-y-px",
         "after:absolute after:-right-px after:-top-px after:size-7 after:rounded-tr-[18px] after:bg-[linear-gradient(225deg,var(--fold)_0_50%,#A9400F_50%)] after:shadow-[-3px_3px_5px_-2px_rgba(0,0,0,.25)] after:content-['']",
         "max-[600px]:min-h-[60px] max-[600px]:px-[26px] max-[600px]:py-4 max-[380px]:px-[22px] max-[380px]:py-[15px] max-[380px]:text-base",

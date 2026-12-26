@@ -1,6 +1,5 @@
-// Shared Tailwind class strings for the masterclass opt-in page.
-// The page sets its colour tokens as CSS variables on <main> (see page.tsx),
-// so these classes read var(--mc-*) instead of hard-coding hex values everywhere.
+// Shared Tailwind class strings for the classic opt-in layout.
+// Colours come from CSS variables set once in <ClassicOptinPage> (var(--mc-*)).
 
 /** Fades and lifts an element in when it scrolls into view (driven by <RevealOnScroll />). */
 export const reveal =
@@ -14,13 +13,12 @@ export const h2 =
 export const hand =
   "font-[family-name:var(--font-salt)] text-[17px] leading-[1.5] tracking-[.6px] lowercase text-[var(--mc-orange-dark)] text-center";
 
-/** Soft orange highlight behind key words. */
-export const highlight =
-  "rounded-[3px] px-[.08em] [box-decoration-break:clone] [-webkit-box-decoration-break:clone] bg-[rgba(244,103,32,.26)]";
-
 /** Max-width content wrapper. */
 export const wrap = "mx-auto max-w-[1140px] px-6 max-[400px]:px-[18px]";
 
 /** Faint logo slabs used as background decoration. */
 export const slabs =
   "pointer-events-none absolute -z-10 h-auto w-[clamp(300px,40vw,640px)] max-[700px]:w-[300px] [&_path]:fill-[var(--mc-orange)] [&_path]:opacity-[.07]";
+
+/** Edge shape at the bottom of a band (slant or zigzag). */
+export const edge = "absolute inset-x-0 -bottom-px block h-[clamp(80px,11vw,170px)] w-full";

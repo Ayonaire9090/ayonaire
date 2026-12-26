@@ -1,9 +1,12 @@
+import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import { hand, highlight, reveal } from "./styles";
-import { AyonaireLogo, SlantEdge } from "./icons";
+import { AyonaireLogo, SlantEdge } from "../shared/icons";
+import { RichText } from "../shared/rich-text";
 import { MasterclassThumbnail } from "./masterclass-thumbnail";
+import { edge, hand, reveal } from "./styles";
+import type { ClassicOptinContent } from "./types";
 
-export function HeroSection() {
+export function HeroSection({ hero, thumbnailArt }: { hero: ClassicOptinContent["hero"]; thumbnailArt?: ReactNode }) {
   return (
     <header
       id="top"
@@ -20,29 +23,23 @@ export function HeroSection() {
       </p>
 
       <h1 className="mx-auto max-w-[1024px] text-balance font-[family-name:var(--font-melodrama)] text-[clamp(36px,4.56vw,58.4px)] font-medium leading-[1.35]">
-        How to Become the Kind of AI/ML Engineer{" "}
-        <span className={cn(highlight, "bg-[rgba(244,103,32,.55)] text-white")}>
-          Companies Actually Want to Hire in 2027…
-        </span>
+        <RichText text={hero.headline} highlightClassName="bg-[rgba(244,103,32,.55)] text-white" />
       </h1>
 
-      <p className="mx-auto mt-7 max-w-[820px] font-[family-name:var(--font-rope)] text-[clamp(18px,1.7vw,21.8px)] font-medium italic leading-[1.6] text-[#F3DCCB] [&_strong]:font-extrabold [&_strong]:text-white">
-        I’ll show you exactly <strong>what companies are looking for</strong>, the skills you need to master,{" "}
-        <strong>the projects that can get you noticed by employers</strong> and how to position yourself for{" "}
-        <strong>high-paying AI Engineering jobs</strong>… even if you’re starting from scratch.
+      <p className="mx-auto mt-7 max-w-[820px] text-[clamp(18px,1.7vw,21.8px)] font-medium italic leading-[1.6] text-[#F3DCCB]">
+        <RichText text={hero.sub} strongClassName="text-white" />
       </p>
 
       <div data-reveal className={cn(reveal, "relative z-[3]")}>
         <MasterclassThumbnail
           source="thumbnail"
+          src={hero.thumbnailSrc}
+          art={thumbnailArt}
           className="mb-[calc(-1*clamp(150px,21vw,290px))] mt-[clamp(48px,5vw,64px)]"
         />
       </div>
 
-      <SlantEdge
-        preserveAspectRatio="none"
-        className="absolute inset-x-0 -bottom-px z-[1] block h-[clamp(80px,11vw,170px)] w-full"
-      />
+      <SlantEdge preserveAspectRatio="none" className={cn(edge, "z-[1]")} />
     </header>
   );
 }

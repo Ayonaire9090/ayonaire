@@ -1,6 +1,6 @@
-import { policyLinks } from "./content";
+import { policyLinks } from "../shared/policy-links";
 
-/** Minimal footer used on opt-in pages (no navigation, so visitors stay focused on registering). */
+/** Minimal footer for opt-in pages (no navigation, so visitors stay focused on registering). */
 export function PageFooter() {
   const links = policyLinks.filter((link) => link.href);
 

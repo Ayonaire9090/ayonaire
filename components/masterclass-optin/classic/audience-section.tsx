@@ -1,21 +1,21 @@
 import { cn } from "@/lib/utils";
-import { h2, highlight, reveal, slabs, wrap } from "./styles";
-import { CheckCircleIcon, LogoSlabs } from "./icons";
+import { CheckCircleIcon, LogoSlabs } from "../shared/icons";
+import { RichText } from "../shared/rich-text";
 import { CtaButton, CtaRow } from "./cta-button";
-import { audience } from "./content";
-import { RichText } from "./rich-text";
+import { h2, reveal, slabs, wrap } from "./styles";
+import type { ClassicOptinContent } from "./types";
 
-export function AudienceSection() {
+export function AudienceSection({ audience }: { audience: ClassicOptinContent["audience"] }) {
   return (
     <section id="who" className="relative isolate overflow-x-clip pb-[clamp(110px,12vw,150px)] pt-[clamp(90px,10vw,130px)]">
       <LogoSlabs className={cn(slabs, "bottom-[clamp(140px,14vw,240px)] right-[clamp(-180px,-8vw,-60px)] [transform:rotate(-8deg)] max-[700px]:right-[-120px]")} />
       <div className={wrap}>
         <h2 data-reveal className={cn(reveal, h2)}>
-          This Free Masterclass Is for You <span className={highlight}>If You…</span>
+          <RichText text="This Free Masterclass Is for You ==If You…==" />
         </h2>
 
         <ul className="mx-auto mt-[clamp(50px,6vw,68px)] grid max-w-[820px] list-none grid-cols-2 gap-x-[60px] gap-y-9 p-0 max-[760px]:max-w-[520px] max-[760px]:grid-cols-1 max-[760px]:gap-6">
-          {audience.map((item) => (
+          {audience.items.map((item) => (
             <li
               key={item}
               data-reveal
@@ -37,7 +37,7 @@ export function AudienceSection() {
         </ul>
 
         <CtaRow>
-          <CtaButton source="who-cta">Yes! Count Me In</CtaButton>
+          <CtaButton source="who-cta">{audience.ctaLabel}</CtaButton>
         </CtaRow>
       </div>
     </section>

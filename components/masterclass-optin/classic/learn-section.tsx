@@ -1,11 +1,12 @@
 import { cn } from "@/lib/utils";
-import { h2, hand, highlight, reveal, slabs, wrap } from "./styles";
-import { LogoSlabs, ZigEdgeFlipped } from "./icons";
+import { LogoSlabs, ZigEdgeFlipped } from "../shared/icons";
+import { RichText } from "../shared/rich-text";
 import { CtaButton, CtaRow } from "./cta-button";
-import { lessons, lessonValue, totalValue } from "./content";
-import { RichText } from "./rich-text";
+import { edge, h2, hand, reveal, slabs, wrap } from "./styles";
+import type { ClassicOptinContent } from "./types";
 
-export function LearnSection() {
+export function LearnSection({ learn }: { learn: ClassicOptinContent["learn"] }) {
+  const { lessons, lessonValue, totalValue } = learn;
   return (
     <section
       id="learn"
@@ -14,9 +15,9 @@ export function LearnSection() {
       <LogoSlabs className={cn(slabs, "bottom-[clamp(140px,14vw,240px)] right-[clamp(-180px,-8vw,-60px)] [transform:rotate(-8deg)] max-[700px]:right-[-120px]")} />
       <div className={wrap}>
         <div data-reveal className={cn(reveal, "mx-auto max-w-[820px] text-center")}>
-          <p className={cn(hand, "mx-auto mb-[18px]")}>this free live masterclass…</p>
+          <p className={cn(hand, "mx-auto mb-[18px]")}>{learn.kicker}</p>
           <h2 className={h2}>
-            Here’s What I’ll Be <span className={highlight}>Revealing to You…</span>
+            <RichText text="Here’s What I’ll Be ==Revealing to You…==" />
           </h2>
         </div>
 
@@ -76,12 +77,12 @@ export function LearnSection() {
 
         <CtaRow>
           <CtaButton source="learn-cta" foldColor="var(--mc-cream-deep)">
-            Yes! Count Me In
+            {learn.ctaLabel}
           </CtaButton>
         </CtaRow>
       </div>
 
-      <ZigEdgeFlipped preserveAspectRatio="none" className="absolute inset-x-0 -bottom-px block h-[clamp(80px,11vw,170px)] w-full" />
+      <ZigEdgeFlipped preserveAspectRatio="none" className={edge} />
     </section>
   );
 }
