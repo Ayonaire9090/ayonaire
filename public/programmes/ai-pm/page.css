@@ -18,6 +18,12 @@
 :where(.ay-ai-pm :is(img,video):not([height])){height:revert}
 :where(.ay-ai-pm :is(button,input,select,optgroup,textarea)){font:revert;font-feature-settings:revert;font-variation-settings:revert;letter-spacing:revert;color:revert;border-radius:revert;background-color:revert;opacity:revert}
 :where(.ay-ai-pm *)::placeholder{opacity:revert;color:revert}
+:where(.ay-ai-pm *)::file-selector-button{all:revert}
+:where(.ay-ai-pm *)::-webkit-date-and-time-value{all:revert}
+:where(.ay-ai-pm *)::-webkit-datetime-edit{all:revert}
+:where(.ay-ai-pm *)::-webkit-datetime-edit-fields-wrapper{all:revert}
+:where(.ay-ai-pm *)::-webkit-datetime-edit-year-field,:where(.ay-ai-pm *)::-webkit-datetime-edit-month-field,:where(.ay-ai-pm *)::-webkit-datetime-edit-day-field,:where(.ay-ai-pm *)::-webkit-datetime-edit-hour-field,:where(.ay-ai-pm *)::-webkit-datetime-edit-minute-field,:where(.ay-ai-pm *)::-webkit-datetime-edit-second-field,:where(.ay-ai-pm *)::-webkit-datetime-edit-millisecond-field,:where(.ay-ai-pm *)::-webkit-datetime-edit-meridiem-field{all:revert}
+:where(.ay-ai-pm *)::-webkit-inner-spin-button,:where(.ay-ai-pm *)::-webkit-outer-spin-button,:where(.ay-ai-pm *)::-webkit-search-decoration{all:revert}
 :where(.ay-ai-pm textarea){resize:revert}
 :where(.ay-ai-pm :is(button,input[type=button],input[type=reset],input[type=submit])){appearance:revert}
 

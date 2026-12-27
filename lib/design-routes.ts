@@ -38,7 +38,34 @@ export const designRoutes: Record<string, string | null> = {
   // Course pages (new designs)
   ...Object.fromEntries(COURSE_KEYS.map((key) => [`/programmes/${key}`, `/programmes/${key}`])),
 
-  // Not built yet: programmes list, schools, our story, our process, corporate training, business professionals,
-  // the nucleus, industry projects, hackathons, alumni, scholarship, enrol/brochure pages…
-  "/programmes": null,
+  // Company pages (new designs)
+  "/programmes": "/programmes",
+  "/our-story": "/our-story",
+  "/our-process": "/our-process",
+  "/corporate-training": "/corporate-training",
+  "/business-professionals": "/business-professionals",
+  "/the-nucleus": "/the-nucleus",
+  "/industry-projects": "/industry-projects",
+  "/hackathons": "/hackathons",
+  "/alumni": "/alumni",
+  "/scholarship": "/scholarship",
+
+  // Other names the designs use for the same pages
+  "/schools/ai": "/programmes#ai",
+  "/schools/data": "/programmes#data",
+  "/schools/soft": "/programmes#soft",
+  "/schools/eng": "/programmes#eng",
+  "/schools/prod": "/programmes#prod",
+  "/career-transition-process": "/our-process",
+  "/learning-approach": "/our-process",
+  "/hackathon": "/hackathons",
+  "/data-challenges": "/hackathons",
+  "/career-transition-stories": "/alumni",
+  "/success-stories": "/alumni",
+  "/alumni-achievements": "/alumni",
+  "/learner-projects": "/industry-projects",
+  "/learner-projects/*": "/industry-projects",
+
+  // Not built yet (keep the design's "coming soon" message): enrol and brochure pages, career quiz, roadmaps,
+  // career paths, Cavaliers OS services, refer & earn, community, reviews, privacy, terms, refund policy…
 };

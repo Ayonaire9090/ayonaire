@@ -3,6 +3,8 @@
 @source not "../public/home-preview";
 @source not "../content/programmes";
 @source not "../public/programmes";
+@source not "../content/site";
+@source not "../public/site";
 @plugin "@tailwindcss/typography";
 @import "tw-animate-css";
 @import "animate.css";

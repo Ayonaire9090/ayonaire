@@ -18,6 +18,12 @@
 :where(.ay-swe :is(img,video):not([height])){height:revert}
 :where(.ay-swe :is(button,input,select,optgroup,textarea)){font:revert;font-feature-settings:revert;font-variation-settings:revert;letter-spacing:revert;color:revert;border-radius:revert;background-color:revert;opacity:revert}
 :where(.ay-swe *)::placeholder{opacity:revert;color:revert}
+:where(.ay-swe *)::file-selector-button{all:revert}
+:where(.ay-swe *)::-webkit-date-and-time-value{all:revert}
+:where(.ay-swe *)::-webkit-datetime-edit{all:revert}
+:where(.ay-swe *)::-webkit-datetime-edit-fields-wrapper{all:revert}
+:where(.ay-swe *)::-webkit-datetime-edit-year-field,:where(.ay-swe *)::-webkit-datetime-edit-month-field,:where(.ay-swe *)::-webkit-datetime-edit-day-field,:where(.ay-swe *)::-webkit-datetime-edit-hour-field,:where(.ay-swe *)::-webkit-datetime-edit-minute-field,:where(.ay-swe *)::-webkit-datetime-edit-second-field,:where(.ay-swe *)::-webkit-datetime-edit-millisecond-field,:where(.ay-swe *)::-webkit-datetime-edit-meridiem-field{all:revert}
+:where(.ay-swe *)::-webkit-inner-spin-button,:where(.ay-swe *)::-webkit-outer-spin-button,:where(.ay-swe *)::-webkit-search-decoration{all:revert}
 :where(.ay-swe textarea){resize:revert}
 :where(.ay-swe :is(button,input[type=button],input[type=reset],input[type=submit])){appearance:revert}
 

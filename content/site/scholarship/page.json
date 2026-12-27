@@ -1,0 +1,29 @@
+{
+ "order": [
+  "00-svg.html",
+  "01-hd.html",
+  "02-mnav2.html",
+  "03-main-open.html",
+  "04-main-hero.html",
+  "05-main-cm.html",
+  "06-main-gn.html",
+  "07-main-el.html",
+  "08-main-hs.html",
+  "09-main-apply.html",
+  "10-main-fq.html",
+  "11-main-fin.html",
+  "12-main-close.html",
+  "13-fxf.html"
+ ],
+ "scripts": [
+  "/site/scholarship/js/01-fx-footer.js",
+  "/site/scholarship/js/02-script.js",
+  "/site/scholarship/js/03-script.js",
+  "/site/scholarship/js/04-site-links.js"
+ ],
+ "css": "/site/scholarship/page.css",
+ "scope": "ay-scholarship",
+ "title": "Scholarship | Ayonaire Academy",
+ "description": "Ayonaire Academy 10% tuition scholarship page: why the academy offers it, what the fellowship includes, who can apply, the three-step process, and a sectioned application form with word limits and a progress bar that prepares an email to admissions. Warm white, cream and orange layout with dark sections and outlined cards.",
+ "lang": "en"
+}

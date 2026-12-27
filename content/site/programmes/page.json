@@ -1,0 +1,25 @@
+{
+ "order": [
+  "00-svg.html",
+  "01-hd.html",
+  "02-mnav2.html",
+  "03-drawer.html",
+  "04-main-open.html",
+  "05-main-hero.html",
+  "06-main-cat.html",
+  "07-main-cta.html",
+  "08-main-close.html",
+  "09-fxf.html"
+ ],
+ "scripts": [
+  "/site/programmes/js/01-fx-footer.js",
+  "/site/programmes/js/02-script.js",
+  "/site/programmes/js/03-script.js",
+  "/site/programmes/js/04-site-links.js"
+ ],
+ "css": "/site/programmes/page.css",
+ "scope": "ay-programmes",
+ "title": "Programmes | Ayonaire Academy",
+ "description": "All Ayonaire Academy programmes on one page: 16 live, instructor-led tech fellowships across the Schools of AI, Data, Software Development, Engineering and Product. Visitors filter by school, search by name and open each course page. Warm white and orange layout with outlined cards and solid offset shadows, like a course catalogue.",
+ "lang": "en"
+}

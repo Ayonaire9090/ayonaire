@@ -1,0 +1,34 @@
+{
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-how.html",
+  "07-main-sec.html",
+  "08-main-sec.html",
+  "09-main-sec.html",
+  "10-main-sec.html",
+  "11-main-sec.html",
+  "12-main-sec.html",
+  "13-main-cavaliers.html",
+  "14-main-sec.html",
+  "15-main-faq.html",
+  "16-main-fin.html",
+  "17-main-close.html",
+  "18-ft.html",
+  "19-fxf.html"
+ ],
+ "scripts": [
+  "/site/our-process/js/01-fx-footer.js",
+  "/site/our-process/js/02-script.js",
+  "/site/our-process/js/03-site-links.js"
+ ],
+ "css": "/site/our-process/page.css",
+ "scope": "ay-our-process",
+ "title": "Our Process | Ayonaire Academy",
+ "description": "A complete career transition process, from learning to getting hired.",
+ "lang": "en"
+}

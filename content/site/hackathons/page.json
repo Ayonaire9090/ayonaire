@@ -1,0 +1,34 @@
+{
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-challenges.html",
+  "08-main-how.html",
+  "09-main-sec.html",
+  "10-main-featured.html",
+  "11-main-sec.html",
+  "12-main-past.html",
+  "13-main-winners.html",
+  "14-main-community.html",
+  "15-main-faq.html",
+  "16-main-fin.html",
+  "17-main-close.html",
+  "18-ft.html",
+  "19-fxf.html"
+ ],
+ "scripts": [
+  "/site/hackathons/js/01-fx-footer.js",
+  "/site/hackathons/js/02-script.js",
+  "/site/hackathons/js/03-site-links.js"
+ ],
+ "css": "/site/hackathons/page.css",
+ "scope": "ay-hackathons",
+ "title": "Hackathons &amp; Challenges | Ayonaire Academy",
+ "description": "Real-world tech challenges for people who want to put their skills to work.",
+ "lang": "en"
+}

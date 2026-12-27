@@ -1,0 +1,31 @@
+{
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-find.html",
+  "08-main-how.html",
+  "09-main-sec.html",
+  "10-main-areas.html",
+  "11-main-sec.html",
+  "12-main-faq.html",
+  "13-main-fin.html",
+  "14-main-close.html",
+  "15-ft.html",
+  "16-fxf.html"
+ ],
+ "scripts": [
+  "/site/the-nucleus/js/01-fx-footer.js",
+  "/site/the-nucleus/js/02-script.js",
+  "/site/the-nucleus/js/03-site-links.js"
+ ],
+ "css": "/site/the-nucleus/page.css",
+ "scope": "ay-the-nucleus",
+ "title": "The Nucleus | Ayonaire Academy",
+ "description": "One place for practical tech learning, resources and projects.",
+ "lang": "en"
+}
