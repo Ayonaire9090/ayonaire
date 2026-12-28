@@ -3277,3 +3277,16 @@ html:root body .ay-home #impact .im-n{display:none!important}
 html:root body .ay-home section h2#impH{max-width:310px!important;text-align:left!important;margin-left:0!important;margin-right:0!important}
 html:root body .ay-home #impact .im-head,html:root body .ay-home #impact .im-head p{text-align:left!important;margin-left:0!important;margin-right:0!important}
 }
+
+/* Programme card fixes (review): chip and school label share the top row, titles scale to the banner, brochure label centred */
+.ay-home .pc-art{container-type:inline-size;justify-content:flex-end;padding:38px 7% 12px;justify-content:center}
+.ay-home .pc-art .k{position:absolute;left:74px;top:17px;max-width:calc(100% - 118px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
+.ay-home .pc-art .big{margin-top:0;font-size:clamp(12px,9.8cqi,30px);max-width:100%;overflow-wrap:anywhere}
+.ay-home .pc-cta a{padding:0 12px;text-align:center;line-height:1.15}
+@container (max-width:220px){.ay-home .pc-art .k{display:none}}
+.ay-home .pc-art .live{left:10px;top:10px;gap:5px;padding:3px 8px 3px 7px;font-size:9px;letter-spacing:.08em;line-height:1.2}
+.ay-home .pc-art .live i{width:6px;height:6px}
+.ay-home .pc-art .k{left:62px;top:13px;font-size:9.5px}
+.ay-home .pc-art .no{top:12px;font-size:10px}
+.ay-home .pc-art{padding-top:32px}
+.ay-home .pc-art .big{text-wrap:balance}
