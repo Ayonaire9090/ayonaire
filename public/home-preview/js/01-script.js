@@ -215,8 +215,8 @@ const sel=$('#calcProg');let n=5;
 sel.innerHTML=D.schools.map(sc=>{const L=D.programmes.filter(p=>p.s[0]===sc.id);return L.length?`<optgroup label="${esc(sc.full)}">${L.map(p=>`<option value="${esc(p.id)}">${esc(p.t)}</option>`).join('')}</optgroup>`:''}).join('');
 sel.value='data-analytics';
 function calc(){const p=D.programmes.find(x=>x.id===sel.value);const per=p.fee*.07;
-$('#calcFee').textContent=`Sample programme fee: ${naira(p.fee)}`;$('#calcN').textContent=n;
-$('#calcOut').textContent=naira(per*n);$('#calcPer').textContent=`${naira(per)} per friend · 7% of the programme fee`;
+$('#calcFee').textContent=`Discounted programme fee: ${naira(p.fee)}`;$('#calcN').textContent=n;
+$('#calcOut').textContent=naira(per*n);$('#calcPer').textContent=`${naira(per)} per friend · 7% of the discounted fee`;
 $('#calcMinus').disabled=n<=1;$('#calcPlus').disabled=n>=50}
 sel.addEventListener('change',calc);$('#calcMinus').addEventListener('click',()=>{n=Math.max(1,n-1);calc()});$('#calcPlus').addEventListener('click',()=>{n=Math.min(50,n+1);calc()});calc();
 
