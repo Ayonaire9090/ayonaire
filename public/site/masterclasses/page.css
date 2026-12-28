@@ -174,3 +174,6 @@
 @media (max-width:1080px){.ay-mc .mc-bl-head{grid-template-columns:1fr}.ay-mc .mc-bl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.ay-mc .mc-bl-grid{grid-template-columns:1fr}.ay-mc .mc-bl .lead{max-width:30ch}.ay-mc .mc-img{margin:-8px -8px 16px}}
 .ay-mc .mc-bl-step .num{position:static;inset:auto;transform:none;display:block;width:auto;height:auto;min-width:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;font:800 13px/1 var(--hf);letter-spacing:.12em;color:#FFB48A;margin-bottom:22px}
+.ay-mc .mc-card h3 .mc-tl{color:inherit;text-decoration:none}
+.ay-mc .mc-card h3 .mc-tl::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.ay-mc .mc-card .mc-cta{position:relative;z-index:1}
