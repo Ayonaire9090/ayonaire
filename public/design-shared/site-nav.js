@@ -34,6 +34,24 @@
     }
   }
 
+  /* Footer (every design page): "Free masterclasses" at the top of the resources column */
+  function footerLink() {
+    var fx = root.querySelector("#fxF");
+    if (!fx || fx.querySelector('a[href="/masterclasses"]')) return !!fx;
+    var anchor = [].find.call(fx.querySelectorAll("a"), function (a) { return /refer|learner stories/i.test(a.textContent); });
+    if (!anchor) return false;
+    var li = document.createElement("li");
+    li.innerHTML = '<a href="/masterclasses">Free masterclasses</a>';
+    var ul = anchor.closest("ul");
+    ul.insertBefore(li, ul.firstChild);
+    return true;
+  }
+  if (!footerLink()) {
+    var fxo = new MutationObserver(function () { if (footerLink()) fxo.disconnect(); });
+    fxo.observe(root, { childList: true, subtree: true });
+    setTimeout(function () { fxo.disconnect(); }, 10000);
+  }
+
   var header = root.querySelector("header.hd");
   var nav = header && header.querySelector("nav.nav");
   if (!nav) return;
@@ -122,7 +140,19 @@
         var s = document.createElement("a"); s.href = "/our-story"; s.textContent = "Our Story";
         sub.insertBefore(s, sub.children[1] || null);
       }
+      if (here !== "/masterclasses" && !sub.querySelector('a[href="/masterclasses"]')) {
+        var m = document.createElement("a"); m.href = "/masterclasses"; m.textContent = "Free Masterclasses";
+        sub.insertBefore(m, sub.children[1] || null);
+      }
       [].forEach.call(sub.querySelectorAll("a"), function (a, i) { a.style.setProperty("--i", ITEMS.length + i); });
+    } else {
+      // Phone menus without a secondary list: a "Free Masterclasses" link above the advisor button
+      var foot = list.parentNode && list.parentNode.querySelector(".mfoot");
+      if (foot && here !== "/masterclasses" && !foot.querySelector(".ay-gn-mlink")) {
+        var ml = document.createElement("a"); ml.className = "ay-gn-mlink"; ml.href = "/masterclasses";
+        ml.innerHTML = '<span class="ay-gn-dot"></span>Free Masterclasses<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+        foot.insertBefore(ml, foot.firstChild);
+      }
     }
   });
 })();

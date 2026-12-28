@@ -17,3 +17,8 @@
 [data-design-root] nav .links a.ay-back:hover svg{transform:translateX(-3px)}
 [data-design-root] nav .links:has(.ay-back)>a{flex:none}
 @media (max-width:700px){[data-design-root] nav .links a.ay-back{padding-right:14px}}
+/* "Free Masterclasses" link in phone menus without a secondary list */
+[data-design-root] .ay-gn-mlink{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.28);color:#fff;font-size:15px;font-weight:700;line-height:1.3;text-decoration:none;transition:border-color .2s,background .2s}
+[data-design-root] .ay-gn-mlink:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+[data-design-root] .ay-gn-mlink svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+[data-design-root] .ay-gn-dot{width:8px;height:8px;border-radius:50%;background:#FF5A3C;box-shadow:0 0 0 3px rgba(255,90,60,.25)}

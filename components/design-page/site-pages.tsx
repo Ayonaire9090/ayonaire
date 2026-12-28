@@ -32,6 +32,10 @@ const SITE_PAGES = {
     title: "Industry Projects | Ayonaire Academy",
     description: "Industry-grade projects Ayonaire learners build to gain real experience and proof of work.",
   },
+  masterclasses: {
+    title: "Free Masterclasses & Workshops | Ayonaire Academy",
+    description: "Free live masterclasses and hands-on workshops where real tech professionals solve business problems, build projects and answer career questions.",
+  },
   hackathons: {
     title: "Hackathons & Challenges | Ayonaire Academy",
     description: "Hackathons and challenges where Ayonaire learners solve real problems, compete and get noticed.",

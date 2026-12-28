@@ -1,0 +1,33 @@
+{
+ "links": [
+  "/site/masterclasses/base.css"
+ ],
+ "order": [
+  "00-svg.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-hero.html",
+  "06-main-sessions.html",
+  "07-main-request.html",
+  "08-main-how.html",
+  "09-main-fellowships.html",
+  "10-main-instructors.html",
+  "11-main-faq.html",
+  "12-main-fin.html",
+  "13-main-close.html",
+  "18-ft.html",
+  "19-fxf.html"
+ ],
+ "scripts": [
+  "/site/masterclasses/js/01-fx-footer.js",
+  "/site/masterclasses/js/02-script.js",
+  "/site/masterclasses/js/03-site-links.js",
+  "/site/masterclasses/js/04-masterclasses.js"
+ ],
+ "css": "/site/masterclasses/page.css",
+ "scope": "ay-our-process ay-mc",
+ "title": "Free Masterclasses | Ayonaire Academy",
+ "description": "Free live masterclasses and hands-on workshops with real tech professionals.",
+ "lang": "en"
+}
