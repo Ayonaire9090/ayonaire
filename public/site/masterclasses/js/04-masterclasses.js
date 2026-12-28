@@ -81,7 +81,8 @@
   var now = Date.now();
   SESSIONS.forEach(function (s, i) { s.i = i; s.p = s.date ? parts(s.date) : null; });
 
-  var st = { tab: "masterclass", q: "", topic: "", avail: "", level: "", date: "", shown: PAGE };
+  var wantLab = /workshop|lab/i.test(location.search + location.hash);
+  var st = { tab: wantLab ? "workshop" : "masterclass", q: "", topic: "", avail: "", level: "", date: "", shown: PAGE };
   var TOPIC = { ai: "AI", data: "Data", software: "Software", engineering: "Engineering", product: "Product", career: "Careers" };
 
   $("mcTabs").innerHTML = TABS.map(function (t) {
@@ -129,7 +130,12 @@
     [].forEach.call($("mcTabs").children, function (b) { b.setAttribute("aria-selected", b.dataset.k === st.tab); });
   }
   function upd() { st.shown = PAGE; render(); }
-  $("mcTabs").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; st.tab = b.dataset.k; upd(); });
+  $("mcTabs").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return; st.tab = b.dataset.k; upd();
+    // keep the address shareable: /masterclasses?tab=workshops opens the labs tab
+    try { history.replaceState(null, "", location.pathname + (st.tab === "workshop" ? "?tab=workshops" : "") + location.hash); } catch (err) {}
+  });
+  if (wantLab) setTimeout(function () { var el = $("sessions"); el && el.scrollIntoView({ block: "start" }); }, 60);
   $("mcQ").addEventListener("input", function (e) { st.q = e.target.value; upd(); });
   [["mcTopic", "topic"], ["mcAvail", "avail"], ["mcLevel", "level"], ["mcDate", "date"]].forEach(function (x) {
     $(x[0]).addEventListener("change", function (e) { st[x[1]] = e.target.value; upd(); });

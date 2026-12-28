@@ -45,6 +45,7 @@ export const designRoutes: Record<string, string | null> = {
   // Homepage buttons whose own page doesn't exist yet: send them to the closest live page
   "/talk-to-an-advisor": "/contact",
   "/masterclasses": "/masterclasses",
+  "/labs": "/masterclasses?tab=workshops",
   "/reviews": "/alumni",
 
   // Company pages (new designs)
