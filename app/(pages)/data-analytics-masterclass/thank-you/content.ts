@@ -2,7 +2,7 @@ import type { ClassicThankYouContent } from "@/components/masterclass-optin/clas
 
 export const dataAnalyticsThankYou: ClassicThankYouContent = {
   // TODO: paste the Data Analytics masterclass WhatsApp community invite link.
-  whatsappUrl: "",
+  whatsappUrl: "https://chat.whatsapp.com/BjddKE3SrRs4jKhyuGTVXW?s=cl&p=a&iam=2",
   heroNote: "Congratulations! You’ve successfully registered for our **FREE, LIVE & PRACTICAL DATA ANALYTICS MASTERCLASS.**",
   gifts: [
     "Exclusive **Data Analytics freebies and bonuses.**",

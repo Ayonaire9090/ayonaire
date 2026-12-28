@@ -2,7 +2,7 @@ import type { ClassicThankYouContent } from "@/components/masterclass-optin/clas
 
 export const aiMlThankYou: ClassicThankYouContent = {
   // TODO: paste the AI/ML masterclass WhatsApp community invite link.
-  whatsappUrl: "",
+  whatsappUrl: "https://chat.whatsapp.com/H5a0jIGRZZG6YFvOE7AZGL?s=cl&p=a&iam=2",
   heroNote: "Congratulations! You’ve successfully registered for our **FREE, LIVE & HANDS-ON AI/ML ENGINEERING MASTERCLASS.**",
   gifts: [
     "Exclusive **AI/ML Engineering freebies and bonuses.**",

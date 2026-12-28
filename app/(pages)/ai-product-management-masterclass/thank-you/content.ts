@@ -12,7 +12,7 @@ export type PmGift = {
 
 export const pmThankYou = {
   // TODO: paste the AI PM masterclass WhatsApp community invite link.
-  whatsappUrl: "",
+  whatsappUrl: "https://chat.whatsapp.com/DvtpDUEpcBX4VllsjU5IkO?s=cl&p=i&iam=2",
   event: {
     // Leave empty to show "Date to be announced" and hide the countdown. Example: "2027-01-17T19:00:00+01:00"
     startsAt: "",

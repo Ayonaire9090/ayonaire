@@ -4,7 +4,7 @@ export type FdeGiftTone = "white" | "orange" | "dark" | "peach" | "rust";
 
 export const fdeThankYou = {
   // TODO: paste the AI FDE masterclass WhatsApp community invite link.
-  whatsappUrl: "",
+  whatsappUrl: "https://chat.whatsapp.com/Ctd3zPRWbTY7MFGtGiwbSl?s=cl&p=a&iam=2",
   event: {
     // Leave empty to show "To be announced" and hide the countdown. Example: "2027-01-17T19:00:00+01:00"
     startsAt: "",
