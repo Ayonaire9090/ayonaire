@@ -21,6 +21,7 @@ const P=[
 ['Full-Stack Cloud, DevOps, MLOps & AI-Native Engineering Fellowship','5 Months',['eng'],'KroZ3YBGg9ckV9hWP31ebu'],
 ['AI-Native Cybersecurity, Ethical Hacking & Security Engineering Fellowship','5 Months',['eng'],'PqiExeeh9LDS3oXLmbMbu1'],
 ['AI-Native UI/UX, SaaS Product Design & Product Management Fellowship','5 Months',['prod'],'ARnWADUA2wnem5kmvceWmj']];
+const PIMG=["fs-aiml", "swe-to-ai", "ai-sysdesign", "adv-prod-ai", "agentic", "aifde", "ai-to-aifde", "genai-cloud", "genai-leaders", "ai-pm", "data-analytics", "data-eng", "swe", "devops", "cyber", "uiux-pm"];
 const PH={ai:['school-ai.jpg','card-ai2.jpg'],data:['school-data.jpg','card-data2.jpg'],soft:['school-software.jpg','card-soft2.jpg'],eng:['school-engineering.jpg','card-eng2.jpg'],prod:['school-product.jpg','card-prod2.jpg']};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -53,7 +54,7 @@ function render(){
  const seen={};
  $('grid').innerHTML=L.length?L.map(p=>{const sid=cur==='all'?p[2][0]:cur;const k=seen[sid]=(seen[sid]||0)+1;const img=PH[sid][(k-1)%2];
   const sch=p[2].length>1?'Schools of AI & Product':S.find(s=>s.id===sid).n;
-  const inner=`<div class="ph"><img src="/site/assets/photos/${img}" alt="" loading="lazy"><span class="live"><i></i>LIVE</span></div><div class="bd"><span class="sch">${esc(sch)}</span><h3>${esc(p[0])}</h3><span class="dur"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>${esc(p[1])}</span><span class="go">${p[3]?`View programme<b>${arr}</b>`:'Course page coming soon'}</span></div>`;
+  const inner=`<div class="ph"><img src="/site/assets/photos/${PIMG[P.indexOf(p)]?'programmes/'+PIMG[P.indexOf(p)]+'.jpg':img}" alt="" loading="lazy"><span class="live"><i></i>LIVE</span></div><div class="bd"><span class="sch">${esc(sch)}</span><h3>${esc(p[0])}</h3><span class="dur"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>${esc(p[1])}</span><span class="go">${p[3]?`View programme<b>${arr}</b>`:'Course page coming soon'}</span></div>`;
   return p[3]?`<a class="card" href="${A+p[3]}">${inner}</a>`:`<article class="card soon">${inner}</article>`}).join('')
  :`<p class="empty">No programmes match “${esc($('q').value)}”. Try another word or pick a different school.</p>`;
  const sn=cur==='all'?'across five schools':'in the '+S.find(s=>s.id===cur).n;

@@ -104,7 +104,7 @@ tabKeys(cT);acc(cL,q=>{seen[ci].add(+q.dataset.j);cCount()});renderChal();}
 /* ---------- 04 programmes ---------- */
 const SC=Object.fromEntries(D.schools.map(s=>[s.id,s]));
 const pTabs=[{id:'all',name:'All Programmes'},...D.schools];
-const PHOTOS=['school-ai.jpg','school-data.jpg','school-software.jpg','school-engineering.jpg','school-product.jpg','card-ai2.jpg','card-data2.jpg','card-soft2.jpg','card-eng2.jpg','card-prod2.jpg'];
+const PROG_IMG=["fs-aiml", "swe-to-ai", "ai-sysdesign", "adv-prod-ai", "agentic", "aifde", "ai-to-aifde", "genai-cloud", "genai-leaders", "ai-pm", "data-analytics", "data-eng", "swe", "devops", "cyber", "uiux-pm"];const PHOTOS=['school-ai.jpg','school-data.jpg','school-software.jpg','school-engineering.jpg','school-product.jpg','card-ai2.jpg','card-data2.jpg','card-soft2.jpg','card-eng2.jpg','card-prod2.jpg'];
 const pT=$('#progTabs'),pR=$('#progRail');let pi=0;
 const inS=(p,id)=>id==='all'||p.s.includes(id);
 pT.innerHTML=pTabs.map((t,i)=>`<button class="tab" type="button" role="tab" aria-controls="progRail">${esc(t.id==='all'?'All':t.id==='soft'?'Software':t.name)}</button>`).join('');
@@ -113,7 +113,7 @@ const pUpd=railNav(pR,$('#progPrev'),$('#progNext'));
 function renderProg(){const t=pTabs[pi];selTabs(pT,pi);const q=(pQ.value||'').trim().toLowerCase();const list=D.programmes.filter(p=>inS(p,t.id)&&(!q||p.t.toLowerCase().includes(q)));
 pR.innerHTML=list.map((p,k)=>{const sid=t.id==='all'?p.s[0]:t.id;const other=p.s.filter(x=>x!==sid).map(x=>SC[x].full);
 const dur=p.d==='To Be Confirmed'?'Duration TBC':p.d,sch=p.s.length>1?'Schools of AI & Product':SC[sid].full;
-return `<a class="pcard lu" href="#" data-route="/programmes/${esc(p.id)}" aria-label="${esc(p.t)}, ${esc(dur)}, ${esc(sch)}"><div class="art"><img src="/home-preview/assets/photos/${PHOTOS[(t.id==='all'?D.programmes.indexOf(p):t.id==='ai'?k:({data:1,soft:2,eng:3,prod:4}[t.id]+5*k))%PHOTOS.length]}" alt="" loading="lazy"><span class="live">${ic('live')}LIVE</span></div>
+return `<a class="pcard lu" href="#" data-route="/programmes/${esc(p.id)}" aria-label="${esc(p.t)}, ${esc(dur)}, ${esc(sch)}"><div class="art"><img src="${PROG_IMG.includes(p.id)?'/site/assets/photos/programmes/'+p.id+'.jpg':'/home-preview/assets/photos/'+PHOTOS[(t.id==='all'?D.programmes.indexOf(p):t.id==='ai'?k:({data:1,soft:2,eng:3,prod:4}[t.id]+5*k))%PHOTOS.length]}" alt="" loading="lazy"><span class="live">${ic('live')}LIVE</span></div>
 <div class="lf"><p class="l1">${esc(dur)} <i>•</i> ${esc(sch)}</p><div class="l2"><h3>${esc(p.t)}</h3><span class="go2" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span></div></div></a>`}).join('');
 pR.scrollLeft=0;if(!list.length)pR.innerHTML=`<p class="pnone">No programmes match “${esc(q)}”. Try another word or pick a different school.</p>`;
 $('#progSch').textContent=t.id==='all'?'All schools':SC[t.id].full;$('#progH').textContent=t.id==='all'?'Find the Right Programme for Your Career.':`Programmes in the ${SC[t.id].full}.`;$('#progCount').textContent=`${list.length} ${list.length===1?'fellowship':'fellowships'}${q?' found':''}`;$('#progMeta').textContent='All live and instructor-led, with career support.';
