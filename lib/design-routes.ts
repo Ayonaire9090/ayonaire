@@ -26,10 +26,10 @@ export const COURSE_KEYS = [
 export type CourseKey = (typeof COURSE_KEYS)[number];
 
 export const designRoutes: Record<string, string | null> = {
-  // New homepage (preview until the CTO switches it to "/")
-  "/": "/home-preview",
+  // Homepage
+  "/": "/",
 
-  // Company pages that already exist in this repo
+  // Company pages
   "/about": "/about",
   "/become-an-instructor": "/become-an-instructor",
   "/blog": "/blog",

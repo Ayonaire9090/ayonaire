@@ -1,23 +1,6 @@
-import type { Metadata } from "next";
-import { generateSEO } from "@/lib/seo";
-import { DesignPage } from "@/components/design-page/design-page";
+import { permanentRedirect } from "next/navigation";
 
-export const dynamic = "force-static";
-
-export const metadata: Metadata = generateSEO({
-  title: "Ayonaire Academy | Learn. Build. Get hired.",
-  description:
-    "Ayonaire Academy is a career-transition institution: live fellowships across five schools, real projects, proof of work and job placement support through Cavaliers OS.",
-  canonical: "/home-preview",
-  noIndex: true,
-});
-
-/** New homepage (preview), rendered exactly from the approved design. Sections: content/home-preview/. */
+/** The new homepage now lives at "/". Old preview links go there. */
 export default function HomePreviewPage() {
-  return (
-    <DesignPage
-      contentDir="content/home-preview"
-      preloadFonts={["/home-preview/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2"]}
-    />
-  );
+  permanentRedirect("/");
 }
