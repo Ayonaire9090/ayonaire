@@ -3290,3 +3290,14 @@ html:root body .ay-home #impact .im-head,html:root body .ay-home #impact .im-hea
 .ay-home .pc-art .no{top:12px;font-size:10px}
 .ay-home .pc-art{padding-top:32px}
 .ay-home .pc-art .big{text-wrap:balance}
+
+/* Graduates: on phones show 4 stories, the rest behind "Show more stories" */
+.ay-home .ab-more{display:none}
+@media (max-width:640px){
+.ay-home .ab-more-t:not(:checked)~.ab-grid .ab-c:nth-child(n+5){display:none}
+.ay-home .ab-more{display:flex;align-items:center;justify-content:center;gap:8px;margin:18px auto 0;padding:12px 22px;width:max-content;border:1.5px solid currentColor;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;color:#1a1410}
+.ay-home .ab-more::before{content:"+";font-size:18px;line-height:1}
+.ay-home .ab-more::after{content:"Show 4 more stories"}
+.ay-home .ab-more-t:checked~.ab-more::before{content:"−"}
+.ay-home .ab-more-t:checked~.ab-more::after{content:"Show fewer"}
+}
