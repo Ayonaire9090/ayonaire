@@ -50,12 +50,14 @@ export function DesignPage({ contentDir, preloadFonts = [] }: DesignPageProps) {
         <link key={href} rel="stylesheet" href={href} precedence="default" />
       ))}
       <link rel="stylesheet" href={config.css} precedence="default" />
+      {/* Shared main menu: same links and sliding hover highlight on every page */}
+      <link rel="stylesheet" href="/design-shared/site-nav.css" precedence="default" />
       {preloadFonts.map((href) => (
         <link key={href} rel="preload" href={href} as="font" type="font/woff2" crossOrigin="anonymous" />
       ))}
       {/* The design's elements sit directly inside this wrapper (in the design they sit directly inside <body>). */}
       <div className={config.scope} data-design-root="" lang={config.lang} dangerouslySetInnerHTML={{ __html: markup }} />
-      <DesignScripts scripts={config.scripts} routes={designRoutes} />
+      <DesignScripts scripts={[...config.scripts, "/design-shared/site-nav.js"]} routes={designRoutes} />
     </>
   );
 }
