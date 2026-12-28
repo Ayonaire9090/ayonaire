@@ -885,3 +885,12 @@ body.mlock{overflow:hidden}
 .ay-hackathons .mnav .mi span{font-size:clamp(28px,7.4vw,42px)}
 
 .ay-hackathons .mnav .waves{shape-rendering:geometricPrecision}.ay-hackathons .mnav .waves path{will-change:d}
+/* Past challenge cards: one clear button plus a quiet secondary link */
+.ay-hackathons .pj .ft2.hx-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:12px 20px;padding-top:22px}
+.ay-hackathons .pj .hx-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:999px;background:var(--ink);color:#fff;font:700 14.5px/1 var(--hf);text-decoration:none;white-space:nowrap;box-shadow:3px 3px 0 var(--or);transition:transform .18s,box-shadow .18s,background .18s}
+.ay-hackathons .pj .hx-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--or)}
+.ay-hackathons .pj .hx-btn svg,.ay-hackathons .pj .hx-link svg{width:16px;height:16px;flex:none}
+.ay-hackathons .pj .hx-link{display:inline-flex;align-items:center;gap:7px;font:700 14.5px/1 var(--hf);color:var(--ink);text-decoration:none;white-space:nowrap;border-bottom:1.5px solid var(--line2);padding:4px 0}
+.ay-hackathons .pj .hx-link svg{color:var(--or);transition:transform .2s}
+.ay-hackathons .pj .hx-link:hover{border-color:var(--ink)}
+.ay-hackathons .pj .hx-link:hover svg{transform:translateX(3px)}
