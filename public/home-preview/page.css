@@ -3297,7 +3297,9 @@ html:root body .ay-home #impact .im-head,html:root body .ay-home #impact .im-hea
 .ay-home .ab-more-t:not(:checked)~.ab-grid .ab-c:nth-child(n+5){display:none}
 .ay-home .ab-more{display:flex;align-items:center;justify-content:center;gap:8px;margin:18px auto 0;padding:12px 22px;width:max-content;border:1.5px solid currentColor;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;color:#1a1410}
 .ay-home .ab-more::before{content:"+";font-size:18px;line-height:1}
-.ay-home .ab-more::after{content:"Show 4 more stories"}
+.ay-home .ab-more::after{content:"Show more stories"}
 .ay-home .ab-more-t:checked~.ab-more::before{content:"−"}
 .ay-home .ab-more-t:checked~.ab-more::after{content:"Show fewer"}
 }
+/* Graduates: an odd last card sits centred instead of hanging on the left */
+@media (min-width:641px){.ay-home .ab-grid>.ab-c:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 11px)}}
