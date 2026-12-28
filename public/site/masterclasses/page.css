@@ -128,3 +128,49 @@
 .ay-mc .faq .stick h2,.ay-mc .mc-req-box h2,.ay-mc .mc-fel-txt h2{font-size:clamp(34px,4.1vw,56px);line-height:1.05;letter-spacing:-.035em}
 .ay-mc .mc-req-box h2{max-width:16ch}
 @media (max-width:760px){.ay-mc .mc-tabs button{font-size:15.5px;margin-right:16px;gap:8px}.ay-mc .mc-tabs button small{padding:4px 8px}}
+
+/* hero "What is a Build Lab?" link */
+.ay-mc .mc-what{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font:700 15px/1 var(--hf);color:var(--ord);text-decoration:none;border-bottom:1.5px solid rgba(196,82,28,.35);padding-bottom:4px}
+.ay-mc .mc-what:hover{border-color:var(--ord)}
+.ay-mc .mc-hero .btns+.mc-what{display:flex;width:max-content}
+
+/* cards: photo + rows aligned across each row of cards */
+.ay-mc .mc-img{margin:-10px -10px 18px;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:var(--sand)}
+.ay-mc .mc-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.ay-mc .mc-card:hover .mc-img img{transform:scale(1.04)}
+.ay-mc .mc-card{padding:20px 20px 22px}
+.ay-mc .mc-card h3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ay-mc .mc-time span{color:var(--ink3)}
+.ay-mc .mc-by{margin-top:10px}
+@supports (grid-template-rows:subgrid){
+ .ay-mc .mc-grid{grid-auto-rows:auto;row-gap:24px}
+ .ay-mc .mc-card{display:grid;grid-row:span 7;grid-template-rows:subgrid;row-gap:0;align-content:start}
+ .ay-mc .mc-card>*{min-width:0}
+ .ay-mc .mc-card h3{align-self:start}
+ .ay-mc .mc-by{align-self:stretch;margin-top:10px}
+ .ay-mc .mc-cta{align-self:end}
+}
+
+/* Build Lab explainer: dark band, different card treatment from the steps further down */
+.ay-mc .mc-bl{background:var(--night);color:#fff;background-image:radial-gradient(circle at 0 0,rgba(240,100,30,.22),rgba(240,100,30,0) 45%)}
+.ay-mc .mc-bl .kick{color:#FFB48A}
+.ay-mc .mc-bl h2{color:#fff;margin:0}
+.ay-mc .mc-bl .lead{color:rgba(255,255,255,.76);max-width:52ch}
+.ay-mc .mc-bl .lead strong{color:#fff}
+.ay-mc .mc-bl-head{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(40px,4.5vw,64px)}
+.ay-mc .mc-bl-chips{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.ay-mc .mc-bl-chips li{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);font:600 14px/1 var(--bf);color:#fff}
+.ay-mc .mc-bl-chips .ic{width:16px;height:16px;color:#FFB48A}
+.ay-mc .mc-bl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ay-mc .mc-bl-step{position:relative;padding:26px 24px 28px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);transition:border-color .25s,background .25s}
+.ay-mc .mc-bl-step:hover{border-color:rgba(255,180,138,.55);background:rgba(255,255,255,.07)}
+.ay-mc .mc-bl-step .num{display:block;font:800 13px/1 var(--hf);letter-spacing:.12em;color:#FFB48A;margin-bottom:22px}
+.ay-mc .mc-bl-step .ic{width:28px;height:28px;color:#fff;margin-bottom:18px}
+.ay-mc .mc-bl-step h3{font:800 20px/1.25 var(--hf);color:#fff;margin:0 0 10px}
+.ay-mc .mc-bl-step p{font:500 15px/1.7 var(--bf);color:rgba(255,255,255,.72);margin:0}
+.ay-mc .mc-bl-step p strong{color:#fff}
+.ay-mc .mc-bl-cta{margin-top:40px}
+.ay-mc .mc-bl-cta .btn-p{box-shadow:4px 4px 0 rgba(255,255,255,.9)}
+@media (max-width:1080px){.ay-mc .mc-bl-head{grid-template-columns:1fr}.ay-mc .mc-bl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.ay-mc .mc-bl-grid{grid-template-columns:1fr}.ay-mc .mc-bl .lead{max-width:30ch}.ay-mc .mc-img{margin:-8px -8px 16px}}
+.ay-mc .mc-bl-step .num{position:static;inset:auto;transform:none;display:block;width:auto;height:auto;min-width:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;font:800 13px/1 var(--hf);letter-spacing:.12em;color:#FFB48A;margin-bottom:22px}
