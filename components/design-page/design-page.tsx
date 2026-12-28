@@ -16,6 +16,8 @@ import { DesignScripts } from "./design-scripts";
  * Text and images are edited in the section files. Links are mapped in lib/design-routes.ts.
  */
 type PageConfig = {
+  /** External stylesheets the design loads (e.g. Google Fonts). */
+  links?: string[];
   order: string[];
   scripts: string[];
   css: string;
@@ -44,6 +46,9 @@ export function DesignPage({ contentDir, preloadFonts = [] }: DesignPageProps) {
 
   return (
     <>
+      {(config.links ?? []).map((href) => (
+        <link key={href} rel="stylesheet" href={href} precedence="default" />
+      ))}
       <link rel="stylesheet" href={config.css} precedence="default" />
       {preloadFonts.map((href) => (
         <link key={href} rel="preload" href={href} as="font" type="font/woff2" crossOrigin="anonymous" />

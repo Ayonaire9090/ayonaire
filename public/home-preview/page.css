@@ -2842,9 +2842,9 @@ background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transpar
 }
 
 
-@font-face{font-family:"Melodrama";src:url(/home-preview/assets/fonts/Melodrama-Variable.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"AY Melodrama";src:url(/home-preview/assets/fonts/Melodrama-Variable.woff2) format("woff2");font-weight:300 700;font-display:swap}
 /* Challenge numbers: white hand-cut oval badge, as on the sales page */
-.ay-home #challenges .sx-n,.ay-home #challenges .sx-row.open .sx-n{width:50px!important;height:44px!important;display:grid!important;place-items:center!important;background:#fff!important;color:#B8400F!important;font:500 22px/1 "Melodrama",Georgia,serif!important;letter-spacing:0!important;border-radius:52% 48% 50% 50%/56% 50% 50% 44%!important;transform:rotate(-7deg);box-shadow:0 8px 18px -8px rgba(70,40,20,.38),0 0 0 1px rgba(70,40,20,.06)!important}
+.ay-home #challenges .sx-n,.ay-home #challenges .sx-row.open .sx-n{width:50px!important;height:44px!important;display:grid!important;place-items:center!important;background:#fff!important;color:#B8400F!important;font:500 22px/1 "AY Melodrama",Georgia,serif!important;letter-spacing:0!important;border-radius:52% 48% 50% 50%/56% 50% 50% 44%!important;transform:rotate(-7deg);box-shadow:0 8px 18px -8px rgba(70,40,20,.38),0 0 0 1px rgba(70,40,20,.06)!important}
 .ay-home #challenges .sx-row:nth-child(even) .sx-n{transform:rotate(6deg);border-radius:48% 52% 46% 54%/50% 56% 44% 50%!important}
 @media (max-width:760px){.ay-home #challenges .sx-n{width:46px!important;height:40px!important;font-size:20px!important}}
 

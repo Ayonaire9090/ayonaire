@@ -30,7 +30,7 @@
 @font-face{font-family:"Barlow";src:url(/site/assets/fonts/barlow-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Barlow";src:url(/site/assets/fonts/barlow-latin-700-normal.woff2) format("woff2");font-weight:700 900;font-display:swap}
 @font-face{font-family:"Plus Jakarta Sans";src:url(/site/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:"Melodrama";src:url(/site/assets/fonts/Melodrama-Variable.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"AY Melodrama";src:url(/site/assets/fonts/Melodrama-Variable.woff2) format("woff2");font-weight:300 700;font-display:swap}
 
 :root .ay-corporate-training{color-scheme:light;
 --ink:#1F1A17;--ink2:#5C514A;--ink3:#8A7F77;--line:#EAE2D9;--line2:#D9CCBF;
@@ -231,7 +231,7 @@ body.mlock{overflow:hidden}
 /* card: cream (soft gradient, large melodrama numeral) */
 .ay-corporate-training .c-cream{position:relative;background:linear-gradient(180deg,#FFFFFF 0%,#FFF6EE 100%);border:1px solid #F1E3D6;border-radius:var(--r);padding:30px 28px 30px;box-shadow:0 22px 44px -34px rgba(150,70,20,.45),0 1px 3px rgba(31,26,23,.05)}
 .ay-corporate-training .c-cream:nth-child(even){background:linear-gradient(180deg,#FFFFFF 0%,#F7F2EC 100%);border-color:#EAE2D9}
-.ay-corporate-training .c-cream .mn{display:block;font:500 54px/.9 Melodrama,Georgia,serif;color:var(--or);margin-bottom:22px;letter-spacing:-.02em}
+.ay-corporate-training .c-cream .mn{display:block;font:500 54px/.9 "AY Melodrama",Georgia,serif;color:var(--or);margin-bottom:22px;letter-spacing:-.02em}
 .ay-corporate-training .c-cream:nth-child(even) .mn{color:#8A4A22}
 .ay-corporate-training .c-cream h3{margin-bottom:10px}
 .ay-corporate-training .c-cream .st{font:700 15.5px/1.45 var(--bf);color:var(--ink);margin-bottom:8px}
@@ -241,7 +241,7 @@ body.mlock{overflow:hidden}
 /* card: dark (on night) */
 .ay-corporate-training .c-dark{position:relative;background:var(--nightc);border:1px solid var(--nightl);border-radius:var(--r);padding:30px 28px;transition:border-color .25s,background .25s}
 .ay-corporate-training .c-dark:hover{border-color:#6B4E3D;background:#261E19}
-.ay-corporate-training .c-dark .mn{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#2E241E;border:1px solid #4A3D33;font:500 26px/1 Melodrama,Georgia,serif;color:#F59A63;margin-bottom:22px}
+.ay-corporate-training .c-dark .mn{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#2E241E;border:1px solid #4A3D33;font:500 26px/1 "AY Melodrama",Georgia,serif;color:#F59A63;margin-bottom:22px}
 .ay-corporate-training .c-dark h3{color:#fff;margin-bottom:10px}
 .ay-corporate-training .c-dark .st{font:700 15.5px/1.45 var(--bf);color:#F59A63;margin-bottom:8px}
 .ay-corporate-training .c-dark p{color:#BFB3A8;font-size:15.5px;line-height:1.7}
@@ -259,7 +259,7 @@ body.mlock{overflow:hidden}
 /* card: accent (orange, used once) */
 .ay-corporate-training .c-acc{position:relative;background:var(--or);color:#fff;border-radius:var(--r);padding:32px 28px;box-shadow:6px 7px 0 var(--ink);border:2px solid var(--ink)}
 .ay-corporate-training .c-acc h3,.ay-corporate-training .c-acc strong{color:#fff}.ay-corporate-training .c-acc p{color:#FFE7D8;font-size:15.5px}
-.ay-corporate-training .c-acc .mn{display:block;font:500 54px/.9 Melodrama,Georgia,serif;color:#fff;margin-bottom:22px}
+.ay-corporate-training .c-acc .mn{display:block;font:500 54px/.9 "AY Melodrama",Georgia,serif;color:#fff;margin-bottom:22px}
 
 /* teaser rows with + */
 .ay-corporate-training .rows{border-top:1.5px solid var(--line2)}
@@ -267,7 +267,7 @@ body.mlock{overflow:hidden}
 .ay-corporate-training .row{border-bottom:1.5px solid var(--line2)}
 .ay-corporate-training .night .row{border-color:#3A2E26}
 .ay-corporate-training .row>button{width:100%;display:grid;grid-template-columns:64px minmax(0,1fr) 40px;gap:18px;align-items:center;text-align:left;padding:24px 0}
-.ay-corporate-training .row .rn{font:500 34px/1 Melodrama,Georgia,serif;color:var(--or)}
+.ay-corporate-training .row .rn{font:500 34px/1 "AY Melodrama",Georgia,serif;color:var(--or)}
 .ay-corporate-training .row h3{font-size:clamp(19px,1.6vw,23px)}
 .ay-corporate-training .row .pl{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#fff;transition:transform .3s,background .2s}
 .ay-corporate-training .night .row .pl{background:#fff;color:var(--ink)}
@@ -331,7 +331,7 @@ body.mlock{overflow:hidden}
 .ay-corporate-training .stage:nth-child(4) h3{color:#fff}.ay-corporate-training .stage:nth-child(4) p{color:#BFB3A8}
 .ay-corporate-training .stage .sl{font:700 12.5px/1 var(--hf);letter-spacing:.14em;color:var(--ord);margin-bottom:46px;display:flex;justify-content:space-between;align-items:center}
 .ay-corporate-training .stage:nth-child(4) .sl{color:#F59A63}
-.ay-corporate-training .stage .sl b{font:500 46px/.8 Melodrama,Georgia,serif;letter-spacing:0;color:inherit}
+.ay-corporate-training .stage .sl b{font:500 46px/.8 "AY Melodrama",Georgia,serif;letter-spacing:0;color:inherit}
 .ay-corporate-training .stage h3{font-size:24px;margin-bottom:12px;letter-spacing:-.025em}
 .ay-corporate-training .stage p{font-size:15.5px;color:var(--ink2)}
 @media (max-width:960px){.ay-corporate-training .stages{grid-template-columns:1fr 1fr}.ay-corporate-training .stage:nth-child(3){border-left:0}.ay-corporate-training .stage:nth-child(n+3){border-top:2px solid var(--ink)}}
@@ -355,7 +355,7 @@ body.mlock{overflow:hidden}
 .ay-corporate-training .svc{display:flex;flex-direction:column;background:var(--nightc);border:1px solid var(--nightl);border-radius:22px;padding:28px 26px;min-height:300px;text-decoration:none;transition:transform .2s,border-color .2s}
 .ay-corporate-training .svc:hover{transform:translateY(-4px);border-color:#7A5A45}
 .ay-corporate-training .svc .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
-.ay-corporate-training .svc .top b{font:500 38px/1 Melodrama,Georgia,serif;color:#F59A63}
+.ay-corporate-training .svc .top b{font:500 38px/1 "AY Melodrama",Georgia,serif;color:#F59A63}
 .ay-corporate-training .svc .top .ic{width:34px;height:34px;color:#fff;stroke-width:1.4}
 .ay-corporate-training .svc h3{color:#fff;margin-bottom:12px}
 .ay-corporate-training .svc p{color:#BFB3A8;font-size:15px}
@@ -476,7 +476,7 @@ body.mlock{overflow:hidden}
 .ay-corporate-training .prose p{font-size:clamp(17px,1.35vw,19.5px);line-height:1.85;color:#3F342D;margin-bottom:26px}
 .ay-corporate-training .prose p strong{background:linear-gradient(180deg,transparent 62%,rgba(240,100,30,.22) 62%)}
 .ay-corporate-training .prose .pull{font:700 clamp(26px,2.7vw,38px)/1.18 var(--hf);letter-spacing:-.03em;color:var(--ink);margin:52px 0;padding:6px 0 6px 30px;border-left:5px solid var(--or);text-wrap:balance}
-.ay-corporate-training .prose .big{font:500 clamp(30px,3.4vw,46px)/1.15 Melodrama,Georgia,serif;color:var(--brown);margin-bottom:34px;letter-spacing:-.01em}
+.ay-corporate-training .prose .big{font:500 clamp(30px,3.4vw,46px)/1.15 "AY Melodrama",Georgia,serif;color:var(--brown);margin-bottom:34px;letter-spacing:-.01em}
 .ay-corporate-training .prose .sign{font:700 16px/1.4 var(--hf);margin-top:40px;display:flex;align-items:center;gap:14px}
 .ay-corporate-training .prose .sign img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--ink)}
 .ay-corporate-training .prose .sign small{display:block;font:500 13.5px/1.3 var(--bf);color:var(--ink3)}
@@ -491,7 +491,7 @@ body.mlock{overflow:hidden}
 .ay-corporate-training .tm:nth-child(even) .tp{box-shadow:5px 6px 0 var(--ink)}
 .ay-corporate-training .tm .tp img{width:100%;height:100%;object-fit:cover;object-position:top}
 .ay-corporate-training .tm .tp .ini{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:12px;background:linear-gradient(180deg,#2A211C,#17120F)}
-.ay-corporate-training .tm .tp .ini b{font:500 54px/1 Melodrama,Georgia,serif;color:#F59A63}
+.ay-corporate-training .tm .tp .ini b{font:500 54px/1 "AY Melodrama",Georgia,serif;color:#F59A63}
 .ay-corporate-training .tm .tp .ini small{font:600 11.5px/1 var(--bf);letter-spacing:.08em;text-transform:uppercase;color:#8F837A}
 .ay-corporate-training .tm h3{font-size:19px}
 .ay-corporate-training .tm p{font-size:14.5px;color:var(--ink2);margin-top:4px}
@@ -750,7 +750,7 @@ body.mlock{overflow:hidden}
 .ay-corporate-training .area:hover img{transform:scale(1.05)}
 .ay-corporate-training .area::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,18,15,.05) 20%,rgba(23,18,15,.92) 72%)}
 .ay-corporate-training .area>div{position:relative;z-index:1;padding:28px 26px 28px}
-.ay-corporate-training .area .an{font:500 40px/1 Melodrama,Georgia,serif;color:#F59A63;display:block;margin-bottom:14px}
+.ay-corporate-training .area .an{font:500 40px/1 "AY Melodrama",Georgia,serif;color:#F59A63;display:block;margin-bottom:14px}
 .ay-corporate-training .area h3{color:#fff;font-size:clamp(23px,2vw,28px);letter-spacing:-.03em;margin-bottom:10px}
 .ay-corporate-training .area .as{font:700 15px/1.45 var(--bf);color:#fff;margin-bottom:8px}
 .ay-corporate-training .area p{color:#D6CBC1;font-size:15px}
@@ -769,7 +769,7 @@ body.mlock{overflow:hidden}
 /* instructor cards */
 .ay-corporate-training .ins{background:#fff;border:1.5px solid var(--line2);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;height:100%}
 .ay-corporate-training .ins .ip{aspect-ratio:1/1;background:linear-gradient(180deg,#2A211C,#17120F);position:relative;display:grid;place-items:center}
-.ay-corporate-training .ins .ip b{font:500 64px/1 Melodrama,Georgia,serif;color:#F59A63}
+.ay-corporate-training .ins .ip b{font:500 64px/1 "AY Melodrama",Georgia,serif;color:#F59A63}
 .ay-corporate-training .ins .ip .sample{position:absolute;left:14px;top:14px}
 .ay-corporate-training .ins .ib{padding:20px 20px 22px}
 .ay-corporate-training .ins h3{font-size:18.5px}

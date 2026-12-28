@@ -2026,7 +2026,7 @@ body .ay-genai-leaders{font:400 16.5px/1.65 var(--sans);color:var(--ink);backgro
 :root body .ay-genai-leaders .blk ol.timeline.joinrows>li>p{max-width:none!important;margin-top:12px!important}
 }
 :root body .ay-genai-leaders .tbl.sims tbody th{width:96px!important}
-:root body .ay-genai-leaders .tbl.sims tbody th .sn{display:inline-grid!important;place-items:center!important;width:62px!important;height:56px!important;padding:0!important;background:#FFFFFF!important;border-radius:52% 48% 50% 50%/56% 50% 50% 44%!important;transform:rotate(-8deg);box-shadow:0 10px 24px -12px rgba(43,30,22,.35),0 0 0 1px rgba(43,30,22,.05)!important;font:400 30px/1 "Melodrama","Instrument Serif",Georgia,serif!important;letter-spacing:0!important;color:#B8400F!important;-webkit-text-fill-color:#B8400F}
+:root body .ay-genai-leaders .tbl.sims tbody th .sn{display:inline-grid!important;place-items:center!important;width:62px!important;height:56px!important;padding:0!important;background:#FFFFFF!important;border-radius:52% 48% 50% 50%/56% 50% 50% 44%!important;transform:rotate(-8deg);box-shadow:0 10px 24px -12px rgba(43,30,22,.35),0 0 0 1px rgba(43,30,22,.05)!important;font:400 30px/1 "AY Melodrama","Instrument Serif",Georgia,serif!important;letter-spacing:0!important;color:#B8400F!important;-webkit-text-fill-color:#B8400F}
 :root body .ay-genai-leaders .tbl.sims tbody tr:nth-child(even) th .sn{transform:rotate(7deg);border-radius:48% 52% 46% 54%/50% 56% 44% 50%!important}
 @media (max-width:760px){:root body .ay-genai-leaders .tbl.sims tbody th{width:76px!important}:root body .ay-genai-leaders .tbl.sims tbody th .sn{width:50px!important;height:46px!important;font-size:25px!important}}
 

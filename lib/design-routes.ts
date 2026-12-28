@@ -50,6 +50,13 @@ export const designRoutes: Record<string, string | null> = {
   "/alumni": "/alumni",
   "/scholarship": "/scholarship",
 
+  // Fellowship sales pages and masterclasses
+  "/ai-engineering-3": "/ai-engineering-3",
+  "/ai-product-management-fellowship": "/ai-product-management-fellowship",
+  "/ai-fde-fellowship": "/ai-fde-fellowship",
+  "/data-analytics-fellowship": "/data-analytics-fellowship",
+  "/ai-forward-deployed-engineering-masterclass": "/ai-forward-deployed-engineering-masterclass",
+
   // Other names the designs use for the same pages
   "/schools/ai": "/programmes#ai",
   "/schools/data": "/programmes#data",
