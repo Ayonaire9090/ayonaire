@@ -37,6 +37,14 @@ export const designRoutes: Record<string, string | null> = {
 
   // Course pages (new designs)
   ...Object.fromEntries(COURSE_KEYS.map((key) => [`/programmes/${key}`, `/programmes/${key}`])),
+  // Homepage card buttons: "Enroll Now" goes to the course's application section.
+  // "Download Brochure" opens the course page until brochure PDFs exist; point these at the PDFs then.
+  ...Object.fromEntries(COURSE_KEYS.map((key) => [`/programmes/${key}/enrol`, `/programmes/${key}#apply`])),
+  ...Object.fromEntries(COURSE_KEYS.map((key) => [`/programmes/${key}/brochure`, `/programmes/${key}`])),
+
+  // Homepage buttons whose own page doesn't exist yet: send them to the closest live page
+  "/talk-to-an-advisor": "/contact",
+  "/reviews": "/alumni",
 
   // Company pages (new designs)
   "/programmes": "/programmes",
