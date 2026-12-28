@@ -40,6 +40,22 @@ const SITE_PAGES = {
     title: "Alumni Achievements | Ayonaire Academy",
     description: "Stories and achievements of Ayonaire graduates who moved into tech roles.",
   },
+  about: {
+    title: "About Us | Ayonaire Academy",
+    description: "Ayonaire Academy is a career-transition institution helping people move into tech through live training, real experience and job placement support.",
+  },
+  contact: {
+    title: "Contact Us | Ayonaire Academy",
+    description: "Get in touch with Ayonaire Academy about enrolment, fellowships, corporate training and partnerships.",
+  },
+  blog: {
+    title: "Blog | Ayonaire Academy",
+    description: "Career guides, roadmaps and insights on AI, data, software and product careers from Ayonaire Academy.",
+  },
+  "become-an-instructor": {
+    title: "Become an Instructor | Ayonaire Academy",
+    description: "Teach with Ayonaire Academy: share your industry experience and help people transition into tech careers.",
+  },
   scholarship: {
     title: "Scholarship | Ayonaire Academy",
     description: "Apply for an Ayonaire scholarship towards an eligible fellowship.",

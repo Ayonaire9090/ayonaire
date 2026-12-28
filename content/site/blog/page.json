@@ -1,0 +1,32 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-hd.html",
+  "02-mnav2.html",
+  "03-main-open.html",
+  "04-main-prog.html",
+  "05-main-vhome.html",
+  "06-main-vpost.html",
+  "07-main-vauthor.html",
+  "08-main-fsec.html",
+  "09-main-section.html",
+  "10-main-nlm.html",
+  "11-main-tocd.html",
+  "12-main-close.html",
+  "13-fxf.html"
+ ],
+ "scripts": [
+  "/site/blog/js/01-fx-footer.js",
+  "/site/blog/js/02-posts.js",
+  "/site/blog/js/03-script.js",
+  "/site/blog/js/04-script.js",
+  "/site/blog/js/05-script.js",
+  "/site/blog/js/06-site-links.js"
+ ],
+ "css": "/site/blog/page.css",
+ "scope": "ay-blog",
+ "title": "Blog | Ayonaire Academy",
+ "description": "The Ayonaire Academy blog: practical articles on AI, Data, Product, Engineering and career development. A blog home with a featured article, topic filters, live search, a latest-articles list, article series and instructor videos, plus a full reading view for each article with a table of contents, share buttons, a fellowship call to action, author box and related articles. Warm white, peach and dark sections with orange accents.",
+ "lang": "en"
+}

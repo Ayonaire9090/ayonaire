@@ -1,0 +1,32 @@
+<section class="fm" id="form" aria-labelledby="fH">
+<div class="wrap">
+<div>
+<div class="sh"><span class="eb">Start a Conversation</span><h2 id="fH">Tell Us How We Can Help.</h2><p>A few details are <strong>all we need</strong> to connect you with the right team.</p></div>
+<h3 style="margin-top:44px;font:700 13px/1.3 var(--hf);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)">What happens next?</h3>
+<ol class="steps" style="margin-top:16px">
+<li><b>01</b><div><h3>Send Your Enquiry</h3><p>Complete the form and tell us <strong>what you need.</strong></p></div></li>
+<li><b>02</b><div><h3>We Connect You With the Right Team</h3><p>Your enquiry goes to the team <strong>best equipped to help.</strong></p></div></li>
+<li><b>03</b><div><h3>Get the Guidance You Need</h3><p>Receive relevant information, answers or <strong>next steps.</strong></p></div></li>
+</ol>
+</div>
+<div class="fcard">
+<form class="f" id="cf" novalidate="">
+<div class="fi"><label for="fName">Full Name <i>*</i></label><input id="fName" name="name" autocomplete="name" placeholder="Enter your full name" required="" maxlength="120"><span class="er">Please enter your full name.</span></div>
+<div class="fi"><label for="fEmail">Email Address <i>*</i></label><input id="fEmail" name="email" type="email" autocomplete="email" placeholder="Enter your email address" required="" maxlength="160"><span class="er">Please enter a valid email address.</span></div>
+<div class="fi w"><label for="fWa">WhatsApp Number <i>*</i></label><input id="fWa" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+234 800 000 0000" required="" maxlength="24"><span class="er">Please enter a WhatsApp number with your country code.</span></div>
+<div class="fi w"><label for="fType">What Can We Help You With? <i>*</i></label><select id="fType" name="type" required=""><option value="">Select an option</option></select><span class="er">Please choose what you need help with.</span></div>
+<div class="fi w"><label for="fMsg">Your Message <i>*</i></label><textarea id="fMsg" name="message" placeholder="Tell us a little about what you need help with." required="" maxlength="3000"></textarea><span class="er">Please tell us a little about what you need.</span></div>
+<div class="hp" aria-hidden="true"><label for="fWeb">Website</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="fmsg" id="fErr" role="alert"></p>
+<div class="fsend"><button class="btn" type="submit">Send My Message<svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></button><small>Our team will review your enquiry and direct it to the appropriate person.</small></div>
+</form>
+<div class="done" id="done" role="status" aria-live="polite" tabindex="-1">
+<span class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+<h3>Your message is ready to send.</h3>
+<p>Your email app should open with everything filled in. <strong>Press send</strong> and our team will pick it up. If it didn’t open, use a button below.</p>
+<div class="acts"><a class="btn" id="dMail" href="#" target="_blank" rel="noopener">Open Email Again<svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="btn ghost" id="dWa" href="#" target="_blank" rel="noopener">Send on WhatsApp Instead<svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+<button class="again" type="button" id="again">Start a new message</button>
+</div>
+</div>
+</div>
+</section>
