@@ -18,6 +18,22 @@
 
   var root = document.querySelector("[data-design-root]");
   if (!root) return;
+  /* Course and fellowship pages keep their own in-page menu, but must never be a dead end:
+     the logo goes home, and course pages get an "All Programmes" link. */
+  var brand = root.querySelector('nav .brand[href="#top"], header.nav > a[href="#top"]');
+  if (brand) {
+    brand.setAttribute("href", "/");
+    brand.setAttribute("aria-label", "Ayonaire Academy home");
+    var links = root.querySelector("nav .links");
+    if (links && !links.querySelector(".ay-back")) {
+      var back = document.createElement("a");
+      back.className = "ay-back";
+      back.href = "/programmes";
+      back.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All Programmes';
+      links.insertBefore(back, links.firstChild);
+    }
+  }
+
   var header = root.querySelector("header.hd");
   var nav = header && header.querySelector("nav.nav");
   if (!nav) return;
