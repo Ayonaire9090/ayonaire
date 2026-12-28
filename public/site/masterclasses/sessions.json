@@ -10,7 +10,7 @@
    "title": "Learn to Think Like a Data Analyst & Build Your Own AI Analyst Agents.",
    "instructor": "Muhammad Jamilu",
    "role": "Instructor, Data Analytics & AI",
-   "register": "/data-analytics-masterclass",
+   "register": "",
    "slug": "learn-to-think-like-a-data-analyst-and-build-your-own-ai-analyst-agents",
    "img": "/site/assets/photos/programmes/data-analytics.jpg",
    "learn": [
@@ -30,7 +30,7 @@
    "title": "How to Become the Kind of AI/ML Engineer Companies Actually Want to Hire in 2027.",
    "instructor": "",
    "role": "AI/ML Engineering",
-   "register": "/ai-ml-engineering-masterclass",
+   "register": "",
    "slug": "how-to-become-the-kind-of-ai-ml-engineer-companies-actually-want-to-hire-in-2027",
    "img": "/site/assets/photos/programmes/fs-aiml.jpg"
   },
@@ -44,7 +44,7 @@
    "title": "What an AI Product Manager Actually Does, and How to Become One in 2027.",
    "instructor": "",
    "role": "AI Product Management",
-   "register": "/ai-product-management-masterclass",
+   "register": "",
    "slug": "what-an-ai-product-manager-actually-does-and-how-to-become-one-in-2027",
    "img": "/site/assets/photos/programmes/ai-pm.jpg"
   },
@@ -58,7 +58,7 @@
    "title": "Breaking Into AI Forward Deployed Engineering: From Client Problem to Production AI.",
    "instructor": "",
    "role": "AI Forward Deployed Engineering",
-   "register": "/ai-forward-deployed-engineering-masterclass",
+   "register": "",
    "slug": "breaking-into-ai-forward-deployed-engineering-from-client-problem-to-production",
    "img": "/site/assets/photos/programmes/agentic.jpg"
   },
