@@ -2682,3 +2682,6 @@ body .ay-ai-engineering-3{font-synthesis:none}
 :root body .ay-ai-engineering-3 .jobs-tg:not(:checked)~.jobs-grid li:nth-child(n+4){display:none}
 :root body .ay-ai-engineering-3 .jobs-more{display:inline-flex;justify-self:center;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid rgba(43,26,18,.18);background:#fff;font-weight:600;font-size:15px;cursor:pointer}
 :root body .ay-ai-engineering-3 .jobs-tg:checked~.jobs-more .jm-o,:root body .ay-ai-engineering-3 .jobs-tg:not(:checked)~.jobs-more .jm-c{display:none}}
+/* Designed mockups placed inside cards (project, price, checkout): full width of the card */
+:root body .ay-ai-engineering-3 .mock-fig.mf-in{max-width:none;width:100%;padding:0;margin:14px 0}
+:root body .ay-ai-engineering-3 .mock-fig.mf-in img{box-shadow:0 24px 50px -30px rgba(43,26,18,.5)}
