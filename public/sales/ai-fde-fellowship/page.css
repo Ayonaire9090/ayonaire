@@ -2640,7 +2640,7 @@ body .ay-ai-fde-fellowship{font-synthesis:none}
 @media(prefers-reduced-motion:reduce){.ay-ai-fde-fellowship dialog.ls[open] .ls-card{animation:none!important}}
 
 /* Highlight marks: solid orange, rounded, everywhere on the page */
-:root body .ay-ai-fde-fellowship .hlw,:root body .ay-ai-fde-fellowship .dark .hlw,:root body .ay-ai-fde-fellowship .deep .hlw,:root body .ay-ai-fde-fellowship .ls-sub mark{background:#F26522!important;color:#fff!important;border-bottom:0!important;border-radius:.28em!important;padding:.02em .18em!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:root body .ay-ai-fde-fellowship .ls-sub mark{background:#F26522!important;color:#fff!important;border-bottom:0!important;border-radius:.28em!important;padding:.02em .18em!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* Numbered marks (01, 02…): orange */
 :root body .ay-ai-fde-fellowship .nb{background:#F26522!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(242,101,34,.65)!important}
 /* Room between the two "Set of people" cards and the next heading */
