@@ -2685,3 +2685,8 @@ body .ay-ai-engineering-3{font-synthesis:none}
 /* Designed mockups placed inside cards (project, price, checkout): full width of the card */
 :root body .ay-ai-engineering-3 .mock-fig.mf-in{max-width:none;width:100%;padding:0;margin:14px 0}
 :root body .ay-ai-engineering-3 .mock-fig.mf-in img{box-shadow:0 24px 50px -30px rgba(43,26,18,.5)}
+/* Space between the misconception cards and the text under them */
+:root body .ay-ai-engineering-3 .myths .mycards + .col{margin-top:clamp(48px,8vw,80px)!important}
+/* Video stories under "But Will This Programme Work for Me?" */
+:root body .ay-ai-engineering-3 .wfm-vs{width:min(1180px,100%);margin:clamp(36px,6vw,56px) auto 0;padding:0 max(4vw,16px)}
+:root body .ay-ai-engineering-3 .wfm-vs .vs-q{background:none!important;color:#2B1A12!important;padding:0!important;border-radius:0!important;display:block!important;margin:0 0 18px!important;font-size:16.5px;line-height:1.45;font-weight:700}
