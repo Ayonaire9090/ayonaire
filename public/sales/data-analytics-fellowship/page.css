@@ -2560,3 +2560,12 @@ body .ay-data-analytics-fellowship{font-synthesis:none}
  .ay-data-analytics-fellowship dialog.ls .ls-x{top:8px!important;right:8px!important}
 }
 @media(prefers-reduced-motion:reduce){.ay-data-analytics-fellowship dialog.ls[open] .ls-card{animation:none!important}}
+
+/* Highlight marks: solid orange, rounded, everywhere on the page */
+:root body .ay-data-analytics-fellowship .hlw,:root body .ay-data-analytics-fellowship .dark .hlw,:root body .ay-data-analytics-fellowship .deep .hlw,:root body .ay-data-analytics-fellowship .ls-sub mark{background:#F26522!important;color:#fff!important;border-bottom:0!important;border-radius:.28em!important;padding:.02em .18em!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* Numbered marks (01, 02…): orange */
+:root body .ay-data-analytics-fellowship .nb{background:#F26522!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(242,101,34,.65)!important}
+/* Room between the two "Set of people" cards and the next heading */
+:root body .ay-data-analytics-fellowship .opts2 + .col{margin-top:clamp(56px,9vw,96px)!important}
+/* Enrolment pop-up: real photo behind the video thumbnail, darkened so the label stays readable */
+:root body .ay-data-analytics-fellowship dialog.ls .ls-th{background:linear-gradient(180deg,rgba(17,12,10,.35) 0%,rgba(17,12,10,.15) 40%,rgba(17,12,10,.82) 100%),radial-gradient(80% 90% at 100% 0%,rgba(240,100,30,.45),rgba(240,100,30,0) 60%),url(/site/assets/photos/programmes/data-analytics.jpg) center/cover no-repeat!important}

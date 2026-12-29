@@ -236,16 +236,18 @@ document.addEventListener('click', e => {
   mark();
 })();
 
-// sticky buy bar: visible after the hero, hidden while pricing/checkout is on screen
+// sticky buy bar: appears once the visitor reaches the price, hidden over the footer
 (() => {
-  const bar = document.getElementById('buy'), hero = document.getElementById('top');
-  if (!bar || !hero) return;
-  const hide = [...document.querySelectorAll('#plans, #pricing, #checkout, footer, #engStage, .hs')];
-  const seen = new Set(); let past = false;
-  const set = () => { const on = past && !seen.size; bar.classList.toggle('on', on); bar.setAttribute('aria-hidden', !on); bar.querySelector('button').tabIndex = on ? 0 : -1; };
-  new IntersectionObserver(es => { es.forEach(e => past = !e.isIntersecting && e.boundingClientRect.top < 0); set(); }).observe(hero);
-  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); set(); });
-  hide.forEach(h => io.observe(h));
+  const bar = document.getElementById('buy'), pr = document.getElementById('pricing');
+  if (!bar || !pr) return;
+  const ft = [...document.querySelectorAll('footer')].pop();
+  const set = () => {
+    const reached = pr.getBoundingClientRect().top < innerHeight * .85;
+    const foot = ft && ft.getBoundingClientRect().top < innerHeight;
+    const on = reached && !foot;
+    bar.classList.toggle('on', on); bar.setAttribute('aria-hidden', !on); bar.querySelector('button').tabIndex = on ? 0 : -1;
+  };
+  addEventListener('scroll', set, { passive: true }); addEventListener('resize', set); set();
 })();
 
 // four engines: cards lift out of the drawn box's stack one by one, then stack beside it
