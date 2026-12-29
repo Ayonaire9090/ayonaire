@@ -8,8 +8,8 @@ const V=[
 {id:'hYgTt4LP5A0',c:'project',t:'Data Analysis Project Defence: Sales & Market Concentration',school:'Data Analytics'},
 {id:'F5L4ISzl6mE',c:'review',t:'Hear Eunice’s Experience at Ayonaire Academy and Why She Chose Us',name:'Eunice Tofunmi Obasanmi',photo:'/home-preview/assets/alumni/eunice-tofunmi-obasanmi.webp',before:'Biochemistry',now:'IT Analyst',school:'Full-Stack AI/ML Engineering'},
 {id:'K4GtZVq-1Xg',c:'review',t:'Want to know what it feels like to be in our class? Hear it from one of our students',name:'Izu Anderson Chuks',photo:'/home-preview/assets/alumni/izu-anderson-chuks.webp',before:'Backend Support, POS Terminals',now:'AI/ML Engineer',school:'AI/ML Engineering'},
-{id:'qbsTHdnFTM8',c:'review',t:'Hear His Experience at Ayonaire Academy and Why He Chose Us',name:'Adesina Toheeb Adetunji',photo:'/home-preview/assets/learners/adesina-toheeb-adetunji.webp',before:'Data Analytics learner',now:'Data Analyst',school:'Data Analytics'},
-{id:'ikritqnTGG4',c:'review',t:'What One of Our Data Analytics Graduates Has to Say About Our Programme',name:'Olatunji Ayodeji Odunayo',photo:'/home-preview/assets/learners/olatunji-ayodeji-odunayo.webp',before:'Data Analytics learner',now:'Data Analyst',school:'Data Analytics'},
+{id:'qbsTHdnFTM8',c:'review',t:'Hear His Experience at Ayonaire Academy and Why He Chose Us',name:'Adesina Toheeb Adetunji',photo:'/home-preview/assets/learners/adesina-toheeb-adetunji.webp',before:'Business accounts',now:'Data Analyst',school:'Data Analytics'},
+{id:'ikritqnTGG4',c:'review',t:'What One of Our Data Analytics Graduates Has to Say About Our Programme',name:'Olatunji Ayodeji Odunayo',photo:'/home-preview/assets/learners/olatunji-ayodeji-odunayo.webp',before:'Working full-time',now:'Data Analyst',school:'Data Analytics'},
 {id:'DxmkkVjmW9Q',c:'project',t:'Data Analysis Project Defence: Market Concentration & Expansion',school:'Data Analytics'},
 {id:'AOyYvr_BHy4',c:'project',t:'Data Analysis Project Defence: Sales, Markets & Customer Experience',school:'Data Analytics'}
 ];

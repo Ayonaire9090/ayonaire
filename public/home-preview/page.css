@@ -3385,3 +3385,8 @@ html:root body .ay-home #impact .im-head,html:root body .ay-home #impact .im-hea
 .ay-home .vc-th:hover .ay-pl svg,.ay-home .rvc-th:hover .ay-pl svg{fill:#fff}
 .ay-home .vc-th:focus-visible,.ay-home .rvc-th:focus-visible{outline:3px solid #F26522;outline-offset:-3px}
 .ay-home .vc-th .vc-kind{z-index:1}
+/* Cards: keep footers and buttons on one line across a row */
+.ay-home .rvc-b .rvc-o{margin-top:auto!important;padding-top:14px}
+
+.ay-home .ab-c{display:flex;flex-direction:column}.ay-home .ab-c .ab-ft{margin-top:auto}
+.ay-home .vc-body h3,.ay-home .vc-who,.ay-home .vc-move,.ay-home .rvc-q,.ay-home .rvc-s{box-sizing:border-box}

@@ -165,3 +165,63 @@
     }
   });
 })();
+
+/* Line up the parts of side-by-side cards (headings, name rows, before/after boxes)
+   so every card in a row reads at the same height. Re-runs when cards re-render or the window resizes. */
+(function () {
+  var GROUPS = [
+    { card: ".vc", parts: [".vc-body h3", ".vc-who", ".vc-move"] },
+    { card: ".rvc", parts: [".rvc-tag", ".rvc-who, .rvc-b > .rvc-n", ".rvc-q", ".rvc-s", ".rvc-o > div:first-child", ".rvc-ft"] },
+    { card: ".pc", parts: [".pc-lab", ".pc-b h3", ".pc-dur"] },
+    { card: ".csd", parts: [".csd-top", ".csd-jr", ".csd-pg"] },
+    { card: ".ab-c", parts: [".ab-h", ".ab-ba"] },
+    { card: ".ctab", parts: ["h3", ".body .hl", ".body"] },
+    { card: ".ocs-st", parts: ["h3", ".ocs-q"] },
+    { card: ".ac", parts: [".ahd"] },
+    { card: ".win", parts: [".wh", ".wb > p"] },
+    { card: ".price", parts: [".pk2"] },
+    { card: ".c-tab", parts: ["h3", ".st"] },
+    { card: ".c-line", parts: ["h3", ".st"] },
+    { card: ".area", parts: [".as"] }
+  ];
+  function rows(cards) {
+    var out = [];
+    cards.forEach(function (c) {
+      if (!c.offsetWidth) return;
+      var t = Math.round(c.getBoundingClientRect().top + window.scrollY);
+      var r = out.find(function (x) { return Math.abs(x.t - t) < 6; });
+      if (r) r.cards.push(c); else out.push({ t: t, cards: [c] });
+    });
+    return out.filter(function (r) { return r.cards.length > 1; });
+  }
+  function run() {
+    GROUPS.forEach(function (g) {
+      var parents = new Set();
+      document.querySelectorAll("[data-design-root] " + g.card).forEach(function (c) { parents.add(c.parentElement); });
+      parents.forEach(function (p) {
+        var cards = [].filter.call(p.children, function (c) { return c.matches(g.card); });
+        g.parts.forEach(function (sel) {
+          cards.forEach(function (c) { var e = c.querySelector(sel); if (e) e.style.minHeight = ""; });
+        });
+        rows(cards).forEach(function (r) {
+          g.parts.forEach(function (sel) {
+            var els = r.cards.map(function (c) { return c.querySelector(sel); }).filter(Boolean);
+            if (els.length < 2) return;
+            var max = Math.max.apply(null, els.map(function (e) { return e.getBoundingClientRect().height; }));
+            els.forEach(function (e) { e.style.minHeight = Math.ceil(max) + "px"; });
+          });
+        });
+      });
+    });
+  }
+  var timer;
+  function soon() { clearTimeout(timer); timer = setTimeout(run, 120); }
+  window.addEventListener("resize", soon);
+  window.addEventListener("load", soon);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+  var root = document.querySelector("[data-design-root]");
+  if (root) new MutationObserver(function (m) {
+    if (m.some(function (x) { return x.type === "childList" && x.target.nodeType === 1 && !x.target.closest(".vc-ov"); })) soon();
+  }).observe(root, { childList: true, subtree: true });
+  soon(); setTimeout(run, 1500);
+})();
