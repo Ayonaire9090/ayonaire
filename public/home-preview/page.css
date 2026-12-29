@@ -3364,3 +3364,24 @@ html:root body .ay-home #impact .im-head,html:root body .ay-home #impact .im-hea
 .ay-home .rvc-who .rvc-n{margin:0}
 .ay-home button.rvc-yt-go{border:0;font-family:inherit;cursor:pointer;line-height:1}
 .ay-home button.rvc-yt-go svg{width:14px;height:14px}
+
+/* Video cards: real YouTube embeds (title, thumbnail and "Watch on YouTube" shown by YouTube) */
+.ay-home .vc-shot.vc-emb{cursor:auto}.ay-home .vc-shot.vc-emb::after{display:none}
+.ay-home .vc-emb iframe,.ay-home .rvc-emb iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.ay-home .rvc-yt .rvc-v.rvc-emb{aspect-ratio:16/9!important;background:#000!important;display:block}
+.ay-home .rvc-tag{margin:0 0 8px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F26522}
+/* Final call to action: room between the paragraph and the buttons */
+.ay-home .fin .cta{margin-top:30px}
+
+/* Video cards, Pluralcode-style: clean photo + white round play button; click opens the YouTube player in a pop-up */
+.ay-home .vc-th,.ay-home .rvc-th{all:unset;box-sizing:border-box;position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;cursor:pointer;background:#111;border-radius:inherit}
+.ay-home .rvc-yt .rvc-v.rvc-th{aspect-ratio:16/9!important;background:#111!important;border-radius:14px;display:block!important}
+.ay-home .vc-th::after,.ay-home .rvc-th::after{display:none!important}
+.ay-home .vc-th img,.ay-home .rvc-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.19,1,.22,1)}
+.ay-home .vc:hover .vc-th img,.ay-home .rvc:hover .rvc-th img{transform:scale(1.04)}
+.ay-home .ay-pl{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,255,255,.35),0 10px 24px rgba(0,0,0,.3);transition:transform .25s,background .25s;z-index:1}
+.ay-home .ay-pl svg{width:22px;height:22px;fill:#1F1A17;margin-left:3px;transition:fill .25s}
+.ay-home .vc-th:hover .ay-pl,.ay-home .rvc-th:hover .ay-pl,.ay-home .vc-th:focus-visible .ay-pl,.ay-home .rvc-th:focus-visible .ay-pl{transform:scale(1.08);background:#F26522}
+.ay-home .vc-th:hover .ay-pl svg,.ay-home .rvc-th:hover .ay-pl svg{fill:#fff}
+.ay-home .vc-th:focus-visible,.ay-home .rvc-th:focus-visible{outline:3px solid #F26522;outline-offset:-3px}
+.ay-home .vc-th .vc-kind{z-index:1}

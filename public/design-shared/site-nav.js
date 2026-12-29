@@ -44,6 +44,9 @@
     li.innerHTML = '<a href="/masterclasses">Free masterclasses</a>';
     var ul = anchor.closest("ul");
     ul.insertBefore(li, ul.firstChild);
+    var bl = document.createElement("li");
+    bl.innerHTML = '<a href="/masterclasses?tab=workshops">Build Lab</a>';
+    ul.insertBefore(bl, li.nextSibling);
     return true;
   }
   if (!footerLink()) {
@@ -143,6 +146,8 @@
       if (here !== "/masterclasses" && !sub.querySelector('a[href="/masterclasses"]')) {
         var m = document.createElement("a"); m.href = "/masterclasses"; m.textContent = "Free Masterclasses";
         sub.insertBefore(m, sub.children[1] || null);
+        var mb = document.createElement("a"); mb.href = "/masterclasses?tab=workshops"; mb.textContent = "Build Lab";
+        sub.insertBefore(mb, m.nextSibling);
       }
       [].forEach.call(sub.querySelectorAll("a"), function (a, i) { a.style.setProperty("--i", ITEMS.length + i); });
     } else {
@@ -151,7 +156,11 @@
       if (foot && here !== "/masterclasses" && !foot.querySelector(".ay-gn-mlink")) {
         var ml = document.createElement("a"); ml.className = "ay-gn-mlink"; ml.href = "/masterclasses";
         ml.innerHTML = '<span class="ay-gn-dot"></span>Free Masterclasses<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-        foot.insertBefore(ml, foot.firstChild);
+        var mlb = document.createElement("a"); mlb.className = "ay-gn-mlink"; mlb.href = "/masterclasses?tab=workshops";
+        mlb.innerHTML = '<span class="ay-gn-dot"></span>Build Lab<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+        var row = document.createElement("div"); row.className = "ay-gn-mrow";
+        row.appendChild(ml); row.appendChild(mlb);
+        foot.insertBefore(row, foot.firstChild);
       }
     }
   });

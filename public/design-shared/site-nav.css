@@ -22,3 +22,6 @@
 [data-design-root] .ay-gn-mlink:hover{border-color:#fff;background:rgba(255,255,255,.06)}
 [data-design-root] .ay-gn-mlink svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 [data-design-root] .ay-gn-dot{width:8px;height:8px;border-radius:50%;background:#FF5A3C;box-shadow:0 0 0 3px rgba(255,90,60,.25)}
+
+/* Phone menu: Free Masterclasses + Build Lab side by side */
+.ay-gn-mrow{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}.ay-gn-mrow .ay-gn-mlink{margin:0!important}

@@ -135,7 +135,7 @@ export const ContactSection = () => {
 
           {/* Email Address Card */}
           <ContactInfoCard icon={Mail} title="Email Address">
-            <p>info@ayonaire.com</p>
+            <p>help@ayonaire.com</p>
           </ContactInfoCard>
 
           {/* Location Card */}

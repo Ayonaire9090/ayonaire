@@ -13,9 +13,7 @@ const DESC={all:'Watch our learners present real projects and share their experi
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>';
 const thumb=id=>`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
-const card=v=>`<article class="vc vc-${v.c}"><button type="button" class="vc-shot" data-v="${esc(v.id)}" aria-label="Play video: ${esc(v.t)}">
-<img src="${thumb(v.id)}" alt="" loading="lazy" decoding="async" onload="if(this.naturalWidth<=120&&!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg'}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg'}">
-<span class="vc-play">${PLAY}</span><span class="vc-kind">${v.c==='review'?'Learner Review':'Project Defence'}</span></button>
+const card=v=>`<article class="vc vc-${v.c}"><button type="button" class="vc-shot vc-th" data-v="${esc(v.id)}" aria-label="Play video: ${esc(v.t)}"><img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="ay-pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></span><span class="vc-kind">${v.c==='review'?'Learner Review':'Project Defence'}</span></button>
 <div class="vc-body"><h3><button type="button" data-v="${esc(v.id)}">${esc(v.t)}</button></h3>
 ${v.c==='review'&&v.name?`<div class="vc-who">${v.photo?`<img src="${esc(v.photo)}" alt="" width="48" height="48" loading="lazy">`:''}<div><b>${esc(v.name)}</b><small>${esc(v.school)}</small></div></div>
 <dl class="vc-move"><div><dt>Before</dt><dd>${esc(v.before)}</dd></div><div><dt>Now</dt><dd>${esc(v.now)}</dd></div></dl>`
@@ -37,7 +35,7 @@ function open(id){const v=V.find(x=>x.id===id);if(!v)return;last=document.active
   (S.closest('[data-design-root]')||document.body).appendChild(ov);
   ov.addEventListener('click',e=>{if(e.target===ov||e.target.closest('.vc-x'))close()});
   addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))close()});}
- ov.querySelector('.vc-frame').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="${esc(v.t)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+ ov.querySelector('.vc-frame').innerHTML=`<iframe src="https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1" title="${esc(v.t)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
  ov.querySelector('.vc-cap').textContent=v.t;ov.setAttribute('aria-label',v.t);ov.classList.add('on');document.body.style.overflow='hidden';ov.querySelector('.vc-x').focus();}
 function close(){ov.classList.remove('on');ov.querySelector('.vc-frame').innerHTML='';document.body.style.overflow='';last&&last.focus&&last.focus();}
 rail.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b)open(b.dataset.v)});
