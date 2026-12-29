@@ -170,6 +170,7 @@
    so every card in a row reads at the same height. Re-runs when cards re-render or the window resizes. */
 (function () {
   var GROUPS = [
+    { card: ".vs-c", parts: [".vs-tag", ".vs-who", ".vs-q"] },
     { card: ".vc", parts: [".vc-body h3", ".vc-who", ".vc-move"] },
     { card: ".rvc", parts: [".rvc-tag", ".rvc-who, .rvc-b > .rvc-n", ".rvc-q", ".rvc-s", ".rvc-o > div:first-child", ".rvc-ft"] },
     { card: ".pc", parts: [".pc-lab", ".pc-b h3", ".pc-dur"] },
@@ -224,4 +225,11 @@
     if (m.some(function (x) { return x.type === "childList" && x.target.nodeType === 1 && !x.target.closest(".vc-ov"); })) soon();
   }).observe(root, { childList: true, subtree: true });
   soon(); setTimeout(run, 1500);
+})();
+
+/* Course and sales pages with learner videos: load the shared player */
+(function () {
+  if (!document.querySelector("[data-vs-yt]")) return;
+  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/design-shared/video-stories.css"; document.head.appendChild(l);
+  var s = document.createElement("script"); s.src = "/design-shared/video-stories.js"; s.async = true; document.head.appendChild(s);
 })();
