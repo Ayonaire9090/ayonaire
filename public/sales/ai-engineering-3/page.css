@@ -2644,6 +2644,41 @@ body .ay-ai-engineering-3{font-synthesis:none}
 /* Numbered marks (01, 02…): orange */
 :root body .ay-ai-engineering-3 .nb{background:#F26522!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(242,101,34,.65)!important}
 /* Room between the two "Set of people" cards and the next heading */
-:root body .ay-ai-engineering-3 .opts2 + .col{margin-top:clamp(56px,9vw,96px)!important}
+:root body .ay-ai-engineering-3 .opts2 + .col{margin-top:clamp(80px,14vw,120px)!important}
 /* Enrolment pop-up: real photo behind the video thumbnail, darkened so the label stays readable */
 :root body .ay-ai-engineering-3 dialog.ls .ls-th{background:linear-gradient(180deg,rgba(17,12,10,.35) 0%,rgba(17,12,10,.15) 40%,rgba(17,12,10,.82) 100%),radial-gradient(80% 90% at 100% 0%,rgba(240,100,30,.45),rgba(240,100,30,0) 60%),url(/site/assets/photos/programmes/fs-aiml.jpg) center/cover no-repeat!important}
+
+/* "See for yourself": a single job listing image, full width of the text column */
+:root body .ay-ai-engineering-3 .mgrid.mgrid-one{grid-template-columns:1fr!important;max-width:720px;margin-left:auto;margin-right:auto}
+
+/* Real job description images (replacing the photo placeholders) */
+:root body .ay-ai-engineering-3 .jd-fig{margin:clamp(24px,4vw,40px) auto;max-width:560px;display:grid;gap:10px}
+:root body .ay-ai-engineering-3 .jd-fig img{width:100%;height:auto;display:block;border-radius:var(--r,18px)}
+:root body .ay-ai-engineering-3 .jd-fig figcaption{font-size:14px;color:var(--mut);text-align:center}
+
+/* Designed programme mockup image */
+:root body .ay-ai-engineering-3 .mock-fig{margin:clamp(28px,5vw,56px) auto;max-width:1040px;padding:0 max(4vw,16px)}
+:root body .ay-ai-engineering-3 .mock-fig img{width:100%;height:auto;display:block;border-radius:var(--r,18px);box-shadow:0 40px 80px -40px rgba(43,26,18,.55)}
+
+/* Four payment plans (matches the AI/ML Engineering course page): 2 x 2 on desktop, one column on phones */
+:root body .ay-ai-engineering-3 .pls.pls4{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:960px!important}
+@media(max-width:900px){:root body .ay-ai-engineering-3 .pls.pls4{grid-template-columns:minmax(0,1fr)!important;max-width:520px!important}}
+
+/* Job listings grid image is wide: let it use the full text column */
+:root body .ay-ai-engineering-3 .mgrid-one .jd-fig{max-width:860px}
+
+/* International AI job cards: 3 per row on desktop, 2 on tablets, 1 on phones */
+:root body .ay-ai-engineering-3 .mgrid-one{max-width:1100px!important}
+:root body .ay-ai-engineering-3 .jobs-fig{margin:clamp(24px,4vw,40px) auto;display:grid;gap:14px}
+:root body .ay-ai-engineering-3 .jobs-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+:root body .ay-ai-engineering-3 .jobs-grid li{margin:0;padding:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(43,26,18,.06),0 14px 28px -20px rgba(43,26,18,.35)}
+:root body .ay-ai-engineering-3 .jobs-grid img{display:block;width:100%;height:auto}
+:root body .ay-ai-engineering-3 .jobs-fig figcaption{font-size:14px;color:var(--mut);text-align:center}
+@media(max-width:900px){:root body .ay-ai-engineering-3 .jobs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){:root body .ay-ai-engineering-3 .jobs-grid{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+:root body .ay-ai-engineering-3 .jobs-more{display:none}
+@media(max-width:560px){
+:root body .ay-ai-engineering-3 .jobs-tg:not(:checked)~.jobs-grid li:nth-child(n+4){display:none}
+:root body .ay-ai-engineering-3 .jobs-more{display:inline-flex;justify-self:center;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid rgba(43,26,18,.18);background:#fff;font-weight:600;font-size:15px;cursor:pointer}
+:root body .ay-ai-engineering-3 .jobs-tg:checked~.jobs-more .jm-o,:root body .ay-ai-engineering-3 .jobs-tg:not(:checked)~.jobs-more .jm-c{display:none}}
