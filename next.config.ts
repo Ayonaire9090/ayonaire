@@ -69,6 +69,16 @@ async function redirects() {
 
 const nextConfig: NextConfig = {
   redirects,
+  // The design pages read their HTML from content/ with fs, which makes Next.js trace the
+  // whole project (including .git and every image in public/) into each serverless function,
+  // pushing them past Vercel's size limit. public/ is served by the CDN, so keep it out and
+  // include only the files the server actually reads.
+  outputFileTracingExcludes: {
+    "*": [".git/**", "public/**", "app/fonts/**", "**/*.map", ".next/cache/**"],
+  },
+  outputFileTracingIncludes: {
+    "*": ["./content/**", "./public/site/masterclasses/sessions.json"],
+  },
   experimental: {
     optimizePackageImports: ["@hugeicons/core-free-icons"],
   },
