@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var b=e.target.closest('.tk-all');if(!b)return;var l=document.getElementById(b.getAttribute('aria-controls'));if(!l)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);l.hidden=!o;var t=b.querySelector('.tk-lb');if(t)t.textContent=o?b.dataset.open:b.dataset.closed;});

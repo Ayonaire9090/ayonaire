@@ -1,0 +1,35 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-sec.html",
+  "08-main-story.html",
+  "09-main-sec.html",
+  "10-main-sec.html",
+  "11-main-sec.html",
+  "12-main-team.html",
+  "13-main-sec.html",
+  "14-main-reach.html",
+  "15-main-sec.html",
+  "16-main-fin.html",
+  "17-main-close.html",
+  "18-ft.html",
+  "19-fxf.html"
+ ],
+ "scripts": [
+  "/site/about/js/01-fx-footer.js",
+  "/site/about/js/02-script.js",
+  "/site/about/js/03-site-links.js"
+ ],
+ "css": "/site/about/page.css",
+ "scope": "ay-about",
+ "title": "About Us | Ayonaire Academy",
+ "description": "Building Africa\u2019s next generation of globally competitive tech talent.",
+ "lang": "en"
+}

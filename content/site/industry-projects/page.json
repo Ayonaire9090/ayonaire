@@ -1,0 +1,35 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-catalogue.html",
+  "08-main-featured.html",
+  "09-main-sec.html",
+  "10-main-sec.html",
+  "11-main-sec.html",
+  "12-main-plans.html",
+  "13-main-learner.html",
+  "14-main-sec.html",
+  "15-main-faq.html",
+  "16-main-fin.html",
+  "17-main-close.html",
+  "18-ft.html",
+  "19-fxf.html"
+ ],
+ "scripts": [
+  "/site/industry-projects/js/01-fx-footer.js",
+  "/site/industry-projects/js/02-script.js",
+  "/site/industry-projects/js/03-site-links.js"
+ ],
+ "css": "/site/industry-projects/page.css",
+ "scope": "ay-industry-projects",
+ "title": "Industry Projects | Ayonaire Academy",
+ "description": "Build end-to-end projects based on real business problems.",
+ "lang": "en"
+}

@@ -178,10 +178,10 @@ export const SurveyResults = ({
               <p className="text-gray-500 text-sm mt-4">
                 Need help or guidance? Write to us at{" "}
                 <a
-                  href="mailto:info@ayonaire.com"
+                  href="mailto:help@ayonaire.com"
                   className="text-primary underline"
                 >
-                  info@ayonaire.com
+                  help@ayonaire.com
                 </a>
               </p>
 

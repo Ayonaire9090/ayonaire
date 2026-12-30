@@ -1,0 +1,1 @@
+(function(){const o=document.querySelector('.oc2');if(!o)return;if(!('IntersectionObserver' in window)){o.classList.add('in');return}const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.classList.add('in');io.disconnect()}},{threshold:.3});io.observe(o)})();

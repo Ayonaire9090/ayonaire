@@ -1,0 +1,33 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-hd.html",
+  "02-mnav2.html",
+  "03-main-open.html",
+  "04-main-ah.html",
+  "05-main-nb.html",
+  "06-main-stories.html",
+  "07-main-sm.html",
+  "08-main-fs.html",
+  "09-main-pj.html",
+  "10-main-vd.html",
+  "11-main-in6.html",
+  "12-main-share.html",
+  "13-main-tal.html",
+  "14-main-fin.html",
+  "15-main-close.html",
+  "16-fxf.html"
+ ],
+ "scripts": [
+  "/site/alumni/js/01-fx-footer.js",
+  "/site/alumni/js/02-script.js",
+  "/site/alumni/js/03-script.js",
+  "/site/alumni/js/04-site-links.js"
+ ],
+ "css": "/site/alumni/page.css",
+ "scope": "ay-alumni",
+ "title": "Alumni Achievements | Ayonaire Academy",
+ "description": "Ayonaire Academy alumni achievements page: headline graduate numbers, a searchable and filterable directory of graduate career journeys (before and now roles, programme, cohort, location) with story pop-ups, a featured alumni story timeline, learner projects, video testimonials, industry backgrounds that filter the directory, an alumni achievement submission form, an employer talent section and a closing call to explore fellowships. Warm white, cream, peach and dark sections with orange accents.",
+ "lang": "en"
+}

@@ -1,0 +1,34 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-programmes.html",
+  "08-main-paths.html",
+  "09-main-sec.html",
+  "10-main-sec.html",
+  "11-main-sec.html",
+  "12-main-sec.html",
+  "13-main-sec.html",
+  "14-main-faq.html",
+  "15-main-fin.html",
+  "16-main-close.html",
+  "17-ft.html",
+  "18-fxf.html"
+ ],
+ "scripts": [
+  "/site/business-professionals/js/01-fx-footer.js",
+  "/site/business-professionals/js/02-script.js",
+  "/site/business-professionals/js/03-site-links.js"
+ ],
+ "css": "/site/business-professionals/page.css",
+ "scope": "ay-business-professionals",
+ "title": "Business Professionals | Ayonaire Academy",
+ "description": "Your industry experience gives you a head start in tech.",
+ "lang": "en"
+}

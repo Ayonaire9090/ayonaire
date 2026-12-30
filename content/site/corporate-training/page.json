@@ -1,0 +1,36 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-solutions.html",
+  "08-main-areas.html",
+  "09-main-sec.html",
+  "10-main-approach.html",
+  "11-main-sec.html",
+  "12-main-instructors.html",
+  "13-main-how.html",
+  "14-main-enquiry.html",
+  "15-main-faq.html",
+  "16-main-fin.html",
+  "17-main-close.html",
+  "18-ft.html",
+  "19-fxf.html"
+ ],
+ "scripts": [
+  "/site/corporate-training/js/01-fx-footer.js",
+  "/site/corporate-training/js/02-script.js",
+  "/site/corporate-training/js/03-script.js",
+  "/site/corporate-training/js/04-site-links.js"
+ ],
+ "css": "/site/corporate-training/page.css",
+ "scope": "ay-corporate-training",
+ "title": "Corporate Training | Ayonaire Academy",
+ "description": "Practical tech training built around your business needs.",
+ "lang": "en"
+}

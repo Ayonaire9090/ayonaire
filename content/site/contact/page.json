@@ -1,0 +1,28 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-hd.html",
+  "02-mnav2.html",
+  "03-main-open.html",
+  "04-main-hero.html",
+  "05-main-form.html",
+  "06-main-tm.html",
+  "07-main-dr.html",
+  "08-main-fq.html",
+  "09-main-fin.html",
+  "10-main-close.html",
+  "11-fxf.html"
+ ],
+ "scripts": [
+  "/site/contact/js/01-fx-footer.js",
+  "/site/contact/js/02-script.js",
+  "/site/contact/js/03-script.js",
+  "/site/contact/js/04-site-links.js"
+ ],
+ "css": "/site/contact/page.css",
+ "scope": "ay-contact",
+ "title": "Contact Us | Ayonaire Academy",
+ "description": "Ayonaire Academy contact page: send an enquiry through a short form that opens a prefilled email, pick the right team (admissions, learner support, career support, partnerships, instructors, general), reach the academy by email, WhatsApp or phone, and read quick answers to common questions. Warm white, cream and orange layout with a dark contact section and an orange closing banner.",
+ "lang": "en"
+}

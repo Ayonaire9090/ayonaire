@@ -1,4 +1,12 @@
 @import "tailwindcss";
+@source not "../content/home-preview";
+@source not "../public/home-preview";
+@source not "../content/programmes";
+@source not "../public/programmes";
+@source not "../content/site";
+@source not "../public/site";
+@source not "../content/sales";
+@source not "../public/sales";
 @plugin "@tailwindcss/typography";
 @import "tw-animate-css";
 @import "animate.css";

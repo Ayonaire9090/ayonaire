@@ -1,0 +1,29 @@
+{
+ "links": [
+  "/site/masterclasses/base.css",
+  "/site/masterclasses/page.css"
+ ],
+ "order": [
+  "00-svg.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-event.html",
+  "06-main-related.html",
+  "09-main-fellowships.html",
+  "13-main-close.html",
+  "18-ft.html",
+  "19-fxf.html"
+ ],
+ "scripts": [
+  "/site/masterclass-event/js/01-fx-footer.js",
+  "/site/masterclass-event/js/02-script.js",
+  "/site/masterclass-event/js/03-site-links.js",
+  "/site/masterclass-event/js/05-event.js"
+ ],
+ "css": "/site/masterclass-event/page.css",
+ "scope": "ay-our-process ay-mc ay-ev",
+ "title": "Free Masterclass | Ayonaire Academy",
+ "description": "Register for a free live session with Ayonaire Academy.",
+ "lang": "en"
+}

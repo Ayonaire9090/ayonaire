@@ -170,7 +170,7 @@ export function generateOrganizationSchema() {
       "@type": "ContactPoint",
       telephone: "+234-906-783-5701",
       contactType: "Customer Service",
-      email: "info@ayonaire.com",
+      email: "help@ayonaire.com",
     },
     sameAs: [
       "https://www.facebook.com/845802808620867",

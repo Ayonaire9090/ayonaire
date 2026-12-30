@@ -1,0 +1,30 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-sec.html",
+  "08-main-sec.html",
+  "09-main-sec.html",
+  "10-main-process.html",
+  "11-main-fin.html",
+  "12-main-close.html",
+  "13-ft.html",
+  "14-fxf.html"
+ ],
+ "scripts": [
+  "/site/become-an-instructor/js/01-fx-footer.js",
+  "/site/become-an-instructor/js/02-script.js",
+  "/site/become-an-instructor/js/03-site-links.js"
+ ],
+ "css": "/site/become-an-instructor/page.css",
+ "scope": "ay-become-an-instructor",
+ "title": "Become an Instructor | Ayonaire Academy",
+ "description": "Teach what you know to the next generation of tech talent.",
+ "lang": "en"
+}

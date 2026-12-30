@@ -1,0 +1,32 @@
+{
+ "links": [],
+ "order": [
+  "00-svg.html",
+  "01-bar.html",
+  "02-hd.html",
+  "03-mnav.html",
+  "04-main-open.html",
+  "05-main-top.html",
+  "06-main-sec.html",
+  "07-main-sec.html",
+  "08-main-sec.html",
+  "09-main-sec.html",
+  "10-main-sec.html",
+  "11-main-sec.html",
+  "12-main-sec.html",
+  "13-main-fin.html",
+  "14-main-close.html",
+  "15-ft.html",
+  "16-fxf.html"
+ ],
+ "scripts": [
+  "/site/our-story/js/01-fx-footer.js",
+  "/site/our-story/js/02-script.js",
+  "/site/our-story/js/03-site-links.js"
+ ],
+ "css": "/site/our-story/page.css",
+ "scope": "ay-our-story",
+ "title": "Our Story | Ayonaire Academy",
+ "description": "We started Ayonaire to help more African talents get tech jobs.",
+ "lang": "en"
+}
