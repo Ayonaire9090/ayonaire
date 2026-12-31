@@ -2647,3 +2647,141 @@ body .ay-ai-fde-fellowship{font-synthesis:none}
 :root body .ay-ai-fde-fellowship .opts2 + .col{margin-top:clamp(80px,14vw,120px)!important}
 /* Enrolment pop-up: real photo behind the video thumbnail, darkened so the label stays readable */
 :root body .ay-ai-fde-fellowship dialog.ls .ls-th{background:linear-gradient(180deg,rgba(17,12,10,.35) 0%,rgba(17,12,10,.15) 40%,rgba(17,12,10,.82) 100%),radial-gradient(80% 90% at 100% 0%,rgba(240,100,30,.45),rgba(240,100,30,0) 60%),url(/site/assets/photos/programmes/aifde.jpg) center/cover no-repeat!important}
+
+/* ---- Shared from the AI Engineering 3.0 page (same section designs) ---- */
+
+/* "See for yourself": a single job listing image, full width of the text column */
+:root body .ay-ai-fde-fellowship .mgrid.mgrid-one{grid-template-columns:1fr!important;max-width:720px;margin-left:auto;margin-right:auto}
+
+/* Real job description images (replacing the photo placeholders) */
+:root body .ay-ai-fde-fellowship .jd-fig{margin:clamp(24px,4vw,40px) auto;max-width:560px;display:grid;gap:10px}
+:root body .ay-ai-fde-fellowship .jd-fig img{width:100%;height:auto;display:block;border-radius:var(--r,18px)}
+:root body .ay-ai-fde-fellowship .jd-fig figcaption{font-size:14px;color:var(--mut);text-align:center}
+
+/* Designed programme mockup image */
+:root body .ay-ai-fde-fellowship .mock-fig{margin:clamp(28px,5vw,56px) auto;max-width:1040px;padding:0 max(4vw,16px)}
+:root body .ay-ai-fde-fellowship .mock-fig img{width:100%;height:auto;display:block;border-radius:var(--r,18px);box-shadow:0 40px 80px -40px rgba(43,26,18,.55)}
+
+/* Four payment plans (matches the AI/ML Engineering course page): 2 x 2 on desktop, one column on phones */
+:root body .ay-ai-fde-fellowship .pls.pls4{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:960px!important}
+@media(max-width:900px){:root body .ay-ai-fde-fellowship .pls.pls4{grid-template-columns:minmax(0,1fr)!important;max-width:520px!important}}
+
+/* Job listings grid image is wide: let it use the full text column */
+:root body .ay-ai-fde-fellowship .mgrid-one .jd-fig{max-width:860px}
+
+/* International AI job cards: 3 per row on desktop, 2 on tablets, 1 on phones */
+:root body .ay-ai-fde-fellowship .mgrid-one{max-width:1100px!important}
+:root body .ay-ai-fde-fellowship .jobs-fig{margin:clamp(24px,4vw,40px) auto;display:grid;gap:14px}
+:root body .ay-ai-fde-fellowship .jobs-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+:root body .ay-ai-fde-fellowship .jobs-grid li{margin:0;padding:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(43,26,18,.06),0 14px 28px -20px rgba(43,26,18,.35)}
+:root body .ay-ai-fde-fellowship .jobs-grid img{display:block;width:100%;height:auto}
+:root body .ay-ai-fde-fellowship .jobs-fig figcaption{font-size:14px;color:var(--mut);text-align:center}
+@media(max-width:900px){:root body .ay-ai-fde-fellowship .jobs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){:root body .ay-ai-fde-fellowship .jobs-grid{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+:root body .ay-ai-fde-fellowship .jobs-more{display:none}
+@media(max-width:560px){
+:root body .ay-ai-fde-fellowship .jobs-tg:not(:checked)~.jobs-grid li:nth-child(n+4){display:none}
+:root body .ay-ai-fde-fellowship .jobs-more{display:inline-flex;justify-self:center;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid rgba(43,26,18,.18);background:#fff;font-weight:600;font-size:15px;cursor:pointer}
+:root body .ay-ai-fde-fellowship .jobs-tg:checked~.jobs-more .jm-o,:root body .ay-ai-fde-fellowship .jobs-tg:not(:checked)~.jobs-more .jm-c{display:none}}
+/* Designed mockups placed inside cards (project, price, checkout): full width of the card */
+:root body .ay-ai-fde-fellowship .mock-fig.mf-in{max-width:none;width:100%;padding:0;margin:14px 0}
+:root body .ay-ai-fde-fellowship .mock-fig.mf-in img{box-shadow:0 24px 50px -30px rgba(43,26,18,.5)}
+/* Space between the misconception cards and the text under them */
+:root body .ay-ai-fde-fellowship .myths .mycards + .col{margin-top:clamp(48px,8vw,80px)!important}
+/* Video stories under "But Will This Programme Work for Me?" */
+:root body .ay-ai-fde-fellowship .wfm-vs{width:min(1180px,100%);margin:clamp(36px,6vw,56px) auto 0;padding:0 max(4vw,16px)}
+:root body .ay-ai-fde-fellowship .wfm-vs .vs-q{background:none!important;color:#2B1A12!important;padding:0!important;border-radius:0!important;display:block!important;margin:0 0 18px!important;font-size:16.5px;line-height:1.45;font-weight:700}
+
+
+/* ===== Jan 2027 rewrite: new pieces ===== */
+/* hero: highlights ticker + learner quotes */
+.ay-ai-fde-fellowship .hx-tick{position:relative;overflow:hidden;margin:clamp(30px,4vw,44px) auto 0;max-width:900px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);display:flex}
+.ay-ai-fde-fellowship .hx-tick ul{list-style:none;margin:0;padding:0;display:flex;flex:none;gap:12px;padding-right:12px;animation:hxtick 26s linear infinite}
+.ay-ai-fde-fellowship .hx-tick li{flex:none;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:10px 18px;font:600 15px "Manrope",sans-serif;white-space:nowrap}
+.ay-ai-fde-fellowship .hx-tick li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--o2);margin-right:10px;vertical-align:1px}
+@keyframes hxtick{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.ay-ai-fde-fellowship .hx-tick ul{animation:none}}
+.ay-ai-fde-fellowship .hx-proof{max-width:1100px;margin:clamp(40px,5vw,56px) auto clamp(40px,5vw,56px)}
+:root .ay-ai-fde-fellowship .hx-proof-k{font:700 12.5px "Manrope",sans-serif!important;letter-spacing:.16em;text-transform:uppercase;color:#FFB48A!important;text-align:center;margin:0 0 18px!important}
+.ay-ai-fde-fellowship .hx-qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;text-align:left}
+.ay-ai-fde-fellowship .hxq{margin:0;background:#fff;border-radius:20px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:16px;box-shadow:0 24px 50px -30px rgba(0,0,0,.6)}
+.ay-ai-fde-fellowship .hxq blockquote{margin:0;font:600 15.5px/1.6 "Manrope",sans-serif;color:#1C1512}
+.ay-ai-fde-fellowship .hxq figcaption{margin-top:auto;display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:center}
+.ay-ai-fde-fellowship .hxq img{grid-row:span 2;width:40px;height:40px;border-radius:50%;object-fit:cover}
+.ay-ai-fde-fellowship .hxq b{font:800 14px "Manrope",sans-serif;color:#1C1512}
+.ay-ai-fde-fellowship .hxq span{font:500 12.5px "Manrope",sans-serif;color:#7A6B5F}
+@media(max-width:1020px){.ay-ai-fde-fellowship .hx-qs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.ay-ai-fde-fellowship .hx-qs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 20px 8px;margin:0 -20px}.ay-ai-fde-fellowship .hxq{flex:0 0 82%;scroll-snap-align:center}}
+
+/* card grids: 3 and 4 across (stack on phones) */
+.ay-ai-fde-fellowship .opts2.opts3,.ay-ai-fde-fellowship .opts2.opts4{max-width:1180px;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(56px,6vw,64px) 26px;align-items:start}
+.ay-ai-fde-fellowship .opts2.opts4{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px}
+.ay-ai-fde-fellowship .opts3 .opt2,.ay-ai-fde-fellowship .opts4 .opt2{transform:none!important;height:100%}
+.ay-ai-fde-fellowship .opts3 .opt2:nth-child(2n),.ay-ai-fde-fellowship .opts4 .opt2:nth-child(2n){background:#fff;border-color:rgba(244,103,32,.35)}
+.ay-ai-fde-fellowship .opts3 .opt2:nth-child(2n) .opt2-k,.ay-ai-fde-fellowship .opts4 .opt2:nth-child(2n) .opt2-k{color:#F46720}
+@media(max-width:980px){.ay-ai-fde-fellowship .opts2.opts3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ay-ai-fde-fellowship .opts2.opts3,.ay-ai-fde-fellowship .opts2.opts4{grid-template-columns:minmax(0,1fr);gap:56px}}
+.ay-ai-fde-fellowship .opt2 .lst{margin-top:6px}.ay-ai-fde-fellowship .opt2 .lst ul{columns:1}
+
+/* framework phases without a dropdown */
+.ay-ai-fde-fellowship .lv-flat .lvc summary{cursor:default;grid-template-columns:56px minmax(0,1fr)}
+.ay-ai-fde-fellowship .lv-flat .lvc summary::-webkit-details-marker{display:none}
+
+/* value recap: first 10 bonuses shown, the rest behind "see all" */
+.ay-ai-fde-fellowship .vs-bon10 .vs-x{display:none}
+.ay-ai-fde-fellowship .vs-bon10.open .vs-x{display:flex}
+.ay-ai-fde-fellowship .vs-more{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-top:1px solid var(--rule);background:#FFF6EE;color:#1C1512;padding:16px;font:800 15px "Manrope",sans-serif;cursor:pointer}
+.ay-ai-fde-fellowship .vs-more i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--o2);color:#fff;display:grid;place-items:center;font-size:18px;line-height:1;transition:transform .3s}
+.ay-ai-fde-fellowship .vs-bon10.open .vs-more i{transform:rotate(45deg)}
+.ay-ai-fde-fellowship .vs-bon10 .vs-ch{background:#2A201C}
+
+/* testimonials: three on screen instead of one card at a time */
+.ay-ai-fde-fellowship .tst.tst-rail{max-width:1240px;padding:0 max(4vw,20px)}
+.ay-ai-fde-fellowship .tst-rail .tst-deck{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 44px)/3);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 22px}
+.ay-ai-fde-fellowship .tst-rail .tst-deck::-webkit-scrollbar{display:none}
+.ay-ai-fde-fellowship .tst-rail .tc{grid-area:auto!important;transform:none!important;opacity:1!important;scroll-snap-align:start;cursor:auto;user-select:auto;touch-action:auto;box-shadow:0 24px 50px -34px rgba(70,40,20,.5)}
+@media(max-width:980px){.ay-ai-fde-fellowship .tst-rail .tst-deck{grid-auto-columns:calc((100% - 22px)/2)}}
+@media(max-width:620px){.ay-ai-fde-fellowship .tst-rail .tst-deck{grid-auto-columns:86%;gap:14px}}
+
+/* plans feature list, FAQ categories, checkout extras */
+.ay-ai-fde-fellowship .pl-f{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
+.ay-ai-fde-fellowship .pl-f li{position:relative;padding-left:26px;font-size:15.5px;line-height:1.5}
+.ay-ai-fde-fellowship .pl-f li::before{content:"";position:absolute;left:0;top:.35em;width:14px;height:8px;border-left:2.5px solid var(--o2);border-bottom:2.5px solid var(--o2);transform:rotate(-45deg)}
+.ay-ai-fde-fellowship .fq-cat{margin:26px 0 6px!important;font:800 13px "Manrope",sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:#B8400F!important}
+.ay-ai-fde-fellowship .fq-cat:first-child{margin-top:0!important}
+.ay-ai-fde-fellowship .ck-lab{font:700 13px "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#FFB48A;margin:6px 0 14px}
+.ay-ai-fde-fellowship .ck-p{font:500 16px/1.6 "Manrope",sans-serif;color:#d9cfc7;margin:6px 0 22px}
+:root .ay-ai-fde-fellowship .vs-bon10 .vs-grid li.vs-x{display:none!important}
+:root .ay-ai-fde-fellowship .vs-bon10.open .vs-grid li.vs-x{display:grid!important}
+:root body .ay-ai-fde-fellowship .opts2.opts3,:root body .ay-ai-fde-fellowship .opts2.opts4{display:grid!important;gap:clamp(60px,6vw,70px) 26px!important}
+:root body .ay-ai-fde-fellowship .opts2.opts3 .opt2,:root body .ay-ai-fde-fellowship .opts2.opts4 .opt2{transform:none!important;margin:0!important;rotate:none!important}
+:root body .ay-ai-fde-fellowship .opts2.opts3 .opt2 .opt2-k,:root body .ay-ai-fde-fellowship .opts2.opts4 .opt2 .opt2-k{left:24px!important;font-size:30px!important}
+:root body .ay-ai-fde-fellowship .opts2.opts3 .opt2 p,:root body .ay-ai-fde-fellowship .opts2.opts4 .opt2 p{font-size:16px!important;line-height:1.7!important}
+:root body .ay-ai-fde-fellowship .opts2.opts3 .opt2 p.opt2-h,:root body .ay-ai-fde-fellowship .opts2.opts4 .opt2 p.opt2-h{font-size:19px!important}
+:root body .ay-ai-fde-fellowship .opts2.opts3 .opt2,:root body .ay-ai-fde-fellowship .opts2.opts4 .opt2{padding:clamp(50px,5vw,58px) 26px 30px!important;height:auto}
+:root body .ay-ai-fde-fellowship .dark .chips li,:root body .ay-ai-fde-fellowship .deep .chips li{color:#fff!important;background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.22)!important}
+:root body .ay-ai-fde-fellowship .dark .nrow p{color:#E9E1DA!important}
+:root body .ay-ai-fde-fellowship .dark .nrow p strong{color:#fff!important}
+:root body .ay-ai-fde-fellowship .dark .nrow{border-color:rgba(255,255,255,.14)!important}
+:root body .ay-ai-fde-fellowship .fq-cat:has(+ details.fq[hidden]){display:none!important}
+:root body .ay-ai-fde-fellowship .hx-copy>*{min-width:0;max-width:100%}
+:root body .ay-ai-fde-fellowship .hx-tick{width:100%;max-width:min(900px,100%)}
+:root body .ay-ai-fde-fellowship .hx-proof{width:100%;max-width:min(1100px,100%)}
+@media(max-width:620px){:root body .ay-ai-fde-fellowship .hx-qs{margin:0;padding:0 0 8px}}
+:root body .ay-ai-fde-fellowship .hx-in,:root body .ay-ai-fde-fellowship .hx-copy{min-width:0!important;max-width:100%!important}
+
+/* Full curriculum: each ACT is an accordion, modules inside it in a two-column grid */
+:root body .ay-ai-fde-fellowship .curx .lvcs{max-width:1100px;margin:clamp(28px,4vw,44px) auto 0}
+:root body .ay-ai-fde-fellowship .curx .cm-g{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;padding:6px clamp(16px,3vw,28px) 28px!important}
+:root body .ay-ai-fde-fellowship .cm{background:#fff;border:1px solid #EADFD1;border-radius:16px;padding:20px 22px}
+:root body .ay-ai-fde-fellowship .cm-k{font-size:12px!important;letter-spacing:.14em;font-weight:800;text-transform:uppercase;color:#C4471A!important;margin:0 0 6px!important}
+:root body .ay-ai-fde-fellowship .cm-t{font:700 19px/1.3 var(--bf,inherit);color:#2B1A12;margin:0 0 10px}
+:root body .ay-ai-fde-fellowship .cm p{font-size:15.5px!important;line-height:1.65!important}
+:root body .ay-ai-fde-fellowship .cm-d summary{cursor:pointer;list-style:none;font-weight:800;font-size:14px;color:#C4471A;margin-top:6px}
+:root body .ay-ai-fde-fellowship .cm-d summary::-webkit-details-marker{display:none}
+:root body .ay-ai-fde-fellowship .cm-d summary::after{content:" +"}
+:root body .ay-ai-fde-fellowship .cm-d[open] summary::after{content:" –"}
+:root body .ay-ai-fde-fellowship .cm-b{margin-top:12px}
+:root body .ay-ai-fde-fellowship .cm-b ul{columns:1!important}
+@media(max-width:760px){:root body .ay-ai-fde-fellowship .curx .cm-g{grid-template-columns:1fr}}

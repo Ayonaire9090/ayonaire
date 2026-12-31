@@ -2,7 +2,6 @@
  "links": [],
  "order": [
   "00-svg.html",
-  "01-bar.html",
   "02-hd.html",
   "03-mnav.html",
   "04-main-open.html",
@@ -30,6 +29,6 @@
  "css": "/site/about/page.css",
  "scope": "ay-about",
  "title": "About Us | Ayonaire Academy",
- "description": "Building Africa\u2019s next generation of globally competitive tech talent.",
+ "description": "Building Africa’s next generation of globally competitive tech talent.",
  "lang": "en"
 }
