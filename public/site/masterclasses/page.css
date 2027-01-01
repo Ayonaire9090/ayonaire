@@ -9,7 +9,7 @@
 .ay-mc .mc-crumb a{color:var(--ink2);text-decoration:none}.ay-mc .mc-crumb a:hover{color:var(--ink)}
 .ay-mc .mc-crumb .mc-cr-ic{width:13px;height:13px}
 .ay-mc .mc-crumb [aria-current]{color:var(--ink);font-weight:600}
-.ay-mc .mc-hero h1{font:800 clamp(40px,4.6vw,66px)/1.03 var(--hf);letter-spacing:-.04em;color:var(--ink);max-width:15ch;margin:0 0 24px}
+.ay-mc .mc-hero h1{font:700 clamp(40px,4.6vw,64px)/1.04 var(--hf);letter-spacing:-.035em;color:var(--brown);max-width:15ch;margin:0 0 24px}
 .ay-mc .mc-hero .lead{max-width:40ch;line-height:1.8;margin-bottom:34px}
 .ay-mc .mc-next{position:relative;background:var(--night);color:#fff;border-radius:24px;padding:30px 30px 32px;box-shadow:10px 10px 0 var(--or)}
 .ay-mc .mc-next-k{display:inline-flex;align-items:center;gap:8px;font:700 12.5px/1 var(--hf);letter-spacing:.12em;text-transform:uppercase;color:#FFB48A}

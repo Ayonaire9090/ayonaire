@@ -305,6 +305,15 @@ document.addEventListener('click', e => {
 // testimonials: stacked deck (swipe, drag, arrows, keys)
 (() => {
   const w = document.getElementById('tst'); if (!w) return;
+  if (w.classList.contains('tst-rail')) {          // three-up row: arrows scroll one card
+    const deck = w.querySelector('.tst-deck'), num = document.getElementById('tstn'), cards = [...w.querySelectorAll('.tc')];
+    const per = () => Math.max(1, Math.round(deck.clientWidth / (cards[0].offsetWidth + 22)));
+    const upd = () => { const i = Math.round(deck.scrollLeft / (cards[0].offsetWidth + 22)); const a = i + 1, b = Math.min(cards.length, i + per());
+      if (num) num.textContent = String(a).padStart(2, '0') + (b > a ? '–' + String(b).padStart(2, '0') : '') + ' / ' + String(cards.length).padStart(2, '0'); };
+    w.querySelectorAll('.tst-b').forEach(b => b.addEventListener('click', () => deck.scrollBy({ left: +b.dataset.d * (cards[0].offsetWidth + 22), behavior: 'smooth' })));
+    deck.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true }); addEventListener('resize', upd); upd();
+    return;
+  }
   const cards = [...w.querySelectorAll('.tc')], n = cards.length, num = document.getElementById('tstn');
   let order = cards.map((_, i) => i), busy = false;
   const place = () => {
@@ -417,3 +426,9 @@ const label=()=>{const open=!rest[0].hidden;b.innerHTML=(open?'Show fewer questi
 b.addEventListener('click',()=>{const open=!rest[0].hidden;rest.forEach(d=>{d.hidden=open;if(open)d.open=false});label();if(open)box.scrollIntoView({behavior:'smooth',block:'start'});else rest[0].querySelector('summary').focus({preventScroll:true})});
 label();w.appendChild(b);box.after(w);})();
 
+
+// value recap: show the remaining bonuses
+document.querySelectorAll('.vs-more').forEach(b => b.addEventListener('click', () => {
+  const card = b.closest('.vs-bon10'); const open = card.classList.toggle('open');
+  b.setAttribute('aria-expanded', open); b.querySelector('span').textContent = open ? 'Show fewer bonuses' : 'See all 23 bonuses';
+}));

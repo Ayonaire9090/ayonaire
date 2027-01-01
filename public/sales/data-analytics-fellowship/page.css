@@ -2569,3 +2569,400 @@ body .ay-data-analytics-fellowship{font-synthesis:none}
 :root body .ay-data-analytics-fellowship .opts2 + .col{margin-top:clamp(80px,14vw,120px)!important}
 /* Enrolment pop-up: real photo behind the video thumbnail, darkened so the label stays readable */
 :root body .ay-data-analytics-fellowship dialog.ls .ls-th{background:linear-gradient(180deg,rgba(17,12,10,.35) 0%,rgba(17,12,10,.15) 40%,rgba(17,12,10,.82) 100%),radial-gradient(80% 90% at 100% 0%,rgba(240,100,30,.45),rgba(240,100,30,0) 60%),url(/site/assets/photos/programmes/data-analytics.jpg) center/cover no-repeat!important}
+
+/* ---- Shared section designs from the AI Engineering 3.0 page ---- */
+/* AI Engineering 3.0 additions, built on the reference tokens */
+.ay-data-analytics-fellowship .ec2 p{font-size:15px;line-height:1.55;margin:6px 0 0;color:inherit;opacity:.86}
+:root .ay-data-analytics-fellowship p.hx-tag{font:700 12px/1 "Manrope",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mutd);text-align:center;margin:-8px auto clamp(18px,2.4vw,26px)}
+.ay-data-analytics-fellowship .hx-slots{width:min(704px,100%);margin:0 auto clamp(40px,5vw,60px)!important}
+.ay-data-analytics-fellowship .hx-slots .ph-in{border-color:#3a3633!important}
+.ay-data-analytics-fellowship .an-k{font:700 12px/1 "Manrope",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FFB27A;margin:0}
+.ay-data-analytics-fellowship .levels .hook-s,.ay-data-analytics-fellowship .sys-tag{font:700 13px/1.5 "Manrope",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FFB27A;text-align:left;margin:0 0 1.6em}
+.ay-data-analytics-fellowship .sys-tag{text-align:center;max-width:1120px;margin:14px auto 0}
+.ay-data-analytics-fellowship .q.q-long{font-size:clamp(19px,1.7vw,23px);line-height:1.55}
+.ay-data-analytics-fellowship .cyc{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;font:600 15px/1.4 "Manrope",system-ui,sans-serif;padding:20px 22px;border:1px solid var(--rule);border-radius:var(--r);background:#fff}
+.ay-data-analytics-fellowship .cyc i{font-style:normal;color:var(--o2)}
+.ay-data-analytics-fellowship .rnum{color:var(--o2);margin-right:.25em}
+.ay-data-analytics-fellowship .roles .chips+h3{margin-top:1.6em}
+.ay-data-analytics-fellowship .pls5{grid-template-columns:repeat(6,minmax(0,1fr))!important;max-width:1200px}
+.ay-data-analytics-fellowship .pls5>.plan{grid-column:span 2}
+.ay-data-analytics-fellowship .pls5>.plan:nth-child(4){grid-column:2/span 2}
+@media (max-width:1000px){.ay-data-analytics-fellowship .pls5{grid-template-columns:minmax(0,1fr)!important}.ay-data-analytics-fellowship .pls5>.plan,.ay-data-analytics-fellowship .pls5>.plan:nth-child(4){grid-column:auto}}
+.ay-data-analytics-fellowship .pl-p small{font:600 14px "Manrope",system-ui,sans-serif;color:var(--mut);width:100%}
+.ay-data-analytics-fellowship .plan.hot .pl-p small{color:var(--mutd)}
+.ay-data-analytics-fellowship .pl-t{font-weight:700;margin-top:auto!important}
+.ay-data-analytics-fellowship .pr-btns{margin:28px auto 0;max-width:520px}
+.ay-data-analytics-fellowship .price-in .ph{max-width:560px;margin:18px auto 26px}
+.ay-data-analytics-fellowship .vs-tot{display:grid;gap:10px;margin-top:18px}
+.ay-data-analytics-fellowship .vs-tot p{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0;padding:18px 22px;border:1px solid var(--rule);border-radius:var(--r);background:#fff}
+.ay-data-analytics-fellowship .vs-tot span{font:600 15px "Manrope",system-ui,sans-serif}
+.ay-data-analytics-fellowship .vs-tot b{font:400 clamp(28px,3vw,38px)/1 var(--disp);color:#F46720}
+.ay-data-analytics-fellowship .vs-tot p:last-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ay-data-analytics-fellowship .ps{margin-top:2.4em;padding-top:2em;border-top:1.5px dashed var(--rule)}
+.ay-data-analytics-fellowship .ps-c a{color:var(--o2);font-weight:700;text-decoration:none}
+.ay-data-analytics-fellowship .ps-c i{font-style:normal;color:var(--mut);margin:0 .4em}
+.ay-data-analytics-fellowship .mf-sig{display:grid;gap:4px;margin-top:2em!important}
+.ay-data-analytics-fellowship .mf-sig b{font:500 28px/1.1 var(--disp)}
+.ay-data-analytics-fellowship .mf-sig span{color:var(--mutd)}
+.ay-data-analytics-fellowship .tm2-empty{position:absolute;inset:6% 6% 0;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;border:1.5px dashed rgba(255,255,255,.22);border-radius:var(--r);color:#A9A39C;font:600 13px "Manrope",system-ui,sans-serif}
+.ay-data-analytics-fellowship .tm2-ph .tm2-plate h3{opacity:.7}
+.ay-data-analytics-fellowship .fq-cta{grid-column:1/-1}
+.ay-data-analytics-fellowship .mc-l .ph{margin-top:24px}
+.ay-data-analytics-fellowship .ck .ph{margin:20px 0}
+.ay-data-analytics-fellowship .skills .chips li{font-size:clamp(14px,1.3vw,17px);padding:10px 18px}
+:root .ay-data-analytics-fellowship .pcard2 p.pind-l{font:600 15px/1.4 "Manrope",system-ui,sans-serif;color:var(--mut,#6b5a4c);margin:-4px 0 12px!important;letter-spacing:0}
+/* mobile fit fixes */
+@media (min-width:900px){:root .ay-data-analytics-fellowship .opts2 .opt2-k{font-size:40px!important}}
+@media (max-width:899px){:root .ay-data-analytics-fellowship .opts2 .opt2-k{font-size:28px!important;white-space:normal;max-width:calc(100% - 48px)}}
+@media (max-width:430px){:root .ay-data-analytics-fellowship .opts2 .opt2-k{font-size:23px!important;left:24px!important}}
+@media (max-width:600px){
+  :root .ay-data-analytics-fellowship .hero .act .btn.fold{white-space:normal!important;width:100%!important;max-width:100%!important;font-size:18px!important;line-height:1.3!important;text-wrap:balance}
+  :root .ay-data-analytics-fellowship p.hx-sub{font-size:24px!important}
+  :root .ay-data-analytics-fellowship h1.hx-h1{font-size:34px!important}
+  .ay-data-analytics-fellowship .ec2 p{font-size:14px;line-height:1.5}
+  .ay-data-analytics-fellowship .pcard2 p.pind-l{font-size:14px}
+}
+@media (max-width:860px) and (max-height:720px){.ay-data-analytics-fellowship .ec2 p{font-size:13px;line-height:1.45}.ay-data-analytics-fellowship .ec2 h3{font-size:18px!important}}
+/* plan price: "Start With" on its own line, price always fits the card */
+:root .ay-data-analytics-fellowship .plan p.pl-p.pl-from{display:block!important}
+:root .ay-data-analytics-fellowship .plan p.pl-p.pl-from small{display:block;margin:0 0 8px}
+:root .ay-data-analytics-fellowship .plan p.pl-p b{max-width:100%;font-size:clamp(34px,3.1vw,44px)!important}
+@media (max-width:430px){:root .ay-data-analytics-fellowship .plan p.pl-p b{font-size:36px!important}}
+/* FAQ: the list and its "View more" button sit in their own grid, so the sticky search column never covers the button */
+:root .ay-data-analytics-fellowship .faq{display:block!important}
+.ay-data-analytics-fellowship .fq-g{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:60px}
+.ay-data-analytics-fellowship .fq-g>.fq-more{grid-column:2;margin-top:clamp(20px,3vw,32px)!important}
+.ay-data-analytics-fellowship .faq>.fq-cta{margin-top:clamp(40px,5vw,64px)}
+@media (max-width:860px){.ay-data-analytics-fellowship .fq-g{grid-template-columns:minmax(0,1fr);gap:28px}.ay-data-analytics-fellowship .fq-g>.fq-more{grid-column:auto}}
+/* letter-index sheet: same paper as the letter, no letterhead above it */
+:root .ay-data-analytics-fellowship section.lt-more{padding-top:clamp(56px,7vw,110px)!important}
+:root .ay-data-analytics-fellowship .lt-more .lt-paper{padding-top:clamp(28px,5vw,56px)!important}
+:root .ay-data-analytics-fellowship .lt-more .lt-body>.stmt:first-child{margin-top:.4em!important}
+:root .ay-data-analytics-fellowship .lt-more .lt-body .stmt{text-align:center}
+/* letter-index heading: four centred lines on phones, like the Data Analytics page */
+.ay-data-analytics-fellowship .lt-more .lt-h4 br.m4{display:none}
+@media (max-width:600px){.ay-data-analytics-fellowship .lt-more .lt-h4 br.m4{display:inline}:root .ay-data-analytics-fellowship .lt-more .lt-h4{max-width:none}}
+/* package + industry project value: same treatment as the bonus values (big orange figure, bold "VALUE" caps), sitting just above the card's top right */
+:root .ay-data-analytics-fellowship .pcard2 p.pval{position:absolute!important;top:0!important;right:clamp(16px,2.6vw,26px)!important;left:auto!important;transform:translateY(calc(-100% - 8px))!important;margin:0!important;display:flex!important;align-items:baseline;gap:8px!important;z-index:2}
+:root .ay-data-analytics-fellowship .pcard2 p.pval b{order:0;font:400 clamp(38px,4vw,48px)/1 var(--disp)!important;letter-spacing:0!important;color:#F46720!important}
+:root .ay-data-analytics-fellowship .pcard2 p.pval span{order:1;font:700 12px/1 "Manrope",sans-serif!important;letter-spacing:.14em!important;text-transform:uppercase;color:#7a6656!important}
+:root .ay-data-analytics-fellowship .cav .pcard2 p.pval span{color:rgba(255,255,255,.82)!important}
+@media (max-width:420px){:root .ay-data-analytics-fellowship .pcard2 p.pval b{font-size:36px!important}:root .ay-data-analytics-fellowship .pcard2 p.pval span{font-size:11px!important}}
+
+
+.ay-data-analytics-fellowship .ef{width:100%;max-width:760px;margin:clamp(40px,5vw,56px) auto 0;text-align:left;background:#fff;color:var(--ink);border-radius:28px;padding:clamp(26px,4.4vw,52px);box-shadow:0 40px 90px -40px rgba(0,0,0,.65);position:relative}
+.ay-data-analytics-fellowship .ef .ef-k{display:block;text-align:center;font:800 12.5px/1.4 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--o2)}
+.ay-data-analytics-fellowship .ef h3{margin:14px auto 0;text-align:center;font:800 clamp(28px,3.4vw,42px)/1.12 var(--disp);letter-spacing:-.025em;color:var(--ink)}
+.ay-data-analytics-fellowship .ef h3 .l{display:block}
+.ay-data-analytics-fellowship .ef .ef-urg{margin:18px auto 0;width:max-content;max-width:100%;display:flex;align-items:center;gap:10px;padding:9px 16px;border-radius:999px;background:#FFF1E6;color:#B4420F;font:700 14.5px/1.35 var(--body)}
+.ay-data-analytics-fellowship .ef .ef-urg i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--o2);animation:ay-efp 1.6s ease-out infinite}
+@keyframes ay-efp{0%{box-shadow:0 0 0 0 rgba(244,103,32,.55)}80%,100%{box-shadow:0 0 0 10px rgba(244,103,32,0)}}
+.ay-data-analytics-fellowship .ef .ef-lede{margin:18px auto 0;max-width:46ch;text-align:center;font:500 16.5px/1.85 var(--body);color:var(--mut)}
+.ay-data-analytics-fellowship .ef .ef-lede strong{color:var(--ink)}
+.ay-data-analytics-fellowship .ef form{margin-top:clamp(28px,3.4vw,40px);display:grid;gap:26px}
+.ay-data-analytics-fellowship .ef .ef-f{display:grid;gap:10px;border:0;margin:0;padding:0;min-width:0}
+.ay-data-analytics-fellowship .ef .ef-q{display:flex;gap:12px;align-items:baseline;font:800 16px/1.4 var(--disp);color:var(--ink)}
+.ay-data-analytics-fellowship .ef .ef-q b{flex:none;color:var(--o2);font-weight:800;font-variant-numeric:tabular-nums}
+.ay-data-analytics-fellowship .ef input[type=text],.ay-data-analytics-fellowship .ef input[type=email],.ay-data-analytics-fellowship .ef input[type=tel]{width:100%;font:500 16px/1.4 var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:15px 16px;transition:border-color .2s,box-shadow .2s,background .2s}
+.ay-data-analytics-fellowship .ef input::placeholder{color:#A39B93}
+.ay-data-analytics-fellowship .ef input:focus{outline:0;border-color:var(--o2);background:#fff;box-shadow:0 0 0 4px rgba(244,103,32,.15)}
+.ay-data-analytics-fellowship .ef .ef-o{display:grid;gap:10px}
+.ay-data-analytics-fellowship .ef .ef-o label{display:flex;align-items:center;gap:14px;min-height:52px;padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--paper);cursor:pointer;font:500 15.5px/1.5 var(--body);transition:border-color .2s,background .2s}
+.ay-data-analytics-fellowship .ef .ef-o input{position:absolute;opacity:0;pointer-events:none}
+.ay-data-analytics-fellowship .ef .ef-o i{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #BDB3A9;position:relative;transition:border-color .2s}
+.ay-data-analytics-fellowship .ef .ef-o label:has(input:checked){border-color:var(--o2);background:#FFF6EE}
+.ay-data-analytics-fellowship .ef .ef-o label:has(input:checked) i{border-color:var(--o2)}
+.ay-data-analytics-fellowship .ef .ef-o label:has(input:checked) i::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--o2)}
+.ay-data-analytics-fellowship .ef .ef-o label:has(input:focus-visible){outline:2.5px solid var(--o2);outline-offset:2px}
+.ay-data-analytics-fellowship .ef .ef-er{display:none;font:600 13.5px/1.4 var(--body);color:#B42A18}
+.ay-data-analytics-fellowship .ef .bad .ef-er{display:block}
+.ay-data-analytics-fellowship .ef .bad input[type=text],.ay-data-analytics-fellowship .ef .bad input[type=email],.ay-data-analytics-fellowship .ef .bad input[type=tel]{border-color:#C8321E;background:#FFF6F4}
+.ay-data-analytics-fellowship .ef .bad .ef-o label{border-color:#E9A79C}
+.ay-data-analytics-fellowship .ef .ef-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ay-data-analytics-fellowship .ef .ef-go{display:flex;justify-content:center;margin-top:6px}
+.ay-data-analytics-fellowship .ef .ef-go .btn{width:100%;justify-content:center;border-color:var(--ink);box-shadow:4px 4px 0 var(--ink);font-size:16px;min-height:60px}
+.ay-data-analytics-fellowship .ef .ef-legal{margin:0;text-align:center;font:500 13.5px/1.7 var(--body);color:var(--mut)}
+.ay-data-analytics-fellowship .ef .ef-msg{display:none;padding:12px 16px;border-radius:12px;background:#FFF1EE;color:#8E2414;font:600 14.5px/1.5 var(--body)}
+.ay-data-analytics-fellowship .ef .ef-msg.on{display:block}
+.ay-data-analytics-fellowship .ef .ef-done{display:none;text-align:center;padding:clamp(10px,2vw,20px) 0}
+.ay-data-analytics-fellowship .ef .ef-done.on{display:block}
+.ay-data-analytics-fellowship .ef .ef-done .tk{display:grid;place-items:center;width:68px;height:68px;margin:0 auto;border-radius:50%;background:#FFF1E6;color:var(--o2)}
+.ay-data-analytics-fellowship .ef .ef-done .tk svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ay-data-analytics-fellowship .ef .ef-done h4{margin:20px auto 0;max-width:22ch;font:800 clamp(24px,2.6vw,30px)/1.2 var(--disp);letter-spacing:-.02em;color:var(--ink)}
+.ay-data-analytics-fellowship .ef .ef-done p{margin:14px auto 0;max-width:42ch;font:500 16px/1.8 var(--body);color:var(--mut)}
+.ay-data-analytics-fellowship .ef .ef-done p strong{color:var(--ink)}
+.ay-data-analytics-fellowship .ef .ef-done .ef-go{margin-top:26px}.ay-data-analytics-fellowship .ef .ef-done .btn{width:auto}
+.ay-data-analytics-fellowship .ef .ef-done .again{margin-top:16px;background:none;border:0;font:600 14px var(--body);color:var(--mut);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media (max-width:640px){.ay-data-analytics-fellowship .ef{border-radius:22px}.ay-data-analytics-fellowship .ef .ef-urg{border-radius:16px;text-align:left}.ay-data-analytics-fellowship .ef .ef-lede{max-width:28ch}.ay-data-analytics-fellowship .ef .ef-urg{font-size:13.5px}}
+/* ===== "One Last Step" pop-up (reference: faithkayode opt-in) ===== */
+.ay-data-analytics-fellowship dialog.ls{--ls-disp:"AY Melodrama",Georgia,serif;--ls-ui:"Manrope",system-ui,sans-serif;border:0!important;padding:92px 0 24px!important;margin:auto!important;background:transparent!important;width:min(440px,calc(100% - 28px))!important;max-width:none!important;max-height:100dvh!important;height:auto!important;overflow-y:auto!important;overflow-x:hidden!important;color:#fff!important;box-shadow:none!important;border-radius:0!important;scrollbar-width:none;animation:none!important;inset:0!important}
+.ay-data-analytics-fellowship dialog.ls::-webkit-scrollbar{display:none}
+.ay-data-analytics-fellowship dialog.ls::backdrop{background:rgba(18,13,10,.8)!important;-webkit-backdrop-filter:blur(6px)!important;backdrop-filter:blur(6px)!important}
+.ay-data-analytics-fellowship dialog.ls .ls-card{position:relative!important;display:block!important;overflow:visible!important;max-height:none!important;height:auto!important;width:auto!important;margin:0!important;padding:118px 34px 34px!important;border:0!important;border-radius:24px!important;text-align:center!important;color:#fff!important;background:radial-gradient(110% 60% at 0% 0%,rgba(240,100,30,.62),rgba(240,100,30,0) 58%),radial-gradient(70% 40% at 100% 100%,rgba(240,100,30,.18),rgba(240,100,30,0) 70%),linear-gradient(180deg,#2A1C15 0%,#171210 100%)!important;box-shadow:0 40px 90px -20px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.06)!important}
+.ay-data-analytics-fellowship dialog.ls[open] .ls-card{animation:ay-lsIn .45s cubic-bezier(.2,.7,.1,1)!important}
+@keyframes ay-lsIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.ay-data-analytics-fellowship dialog.ls .pop-b,.ay-data-analytics-fellowship dialog.ls .fw{padding:0!important;margin:0!important;background:none!important;overflow:visible!important;max-height:none!important}
+/* thumbnail */
+.ay-data-analytics-fellowship dialog.ls .ls-th{position:absolute;left:50%;top:-78px;transform:translateX(-50%);width:min(290px,82%);aspect-ratio:16/9.6;border-radius:14px;overflow:hidden;background:radial-gradient(80% 90% at 100% 0%,rgba(240,100,30,.75),rgba(240,100,30,0) 60%),linear-gradient(140deg,#3B261B,#110C0A);box-shadow:0 22px 44px -12px rgba(0,0,0,.65),0 0 0 4px rgba(255,255,255,.08);text-align:left}
+.ay-data-analytics-fellowship dialog.ls .ls-th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ay-data-analytics-fellowship dialog.ls .ls-th::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.35))}
+.ay-data-analytics-fellowship dialog.ls .ls-k{position:absolute;top:15px;left:16px;right:16px;z-index:1;display:flex;align-items:center;gap:8px;font:700 9.5px/1 var(--ls-ui);letter-spacing:.16em;text-transform:uppercase;color:#FFD3B8}
+.ay-data-analytics-fellowship dialog.ls .ls-k::before{content:"";width:7px;height:7px;border-radius:50%;background:#F0641E;box-shadow:0 0 0 3px rgba(240,100,30,.3);flex:none}
+.ay-data-analytics-fellowship dialog.ls .ls-t{position:absolute;left:16px;right:16px;bottom:14px;z-index:1;font:400 19px/1.05 var(--ls-disp);color:#fff;letter-spacing:-.005em}
+.ay-data-analytics-fellowship dialog.ls .ls-play{position:absolute;left:50%;top:44%;z-index:2;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#F0641E;display:grid;place-items:center;box-shadow:0 0 0 7px rgba(240,100,30,.25),0 10px 24px rgba(0,0,0,.35)}
+.ay-data-analytics-fellowship dialog.ls .ls-play svg{width:20px;height:20px;margin-left:3px}
+/* close */
+.ay-data-analytics-fellowship dialog.ls .ls-x{position:fixed!important;top:14px!important;right:16px!important;left:auto!important;bottom:auto!important;z-index:5!important;width:48px!important;height:48px!important;padding:0!important;margin:0!important;border:0!important;border-radius:50%!important;background:transparent!important;box-shadow:none!important;color:#F0641E!important;font:300 44px/1 var(--ls-ui)!important;display:grid!important;place-items:center!important;cursor:pointer;transform:none!important;outline-offset:2px}
+.ay-data-analytics-fellowship dialog.ls .ls-x::before,.ay-data-analytics-fellowship dialog.ls .ls-x::after{display:none!important}
+.ay-data-analytics-fellowship dialog.ls .ls-x:focus{outline:none!important}
+.ay-data-analytics-fellowship dialog.ls .ls-x:focus-visible{box-shadow:0 0 0 2px #F0641E!important}
+.ay-data-analytics-fellowship dialog.ls .ls-x:hover{color:#FF8A4C!important;background:rgba(255,255,255,.06)!important}
+/* heading + sub */
+.ay-data-analytics-fellowship dialog.ls h2{font:400 clamp(38px,9vw,46px)/1.05 var(--ls-disp)!important;color:#fff!important;letter-spacing:-.01em!important;margin:0 0 14px!important;text-align:center!important;max-width:none!important}
+.ay-data-analytics-fellowship dialog.ls .ls-sub{font:500 16px/1.6 var(--ls-ui)!important;color:rgba(255,255,255,.88)!important;margin:0 auto 26px!important;max-width:31ch!important;text-align:center!important}
+.ay-data-analytics-fellowship dialog.ls .ls-sub mark{background:rgba(240,100,30,.38);color:#fff;padding:1px 5px;border-radius:3px}
+.ay-data-analytics-fellowship dialog.ls .ls-sub strong{color:#fff;font-weight:800}
+.ay-data-analytics-fellowship dialog.ls .hand,.ay-data-analytics-fellowship dialog.ls .pop-badge{display:none!important}
+.ay-data-analytics-fellowship dialog.ls .pop-when{display:flex!important;flex-wrap:wrap;justify-content:center;gap:8px!important;margin:-8px 0 24px!important;padding:0!important;list-style:none}
+.ay-data-analytics-fellowship dialog.ls .pop-when li{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.14)!important;color:rgba(255,255,255,.9)!important;border-radius:99px!important;font:600 12.5px/1 var(--ls-ui)!important;padding:8px 12px!important;display:inline-flex;align-items:center;gap:6px}
+.ay-data-analytics-fellowship dialog.ls .pop-when svg{width:14px;height:14px;color:#FFB08A}
+/* fields */
+.ay-data-analytics-fellowship dialog.ls form,.ay-data-analytics-fellowship dialog.ls .f{display:grid!important;gap:14px!important;margin:0!important;padding:0!important;background:none!important;text-align:left!important}
+.ay-data-analytics-fellowship dialog.ls form.ls-card{display:block!important}
+.ay-data-analytics-fellowship dialog.ls form.ls-card>*+*{margin-top:14px}
+.ay-data-analytics-fellowship dialog.ls form.ls-card>h2+.ls-sub{margin-top:0!important}
+.ay-data-analytics-fellowship dialog.ls .ls-lab{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+.ay-data-analytics-fellowship dialog.ls .f label,.ay-data-analytics-fellowship dialog.ls .fields label{display:block!important;margin:0!important;padding:0!important;font-size:0!important;color:transparent!important}
+.ay-data-analytics-fellowship dialog.ls .f>div{margin:0!important}
+.ay-data-analytics-fellowship dialog.ls .fi{display:block!important;position:relative!important;margin:0!important}
+.ay-data-analytics-fellowship dialog.ls .fi>svg{display:none!important}
+.ay-data-analytics-fellowship dialog.ls .fields{display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px!important;margin:0!important}
+.ay-data-analytics-fellowship dialog.ls .fields label:nth-child(n+3){grid-column:1/-1}
+.ay-data-analytics-fellowship dialog.ls input:not([type=radio]):not([type=checkbox]){display:block!important;width:100%!important;height:56px!important;min-height:56px!important;margin:0!important;padding:0 18px!important;border:2px solid transparent!important;border-radius:9px!important;background:#fff!important;color:#1E1B19!important;font:500 15.5px/1 var(--ls-ui)!important;box-shadow:0 2px 0 rgba(0,0,0,.08)!important;outline:none!important;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.ay-data-analytics-fellowship dialog.ls input::placeholder{color:#8B827B!important;opacity:1!important}
+.ay-data-analytics-fellowship dialog.ls input:not([type=radio]):not([type=checkbox]):focus{border-color:#F0641E!important;box-shadow:0 0 0 4px rgba(240,100,30,.28)!important}
+.ay-data-analytics-fellowship dialog.ls input[aria-invalid=true]{border-color:#FF8A4C!important}
+.ay-data-analytics-fellowship dialog.ls .err{display:block!important;font:600 12.5px/1.4 var(--ls-ui)!important;color:#FFB08A!important;margin:6px 2px 0!important;min-height:0!important;text-align:left}
+.ay-data-analytics-fellowship dialog.ls .err:empty{display:none!important}
+/* radios / checkbox (sales form) */
+.ay-data-analytics-fellowship dialog.ls fieldset{border:0!important;margin:22px 0 0!important;padding:0!important;display:grid!important;gap:8px!important;min-width:0}
+.ay-data-analytics-fellowship dialog.ls legend{font:700 13px/1.4 var(--ls-ui)!important;color:#FFD3B8!important;letter-spacing:.02em;margin:0 0 10px!important;padding:0!important;text-align:left;float:none!important}
+.ay-data-analytics-fellowship dialog.ls label.rad{display:flex!important;align-items:center!important;gap:12px!important;font:500 14.5px/1.35 var(--ls-ui)!important;color:#fff!important;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:10px!important;padding:13px 14px!important;cursor:pointer;margin:0!important;box-shadow:none!important}
+.ay-data-analytics-fellowship dialog.ls label.rad span{font-size:14.5px!important;color:#fff!important;position:static!important;width:auto!important;height:auto!important;clip:auto!important}
+.ay-data-analytics-fellowship dialog.ls label.rad:has(input:checked){background:rgba(240,100,30,.2)!important;border-color:#F0641E!important}
+.ay-data-analytics-fellowship dialog.ls label.rad input,.ay-data-analytics-fellowship dialog.ls .chk-l input{accent-color:#F0641E;width:18px;height:18px;flex:none;margin:0!important}
+.ay-data-analytics-fellowship dialog.ls .chk-l{display:flex!important;gap:12px!important;align-items:flex-start!important;margin-top:20px!important;font:500 13.5px/1.55 var(--ls-ui)!important;color:rgba(255,255,255,.82)!important;background:none!important;border:0!important;padding:0!important;text-align:left}
+.ay-data-analytics-fellowship dialog.ls .chk-l span{font-size:13.5px!important;color:rgba(255,255,255,.82)!important}
+.ay-data-analytics-fellowship dialog.ls .mf{font:500 14px/1.5 var(--ls-ui)!important;color:rgba(255,255,255,.8)!important;margin:6px 0 0!important;text-align:left}
+.ay-data-analytics-fellowship dialog.ls .mf strong{color:#fff}
+/* button */
+.ay-data-analytics-fellowship dialog.ls button[type=submit],.ay-data-analytics-fellowship dialog.ls .ok .cta{position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;width:100%!important;min-height:62px!important;height:auto!important;margin:22px 0 0!important;padding:14px 22px!important;border:0!important;border-radius:11px!important;background:#F0641E!important;color:#fff!important;font:800 17px/1.2 var(--ls-ui)!important;letter-spacing:0!important;text-transform:none!important;box-shadow:0 16px 30px -12px rgba(240,100,30,.75),inset 0 -3px 0 rgba(0,0,0,.14)!important;cursor:pointer;transform:none!important;transition:background .2s,transform .2s!important;clip-path:none!important}
+.ay-data-analytics-fellowship dialog.ls form.f button[type=submit]{margin-top:8px!important}
+.ay-data-analytics-fellowship dialog.ls button[type=submit]::before,.ay-data-analytics-fellowship dialog.ls button[type=submit]::after,.ay-data-analytics-fellowship dialog.ls .ok .cta::before,.ay-data-analytics-fellowship dialog.ls .ok .cta::after{display:none!important}
+.ay-data-analytics-fellowship dialog.ls button[type=submit]:hover{background:#D9561A!important}
+.ay-data-analytics-fellowship dialog.ls button[type=submit]:active{transform:translateY(1px)!important}
+.ay-data-analytics-fellowship dialog.ls button[type=submit]:disabled{opacity:.75;cursor:progress}
+.ay-data-analytics-fellowship dialog.ls button[type=submit] svg{width:20px!important;height:20px!important;flex:none;color:#fff}
+.ay-data-analytics-fellowship dialog.ls button[type=submit] span{color:#fff!important;flex:0 1 auto!important;text-align:center!important;width:auto!important}
+/* notes + success */
+.ay-data-analytics-fellowship dialog.ls .note,.ay-data-analytics-fellowship dialog.ls .md-f{display:flex!important;justify-content:center;align-items:center;gap:7px;font:500 12.5px/1.5 var(--ls-ui)!important;color:rgba(255,255,255,.66)!important;margin:14px 0 0!important;text-align:center!important}
+.ay-data-analytics-fellowship dialog.ls .note svg{width:14px;height:14px;flex:none}
+.ay-data-analytics-fellowship dialog.ls .md-f{display:block!important}
+.ay-data-analytics-fellowship dialog.ls .md-f a{color:#FFB08A!important;text-decoration:underline;text-underline-offset:3px}
+.ay-data-analytics-fellowship dialog.ls .ok,.ay-data-analytics-fellowship dialog.ls .md-ok{color:#fff!important;text-align:center!important;background:none!important}
+.ay-data-analytics-fellowship dialog.ls .ok h3{font:400 38px/1.05 var(--ls-disp)!important;color:#fff!important;margin:6px 0 12px!important}
+.ay-data-analytics-fellowship dialog.ls .ok p{color:rgba(255,255,255,.86)!important;margin:0 auto!important;line-height:1.7!important}
+.ay-data-analytics-fellowship dialog.ls .ok p strong{color:#fff}
+.ay-data-analytics-fellowship dialog.ls .ok>svg{width:52px;height:52px;color:#FFB08A;margin:0 auto}
+.ay-data-analytics-fellowship dialog.ls .md-ok{font:500 14px/1.6 var(--ls-ui)!important;color:rgba(255,255,255,.85)!important;background:rgba(255,255,255,.06)!important;border-radius:10px;padding:14px!important;margin-top:14px!important}
+.ay-data-analytics-fellowship dialog.ls [hidden],.ay-data-analytics-fellowship dialog.ls form[hidden],.ay-data-analytics-fellowship dialog.ls .md-ok[hidden],.ay-data-analytics-fellowship dialog.ls .ok[hidden]{display:none!important}
+/* enrolment form moved into the pop-up (sales pages) */
+.ay-data-analytics-fellowship dialog.ls .ef .ef-k,.ay-data-analytics-fellowship dialog.ls .ef>h3,.ay-data-analytics-fellowship dialog.ls .ef>.ef-lede{display:none!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-urg{margin:0 auto 24px!important;background:rgba(255,255,255,.08)!important;color:#FFD3B8!important;border:1px solid rgba(255,255,255,.14)!important;font:700 13px/1.4 var(--ls-ui)!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-urg[hidden]{display:none!important}
+.ay-data-analytics-fellowship dialog.ls .ef form{margin-top:0!important;gap:22px!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-f{gap:10px!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-q{color:#fff!important;font:700 14.5px/1.45 var(--ls-ui)!important;text-align:left;gap:10px!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-q b{color:#FFB08A!important}
+.ay-data-analytics-fellowship dialog.ls .ef legend{margin:0 0 10px!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-o{gap:8px!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-o label{min-height:50px!important;padding:12px 14px!important;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:10px!important;color:#fff!important;font:500 14.5px/1.45 var(--ls-ui)!important;text-align:left}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-o label span{color:#fff!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-o i{border-color:rgba(255,255,255,.5)!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-o label:has(input:checked){background:rgba(240,100,30,.2)!important;border-color:#F0641E!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-o label:has(input:checked) i{border-color:#F0641E!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-o label:has(input:checked) i::after{background:#F0641E!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-er{display:none!important;font:600 12.5px/1.4 var(--ls-ui)!important;color:#FFB08A!important;text-align:left}
+.ay-data-analytics-fellowship dialog.ls .ef .bad .ef-er{display:block!important}
+.ay-data-analytics-fellowship dialog.ls .ef .bad input{border-color:#FF8A4C!important}
+.ay-data-analytics-fellowship dialog.ls .ef .bad .ef-o label{border-color:rgba(255,138,76,.7)!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-go{margin-top:4px!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-go button[type=submit]{margin:0!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-legal{color:rgba(255,255,255,.6)!important;font:500 12.5px/1.6 var(--ls-ui)!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done .tk{background:rgba(255,255,255,.1)!important;color:#FFB08A!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done h4{font:400 32px/1.1 var(--ls-disp)!important;color:#fff!important;letter-spacing:-.01em!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done p{color:rgba(255,255,255,.84)!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done p strong{color:#fff!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done .ef-mail{color:#FFB08A!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done .btn{width:100%!important;justify-content:center;background:#F0641E!important;color:#fff!important;border:0!important;border-radius:11px!important;box-shadow:0 16px 30px -12px rgba(240,100,30,.75)!important;min-height:58px}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done .btn::before,.ay-data-analytics-fellowship dialog.ls .ef .ef-done .btn::after{display:none!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done .btn span{color:#fff!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done .btn{text-decoration:none!important}
+.ay-data-analytics-fellowship dialog.ls .ef .ef-done .again{color:rgba(255,255,255,.7)!important}
+.ay-data-analytics-fellowship dialog.ls .ef:has(.ef-done.on)>h2,.ay-data-analytics-fellowship dialog.ls .ef:has(.ef-done.on)>.ls-sub,.ay-data-analytics-fellowship dialog.ls .ef:has(.ef-done.on) .ef-urg{display:none!important}
+.ay-data-analytics-fellowship .ef-cta .ef-go{margin-top:clamp(26px,3vw,34px)}
+@media(max-width:520px){
+ .ay-data-analytics-fellowship dialog.ls{width:calc(100% - 20px)!important;padding-top:80px!important}
+ .ay-data-analytics-fellowship dialog.ls .ls-card{padding:104px 20px 24px!important;border-radius:20px!important}
+ .ay-data-analytics-fellowship dialog.ls .ls-th{top:-66px;width:min(260px,84%)}
+  .ay-data-analytics-fellowship dialog.ls .ls-sub{font-size:15px!important}
+ .ay-data-analytics-fellowship dialog.ls .fields{grid-template-columns:1fr!important}
+ .ay-data-analytics-fellowship dialog.ls button[type=submit]{font-size:16px!important;min-height:58px!important}
+ .ay-data-analytics-fellowship dialog.ls .ls-x{top:8px!important;right:8px!important}
+}
+@media(prefers-reduced-motion:reduce){.ay-data-analytics-fellowship dialog.ls[open] .ls-card{animation:none!important}}
+
+/* Highlight marks: solid orange, rounded, everywhere on the page */
+:root body .ay-data-analytics-fellowship .ls-sub mark{background:#F26522!important;color:#fff!important;border-bottom:0!important;border-radius:.28em!important;padding:.02em .18em!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* Numbered marks (01, 02…): orange */
+:root body .ay-data-analytics-fellowship .nb{background:#F26522!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(242,101,34,.65)!important}
+/* Room between the two "Set of people" cards and the next heading */
+:root body .ay-data-analytics-fellowship .opts2 + .col{margin-top:clamp(80px,14vw,120px)!important}
+/* Enrolment pop-up: real photo behind the video thumbnail, darkened so the label stays readable */
+:root body .ay-data-analytics-fellowship dialog.ls .ls-th{background:linear-gradient(180deg,rgba(17,12,10,.35) 0%,rgba(17,12,10,.15) 40%,rgba(17,12,10,.82) 100%),radial-gradient(80% 90% at 100% 0%,rgba(240,100,30,.45),rgba(240,100,30,0) 60%),url(/site/assets/photos/programmes/fs-aiml.jpg) center/cover no-repeat!important}
+
+/* "See for yourself": a single job listing image, full width of the text column */
+:root body .ay-data-analytics-fellowship .mgrid.mgrid-one{grid-template-columns:1fr!important;max-width:720px;margin-left:auto;margin-right:auto}
+
+/* Real job description images (replacing the photo placeholders) */
+:root body .ay-data-analytics-fellowship .jd-fig{margin:clamp(24px,4vw,40px) auto;max-width:560px;display:grid;gap:10px}
+:root body .ay-data-analytics-fellowship .jd-fig img{width:100%;height:auto;display:block;border-radius:var(--r,18px)}
+:root body .ay-data-analytics-fellowship .jd-fig figcaption{font-size:14px;color:var(--mut);text-align:center}
+
+/* Designed programme mockup image */
+:root body .ay-data-analytics-fellowship .mock-fig{margin:clamp(28px,5vw,56px) auto;max-width:1040px;padding:0 max(4vw,16px)}
+:root body .ay-data-analytics-fellowship .mock-fig img{width:100%;height:auto;display:block;border-radius:var(--r,18px);box-shadow:0 40px 80px -40px rgba(43,26,18,.55)}
+
+/* Four payment plans (matches the AI/ML Engineering course page): 2 x 2 on desktop, one column on phones */
+:root body .ay-data-analytics-fellowship .pls.pls4{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:960px!important}
+@media(max-width:900px){:root body .ay-data-analytics-fellowship .pls.pls4{grid-template-columns:minmax(0,1fr)!important;max-width:520px!important}}
+
+/* Job listings grid image is wide: let it use the full text column */
+:root body .ay-data-analytics-fellowship .mgrid-one .jd-fig{max-width:860px}
+
+/* International AI job cards: 3 per row on desktop, 2 on tablets, 1 on phones */
+:root body .ay-data-analytics-fellowship .mgrid-one{max-width:1100px!important}
+:root body .ay-data-analytics-fellowship .jobs-fig{margin:clamp(24px,4vw,40px) auto;display:grid;gap:14px}
+:root body .ay-data-analytics-fellowship .jobs-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+:root body .ay-data-analytics-fellowship .jobs-grid li{margin:0;padding:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(43,26,18,.06),0 14px 28px -20px rgba(43,26,18,.35)}
+:root body .ay-data-analytics-fellowship .jobs-grid img{display:block;width:100%;height:auto}
+:root body .ay-data-analytics-fellowship .jobs-fig figcaption{font-size:14px;color:var(--mut);text-align:center}
+@media(max-width:900px){:root body .ay-data-analytics-fellowship .jobs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){:root body .ay-data-analytics-fellowship .jobs-grid{grid-template-columns:minmax(0,1fr);gap:10px}}
+
+:root body .ay-data-analytics-fellowship .jobs-more{display:none}
+@media(max-width:560px){
+:root body .ay-data-analytics-fellowship .jobs-tg:not(:checked)~.jobs-grid li:nth-child(n+4){display:none}
+:root body .ay-data-analytics-fellowship .jobs-more{display:inline-flex;justify-self:center;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid rgba(43,26,18,.18);background:#fff;font-weight:600;font-size:15px;cursor:pointer}
+:root body .ay-data-analytics-fellowship .jobs-tg:checked~.jobs-more .jm-o,:root body .ay-data-analytics-fellowship .jobs-tg:not(:checked)~.jobs-more .jm-c{display:none}}
+/* Designed mockups placed inside cards (project, price, checkout): full width of the card */
+:root body .ay-data-analytics-fellowship .mock-fig.mf-in{max-width:none;width:100%;padding:0;margin:14px 0}
+:root body .ay-data-analytics-fellowship .mock-fig.mf-in img{box-shadow:0 24px 50px -30px rgba(43,26,18,.5)}
+/* Space between the misconception cards and the text under them */
+:root body .ay-data-analytics-fellowship .myths .mycards + .col{margin-top:clamp(48px,8vw,80px)!important}
+/* Video stories under "But Will This Programme Work for Me?" */
+:root body .ay-data-analytics-fellowship .wfm-vs{width:min(1180px,100%);margin:clamp(36px,6vw,56px) auto 0;padding:0 max(4vw,16px)}
+:root body .ay-data-analytics-fellowship .wfm-vs .vs-q{background:none!important;color:#2B1A12!important;padding:0!important;border-radius:0!important;display:block!important;margin:0 0 18px!important;font-size:16.5px;line-height:1.45;font-weight:700}
+
+
+/* ===== Jan 2027 rewrite: new pieces ===== */
+/* hero: highlights ticker + learner quotes */
+.ay-data-analytics-fellowship .hx-tick{position:relative;overflow:hidden;margin:clamp(30px,4vw,44px) auto 0;max-width:900px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);display:flex}
+.ay-data-analytics-fellowship .hx-tick ul{list-style:none;margin:0;padding:0;display:flex;flex:none;gap:12px;padding-right:12px;animation:hxtick 26s linear infinite}
+.ay-data-analytics-fellowship .hx-tick li{flex:none;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;border-radius:999px;padding:10px 18px;font:600 15px "Manrope",sans-serif;white-space:nowrap}
+.ay-data-analytics-fellowship .hx-tick li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--o2);margin-right:10px;vertical-align:1px}
+@keyframes hxtick{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.ay-data-analytics-fellowship .hx-tick ul{animation:none}}
+.ay-data-analytics-fellowship .hx-proof{max-width:1100px;margin:clamp(40px,5vw,56px) auto clamp(40px,5vw,56px)}
+:root .ay-data-analytics-fellowship .hx-proof-k{font:700 12.5px "Manrope",sans-serif!important;letter-spacing:.16em;text-transform:uppercase;color:#FFB48A!important;text-align:center;margin:0 0 18px!important}
+.ay-data-analytics-fellowship .hx-qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;text-align:left}
+.ay-data-analytics-fellowship .hxq{margin:0;background:#fff;border-radius:20px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:16px;box-shadow:0 24px 50px -30px rgba(0,0,0,.6)}
+.ay-data-analytics-fellowship .hxq blockquote{margin:0;font:600 15.5px/1.6 "Manrope",sans-serif;color:#1C1512}
+.ay-data-analytics-fellowship .hxq figcaption{margin-top:auto;display:grid;grid-template-columns:40px 1fr;column-gap:10px;align-items:center}
+.ay-data-analytics-fellowship .hxq img{grid-row:span 2;width:40px;height:40px;border-radius:50%;object-fit:cover}
+.ay-data-analytics-fellowship .hxq b{font:800 14px "Manrope",sans-serif;color:#1C1512}
+.ay-data-analytics-fellowship .hxq span{font:500 12.5px "Manrope",sans-serif;color:#7A6B5F}
+@media(max-width:1020px){.ay-data-analytics-fellowship .hx-qs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.ay-data-analytics-fellowship .hx-qs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 20px 8px;margin:0 -20px}.ay-data-analytics-fellowship .hxq{flex:0 0 82%;scroll-snap-align:center}}
+
+/* card grids: 3 and 4 across (stack on phones) */
+.ay-data-analytics-fellowship .opts2.opts3,.ay-data-analytics-fellowship .opts2.opts4{max-width:1180px;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(56px,6vw,64px) 26px;align-items:start}
+.ay-data-analytics-fellowship .opts2.opts4{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px}
+.ay-data-analytics-fellowship .opts3 .opt2,.ay-data-analytics-fellowship .opts4 .opt2{transform:none!important;height:100%}
+.ay-data-analytics-fellowship .opts3 .opt2:nth-child(2n),.ay-data-analytics-fellowship .opts4 .opt2:nth-child(2n){background:#fff;border-color:rgba(244,103,32,.35)}
+.ay-data-analytics-fellowship .opts3 .opt2:nth-child(2n) .opt2-k,.ay-data-analytics-fellowship .opts4 .opt2:nth-child(2n) .opt2-k{color:#F46720}
+@media(max-width:980px){.ay-data-analytics-fellowship .opts2.opts3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ay-data-analytics-fellowship .opts2.opts3,.ay-data-analytics-fellowship .opts2.opts4{grid-template-columns:minmax(0,1fr);gap:56px}}
+.ay-data-analytics-fellowship .opt2 .lst{margin-top:6px}.ay-data-analytics-fellowship .opt2 .lst ul{columns:1}
+
+/* framework phases without a dropdown */
+.ay-data-analytics-fellowship .lv-flat .lvc summary{cursor:default;grid-template-columns:56px minmax(0,1fr)}
+.ay-data-analytics-fellowship .lv-flat .lvc summary::-webkit-details-marker{display:none}
+
+/* value recap: first 10 bonuses shown, the rest behind "see all" */
+.ay-data-analytics-fellowship .vs-bon10 .vs-x{display:none}
+.ay-data-analytics-fellowship .vs-bon10.open .vs-x{display:flex}
+.ay-data-analytics-fellowship .vs-more{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-top:1px solid var(--rule);background:#FFF6EE;color:#1C1512;padding:16px;font:800 15px "Manrope",sans-serif;cursor:pointer}
+.ay-data-analytics-fellowship .vs-more i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--o2);color:#fff;display:grid;place-items:center;font-size:18px;line-height:1;transition:transform .3s}
+.ay-data-analytics-fellowship .vs-bon10.open .vs-more i{transform:rotate(45deg)}
+.ay-data-analytics-fellowship .vs-bon10 .vs-ch{background:#2A201C}
+
+/* testimonials: three on screen instead of one card at a time */
+.ay-data-analytics-fellowship .tst.tst-rail{max-width:1240px;padding:0 max(4vw,20px)}
+.ay-data-analytics-fellowship .tst-rail .tst-deck{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 44px)/3);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 22px}
+.ay-data-analytics-fellowship .tst-rail .tst-deck::-webkit-scrollbar{display:none}
+.ay-data-analytics-fellowship .tst-rail .tc{grid-area:auto!important;transform:none!important;opacity:1!important;scroll-snap-align:start;cursor:auto;user-select:auto;touch-action:auto;box-shadow:0 24px 50px -34px rgba(70,40,20,.5)}
+@media(max-width:980px){.ay-data-analytics-fellowship .tst-rail .tst-deck{grid-auto-columns:calc((100% - 22px)/2)}}
+@media(max-width:620px){.ay-data-analytics-fellowship .tst-rail .tst-deck{grid-auto-columns:86%;gap:14px}}
+
+/* plans feature list, FAQ categories, checkout extras */
+.ay-data-analytics-fellowship .pl-f{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
+.ay-data-analytics-fellowship .pl-f li{position:relative;padding-left:26px;font-size:15.5px;line-height:1.5}
+.ay-data-analytics-fellowship .pl-f li::before{content:"";position:absolute;left:0;top:.35em;width:14px;height:8px;border-left:2.5px solid var(--o2);border-bottom:2.5px solid var(--o2);transform:rotate(-45deg)}
+.ay-data-analytics-fellowship .fq-cat{margin:26px 0 6px!important;font:800 13px "Manrope",sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:#B8400F!important}
+.ay-data-analytics-fellowship .fq-cat:first-child{margin-top:0!important}
+.ay-data-analytics-fellowship .ck-lab{font:700 13px "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#FFB48A;margin:6px 0 14px}
+.ay-data-analytics-fellowship .ck-p{font:500 16px/1.6 "Manrope",sans-serif;color:#d9cfc7;margin:6px 0 22px}
+:root .ay-data-analytics-fellowship .vs-bon10 .vs-grid li.vs-x{display:none!important}
+:root .ay-data-analytics-fellowship .vs-bon10.open .vs-grid li.vs-x{display:grid!important}
+:root body .ay-data-analytics-fellowship .opts2.opts3,:root body .ay-data-analytics-fellowship .opts2.opts4{display:grid!important;gap:clamp(60px,6vw,70px) 26px!important}
+:root body .ay-data-analytics-fellowship .opts2.opts3 .opt2,:root body .ay-data-analytics-fellowship .opts2.opts4 .opt2{transform:none!important;margin:0!important;rotate:none!important}
+:root body .ay-data-analytics-fellowship .opts2.opts3 .opt2 .opt2-k,:root body .ay-data-analytics-fellowship .opts2.opts4 .opt2 .opt2-k{left:24px!important;font-size:30px!important}
+:root body .ay-data-analytics-fellowship .opts2.opts3 .opt2 p,:root body .ay-data-analytics-fellowship .opts2.opts4 .opt2 p{font-size:16px!important;line-height:1.7!important}
+:root body .ay-data-analytics-fellowship .opts2.opts3 .opt2 p.opt2-h,:root body .ay-data-analytics-fellowship .opts2.opts4 .opt2 p.opt2-h{font-size:19px!important}
+:root body .ay-data-analytics-fellowship .opts2.opts3 .opt2,:root body .ay-data-analytics-fellowship .opts2.opts4 .opt2{padding:clamp(50px,5vw,58px) 26px 30px!important;height:auto}
+:root body .ay-data-analytics-fellowship .dark .chips li,:root body .ay-data-analytics-fellowship .deep .chips li{color:#fff!important;background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.22)!important}
+:root body .ay-data-analytics-fellowship .dark .nrow p{color:#E9E1DA!important}
+:root body .ay-data-analytics-fellowship .dark .nrow p strong{color:#fff!important}
+:root body .ay-data-analytics-fellowship .dark .nrow{border-color:rgba(255,255,255,.14)!important}
+:root body .ay-data-analytics-fellowship .fq-cat:has(+ details.fq[hidden]){display:none!important}
+:root body .ay-data-analytics-fellowship .hx-copy>*{min-width:0;max-width:100%}
+:root body .ay-data-analytics-fellowship .hx-tick{width:100%;max-width:min(900px,100%)}
+:root body .ay-data-analytics-fellowship .hx-proof{width:100%;max-width:min(1100px,100%)}
+@media(max-width:620px){:root body .ay-data-analytics-fellowship .hx-qs{margin:0;padding:0 0 8px}}
+:root body .ay-data-analytics-fellowship .hx-in,:root body .ay-data-analytics-fellowship .hx-copy{min-width:0!important;max-width:100%!important}
+
+/* Full curriculum: each ACT is an accordion, modules inside it in a two-column grid */
+:root body .ay-data-analytics-fellowship .curx .lvcs{max-width:1100px;margin:clamp(28px,4vw,44px) auto 0}
+:root body .ay-data-analytics-fellowship .curx .cm-g{display:grid!important;grid-template-columns:1fr 1fr;gap:16px;padding:6px clamp(16px,3vw,28px) 28px!important}
+:root body .ay-data-analytics-fellowship .cm{background:#fff;border:1px solid #EADFD1;border-radius:16px;padding:20px 22px}
+:root body .ay-data-analytics-fellowship .cm-k{font-size:12px!important;letter-spacing:.14em;font-weight:800;text-transform:uppercase;color:#C4471A!important;margin:0 0 6px!important}
+:root body .ay-data-analytics-fellowship .cm-t{font:700 19px/1.3 var(--bf,inherit);color:#2B1A12;margin:0 0 10px}
+:root body .ay-data-analytics-fellowship .cm p{font-size:15.5px!important;line-height:1.65!important}
+:root body .ay-data-analytics-fellowship .cm-d summary{cursor:pointer;list-style:none;font-weight:800;font-size:14px;color:#C4471A;margin-top:6px}
+:root body .ay-data-analytics-fellowship .cm-d summary::-webkit-details-marker{display:none}
+:root body .ay-data-analytics-fellowship .cm-d summary::after{content:" +"}
+:root body .ay-data-analytics-fellowship .cm-d[open] summary::after{content:" –"}
+:root body .ay-data-analytics-fellowship .cm-b{margin-top:12px}
+:root body .ay-data-analytics-fellowship .cm-b ul{columns:1!important}
+@media(max-width:760px){:root body .ay-data-analytics-fellowship .curx .cm-g{grid-template-columns:1fr}}
