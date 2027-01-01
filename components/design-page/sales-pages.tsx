@@ -20,6 +20,22 @@ const SALES_PAGES = {
     title: "AI-Powered Data Analytics & Agentic BI Fellowship | Ayonaire Academy",
     description: "Go from zero to hire-worthy in AI-powered Data Analytics and Agentic BI, with live classes, real projects and job placement support.",
   },
+  "ai-engineering-3-old": {
+    title: "AI Engineering 3.0 Fellowship (old design) | Ayonaire Academy",
+    description: "Previous design of the AI Engineering 3.0 sales page, kept for comparison.",
+  },
+  "ai-product-management-fellowship-old": {
+    title: "AI Product Management Fellowship (old design) | Ayonaire Academy",
+    description: "Previous design of the AI Product Management sales page, kept for comparison.",
+  },
+  "ai-fde-fellowship-old": {
+    title: "AI FDE Fellowship (old design) | Ayonaire Academy",
+    description: "Previous design of the AI FDE sales page, kept for comparison.",
+  },
+  "data-analytics-fellowship-old": {
+    title: "Data Analytics Fellowship (old design) | Ayonaire Academy",
+    description: "Previous design of the Data Analytics sales page, kept for comparison.",
+  },
 } as const;
 
 export type SalesPageKey = keyof typeof SALES_PAGES;
