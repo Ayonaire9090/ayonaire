@@ -66,6 +66,7 @@ export const designRoutes: Record<string, string | null> = {
   "/ai-fde-fellowship": "/ai-fde-fellowship",
   "/data-analytics-fellowship": "/data-analytics-fellowship",
   "/ai-engineering-3-old": "/ai-engineering-3-old",
+  "/ai-engineering-3-new": "/ai-engineering-3-new",
   "/ai-product-management-fellowship-old": "/ai-product-management-fellowship-old",
   "/ai-fde-fellowship-old": "/ai-fde-fellowship-old",
   "/data-analytics-fellowship-old": "/data-analytics-fellowship-old",
