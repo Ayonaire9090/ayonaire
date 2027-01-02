@@ -36,6 +36,10 @@ const SALES_PAGES = {
     title: "Data Analytics Fellowship (old design) | Ayonaire Academy",
     description: "Previous design of the Data Analytics sales page, kept for comparison.",
   },
+  "ai-engineering-3-new": {
+    title: "AI Engineering 3.0 Fellowship | Ayonaire Academy",
+    description: "AI Engineering 3.0: Ayonaire's 12-month, job-focused AI engineering fellowship with real projects, job simulations and job placement support.",
+  },
 } as const;
 
 export type SalesPageKey = keyof typeof SALES_PAGES;
