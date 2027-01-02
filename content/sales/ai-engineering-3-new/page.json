@@ -3,7 +3,6 @@
  "order": [
   "00-svg.html",
   "02-hd.html",
-  "03-mnav.html",
   "04-main-open.html",
   "05-main-top.html",
   "06-main-strip.html",
@@ -58,13 +57,12 @@
   "55-main-think.html",
   "56-main-fin.html",
   "90-main-close.html",
-  "91-ft.html",
-  "92-fxf.html"
+  "91-ft.html"
  ],
  "scripts": [
-  "/sales/ai-engineering-3-new/js/01-fx-footer.js",
   "/sales/ai-engineering-3-new/js/02-script.js",
-  "/sales/ai-engineering-3-new/js/03-site-links.js"
+  "/sales/ai-engineering-3-new/js/03-site-links.js",
+  "/sales/ai-engineering-3-new/js/04-sales-nav.js"
  ],
  "css": "/sales/ai-engineering-3-new/page.css",
  "scope": "ay-ai-engineering-3-new",
